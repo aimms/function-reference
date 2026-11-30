@@ -5,6 +5,10 @@
 GMP::ProgressWindow::DisplayLine
 ================================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::DisplayLine writes one line with progress information in the Progress Window. Part of the aimms Function Reference.
+   :keywords: GMP::ProgressWindow::DisplayLine, GMP::ProgressWindow, DisplayLine, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::DisplayLine` writes one line with
 progress information in the Progress Window. The *lineNo* argument gives
 the number of the line in which the information has to be shown. The

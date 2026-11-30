@@ -5,6 +5,10 @@
 GMP::Row::SetRightHandSideMulti
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Row::SetRightHandSideMulti changes the right-hand-sides of a group of rows, belonging to a constraint, in a generated mathematical program.
+   :keywords: GMP::Row::SetRightHandSideMulti, GMP::Row, SetRightHandSideMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetRightHandSideMulti` changes the
 right-hand-sides of a group of rows, belonging to a constraint, in a
 generated mathematical program.

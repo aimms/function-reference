@@ -5,6 +5,10 @@
 AllWeekdays
 ===========
 
+.. meta::
+   :description: The predefined set AllWeekdays contains the unabbreviated English names of all weekdays. See its definition and how to use it in your model.
+   :keywords: AllWeekdays, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllWeekdays` contains the unabbreviated English
 names of all weekdays.
 

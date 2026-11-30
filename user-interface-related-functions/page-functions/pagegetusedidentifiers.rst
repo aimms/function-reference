@@ -5,6 +5,10 @@
 PageGetUsedIdentifiers
 ======================
 
+.. meta::
+   :description: The procedure PageGetUsedIdentifiers returns a subset of AllIdentifiers containing all identifiers used on a specified page.
+   :keywords: PageGetUsedIdentifiers, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageGetUsedIdentifiers` returns a subset of :aimms:set:`AllIdentifiers`
 containing all identifiers used on a specified page.
 

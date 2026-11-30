@@ -5,6 +5,10 @@
 CurrentCase
 ===========
 
+.. meta::
+   :description: The predefined element parameter CurrentCase contains a reference to the currently active case within an aimms project. Part of the aimms Function Reference.
+   :keywords: CurrentCase, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`CurrentCase` contains a reference to
 the currently active case within an AIMMS project.
 

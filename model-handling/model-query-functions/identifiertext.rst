@@ -5,6 +5,10 @@
 IdentifierText
 ==============
 
+.. meta::
+   :description: The function IdentifierText returns the text attribute of an identifier, or its name when no text is given. See its syntax, arguments and an example.
+   :keywords: IdentifierText, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierText` returns the string representation of the text attribute of ``identifierName``
 or, if the text is not specified, the name of the identifier.
 

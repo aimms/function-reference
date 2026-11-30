@@ -5,6 +5,10 @@
 DatasetSave
 ===========
 
+.. meta::
+   :description: The procedure DatasetSave saves the data of a data category to the active dataset. See its syntax, arguments, return value and an example.
+   :keywords: DatasetSave, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSave` saves the data of a data category to the
 active dataset. If there is no named active dataset, then the procedure
 behaves exactly as the :aimms:func:`DatasetSaveAs` procedure.

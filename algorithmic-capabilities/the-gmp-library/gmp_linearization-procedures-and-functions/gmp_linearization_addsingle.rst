@@ -5,6 +5,10 @@
 GMP::Linearization::AddSingle
 =============================
 
+.. meta::
+   :description: The procedure GMP::Linearization::AddSingle adds one linearization row to a generated program, at a solution of a second generated program.
+   :keywords: GMP::Linearization::AddSingle, GMP::Linearization, AddSingle, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::AddSingle` adds a single
 linearization row to a generated mathematical program (*GMP1*) with
 respect to a solution (column level values and row marginals) of a

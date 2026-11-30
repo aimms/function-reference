@@ -3,6 +3,10 @@
 .HeaderSize
 ===========
 
+.. meta::
+   :description: The .HeaderSize contains the number of lines in the header of the page. See its datatype, dimension and how to use it in your model.
+   :keywords: HeaderSize, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

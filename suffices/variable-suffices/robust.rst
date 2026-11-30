@@ -3,6 +3,10 @@
 .Robust
 =======
 
+.. meta::
+   :description: After solving a robust optimization model, the .Robust suffix contains the solution data of the variable at hand. Part of the aimms Function Reference.
+   :keywords: Robust, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

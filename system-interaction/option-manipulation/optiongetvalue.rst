@@ -5,6 +5,10 @@
 OptionGetValue
 ==============
 
+.. meta::
+   :description: With the procedure OptionGetValue you can obtain the current value of an aimms option, as well as its lower and upper bound and default value.
+   :keywords: OptionGetValue, aimms procedure, Option Manipulation, System Interaction, function reference
+
 With the procedure :aimms:func:`OptionGetValue` you can obtain the current value
 of an AIMMS option, as well as its lower and upper bound and default
 value.

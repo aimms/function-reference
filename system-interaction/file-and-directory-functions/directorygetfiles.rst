@@ -5,6 +5,10 @@
 DirectoryGetFiles
 =================
 
+.. meta::
+   :description: The procedure DirectoryGetFiles creates a list of filenames present in a directory. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryGetFiles, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryGetFiles` creates a list of filenames present
 in a directory.
 

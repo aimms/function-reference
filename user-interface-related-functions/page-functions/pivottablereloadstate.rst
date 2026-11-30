@@ -5,6 +5,10 @@
 PivotTableReloadState
 =====================
 
+.. meta::
+   :description: With the procedure PivotTableReloadState you can reload the state of a specific pivot table from either the developer or user state file.
+   :keywords: PivotTableReloadState, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PivotTableReloadState` you can reload the state of
 a specific pivot table from either the developer or user state file.
 

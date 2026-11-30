@@ -5,6 +5,10 @@
 DirectoryCreate
 ===============
 
+.. meta::
+   :description: The procedure DirectoryCreate creates a new directory on your disk. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryCreate, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryCreate` creates a new directory on your disk.
 
 .. code-block:: aimms

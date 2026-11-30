@@ -3,6 +3,10 @@
 .Derivative
 ===========
 
+.. meta::
+   :description: The variable suffix .Derivative contains the derivative values of a variable used in an external function which is again used inside a constraint.
+   :keywords: Derivative, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 Precision
 =========
 
+.. meta::
+   :description: The function Precision rounds a scalar numerical expression to a given number of significant digits. See its syntax, arguments and return value.
+   :keywords: Precision, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Precision(

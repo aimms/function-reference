@@ -5,6 +5,10 @@
 PageRefreshAll
 ==============
 
+.. meta::
+   :description: The function PageRefreshAll refreshes the data on all open pages during a procedure run, instead of waiting until the procedure has finished.
+   :keywords: PageRefreshAll, aimms function, Page Functions, User Interface Related Functions, function reference
+
 Normally, the data on all open pages is refreshed automatically each
 time AIMMS has finished executing a procedure. Via a call to
 :aimms:func:`PageRefreshAll` you can refresh the data on all pages at any time

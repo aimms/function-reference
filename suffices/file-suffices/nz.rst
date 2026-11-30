@@ -3,6 +3,10 @@
 .nz
 ===
 
+.. meta::
+   :description: The file suffix .nz sets the tolerance below which numbers are written as zero to a file. See its datatype, dimension and how to use it in your model.
+   :keywords: nz, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

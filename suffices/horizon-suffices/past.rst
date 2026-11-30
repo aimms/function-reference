@@ -3,6 +3,10 @@
 .past
 =====
 
+.. meta::
+   :description: The horizon suffix .Past is the subset of a horizon with the periods that come before the planning periods. See its datatype and how to use it in your model.
+   :keywords: past, suffix, Horizon Suffices, Suffices, function reference
+
 Definition
 ----------
 

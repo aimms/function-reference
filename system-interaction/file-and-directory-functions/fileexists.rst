@@ -5,6 +5,10 @@
 FileExists
 ==========
 
+.. meta::
+   :description: With the procedure FileExists you can check whether a specific file name currently exists. See its syntax, arguments, return value and an example.
+   :keywords: FileExists, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`FileExists` you can check whether a specific file
 name currently exists.
 

@@ -5,6 +5,10 @@
 AggregationTypes
 ================
 
+.. meta::
+   :description: The predefined set AggregationTypes contains the collection of all possible aggregation types supported by the Aggregate and DisAggregate functions.
+   :keywords: AggregationTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AggregationTypes` contains the collection of all
 possible aggregation types supported by the :aimms:procedure:`Aggregate` and :aimms:procedure:`DisAggregate`
 functions.

@@ -5,6 +5,10 @@
 DataFileReadPermitted
 =====================
 
+.. meta::
+   :description: With the procedure DataFileReadPermitted you can check whether the current user has read permission for the specified case or dataset.
+   :keywords: DataFileReadPermitted, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileReadPermitted` you can check whether the
 current user has read permission for the specified case or dataset. For
 example, you can use this procedure to issue your own error message if

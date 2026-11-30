@@ -3,6 +3,10 @@
 General Conversions
 -------------------
 
+.. meta::
+   :description: The aimms financial functions that convert between fractional and decimal prices and between interest rates, with a link to each reference page.
+   :keywords: General Conversions, overview, Financial Functions, Elementary Computational Operations, aimms, function reference
+
 .. _FF.conv:
 
 Prices (such as security prices) are often provided as a fractional
@@ -23,6 +27,7 @@ conversion functions:
 -  :aimms:func:`RateNominal`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    pricedecimal

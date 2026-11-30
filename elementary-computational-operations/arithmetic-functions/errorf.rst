@@ -5,6 +5,10 @@
 ErrorF
 ======
 
+.. meta::
+   :description: The function ErrorF returns the value of the error function for a scalar numerical expression in aimms. See its syntax, arguments and return value.
+   :keywords: ErrorF, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ErrorF(

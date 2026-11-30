@@ -5,6 +5,10 @@
 DiskWindowVoid
 ==============
 
+.. meta::
+   :description: The predefined set DiskWindowVoid defines the set of possible devices of file identifiers. See its definition and how to use it in your model.
+   :keywords: DiskWindowVoid, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`DiskWindowVoid` defines the set of possible
 devices of file identifiers.
 

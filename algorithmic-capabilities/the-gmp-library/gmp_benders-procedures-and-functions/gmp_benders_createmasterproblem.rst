@@ -5,6 +5,10 @@
 GMP::Benders::CreateMasterProblem
 =================================
 
+.. meta::
+   :description: The function GMP::Benders::CreateMasterProblem creates a Benders' master problem for a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Benders::CreateMasterProblem, GMP::Benders, CreateMasterProblem, aimms function, GMP::Benders Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Benders::CreateMasterProblem` creates a Benders'
 master problem for a generated mathematical program. This master problem
 is typically used in a Benders' decomposition algorithm.

@@ -5,6 +5,10 @@
 cp::BeginBeforeEnd
 ==================
 
+.. meta::
+   :description: The function cp::BeginBeforeEnd returns 1 if activity a or b is absent, or if the begin of a plus a delay d is at most the end of b; otherwise 0.
+   :keywords: cp::BeginBeforeEnd, cp, BeginBeforeEnd, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::BeginBeforeEnd(a,b,d)`` returns 1 if one of the
 activities :math:`a` and :math:`b` is absent, or if the begin of
 activity :math:`a` plus a nonnegative time period :math:`d` is equal to

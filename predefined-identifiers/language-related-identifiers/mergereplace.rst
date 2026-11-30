@@ -5,6 +5,10 @@
 MergeReplace
 ============
 
+.. meta::
+   :description: The predefined set MergeReplace defines the set of modes for the READ, WRITE and SOLVE statements. See its definition and how to use it in your model.
+   :keywords: MergeReplace, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`MergeReplace` defines the set of modes for the
 ``READ``, ``WRITE`` and ``SOLVE`` statements.
 

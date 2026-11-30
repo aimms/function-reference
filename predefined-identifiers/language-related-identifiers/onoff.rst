@@ -5,6 +5,10 @@
 OnOff
 =====
 
+.. meta::
+   :description: The predefined set OnOff defines the set of possibilities the PageMode suffix of File identifiers. See its definition and how to use it in your model.
+   :keywords: OnOff, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`OnOff` defines the set of possibilities the
 ``PageMode`` suffix of ``File`` identifiers.
 

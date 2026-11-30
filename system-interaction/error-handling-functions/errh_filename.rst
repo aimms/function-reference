@@ -5,6 +5,10 @@
 errh::Filename
 ==============
 
+.. meta::
+   :description: The function errh::Filename returns the file in which the error occurred during reading from file See its syntax, arguments, return value and an example.
+   :keywords: errh::Filename, errh, Filename, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Filename` returns the file in which the error
 occurred during reading from file
 

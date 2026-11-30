@@ -5,6 +5,10 @@
 SQLNumberOfViews
 ================
 
+.. meta::
+   :description: With the function SQLNumberOfViews you can determine the number of views in a datasource. See its syntax, arguments, return value and an example.
+   :keywords: SQLNumberOfViews, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLNumberOfViews` you can determine the number of
 views in a datasource.
 

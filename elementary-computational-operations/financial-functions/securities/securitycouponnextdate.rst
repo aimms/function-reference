@@ -5,6 +5,10 @@
 SecurityCouponNextDate
 ======================
 
+.. meta::
+   :description: The function SecurityCouponNextDate returns the first coupon-date next to settlement date of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityCouponNextDate, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityCouponNextDate` returns the first coupon-date
 next to settlement date of a security that pays interest at the end of
 each coupon period.

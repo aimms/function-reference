@@ -5,6 +5,10 @@
 DatasetSaveAll
 ==============
 
+.. meta::
+   :description: The procedure DatasetSaveAll saves the data of all data category to the active datasets. See its syntax, arguments, return value and an example.
+   :keywords: DatasetSaveAll, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSaveAll` saves the data of all data category to
 the active datasets. If there are no named active datasets, then the
 procedure behaves according to the :aimms:func:`DatasetSaveAs` procedure.

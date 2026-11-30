@@ -3,6 +3,10 @@
 .tw
 ===
 
+.. meta::
+   :description: The suffix .tw controls field width when putting the text associated with identifiers. See its datatype, dimension and how to use it in your model.
+   :keywords: tw, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

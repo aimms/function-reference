@@ -5,6 +5,10 @@
 AllFileAttributes
 =================
 
+.. meta::
+   :description: The predefined set AllFileAttributes contains the attributes which can be used in the filtering of files. See its definition and how to use it in your model.
+   :keywords: AllFileAttributes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllFileAttributes` contains the attributes which
 can be used in the filtering of files.
 

@@ -5,6 +5,10 @@
 GMP::Column::FreezeMulti
 ========================
 
+.. meta::
+   :description: The procedure GMP::Column::FreezeMulti freezes a group of columns, belonging to a variable, in a generated mathematical program.
+   :keywords: GMP::Column::FreezeMulti, GMP::Column, FreezeMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::FreezeMulti` freezes a group of columns,
 belonging to a variable, in a generated mathematical program.
 

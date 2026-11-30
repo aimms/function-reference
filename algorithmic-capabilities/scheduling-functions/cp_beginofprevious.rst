@@ -5,6 +5,10 @@
 cp::BeginOfPrevious
 ===================
 
+.. meta::
+   :description: The function cp::BeginOfPrevious refers to the begin of the previous activity in a sequence of activities. Part of the aimms Function Reference.
+   :keywords: cp::BeginOfPrevious, cp, BeginOfPrevious, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::BeginOfPrevious` refers to the begin of the previous
 activity in a sequence of activities. For a resource :math:`r`, an
 activity :math:`a`, timeslots :math:`l` and :math:`d`, the function

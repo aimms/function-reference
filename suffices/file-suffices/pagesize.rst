@@ -3,6 +3,10 @@
 .PageSize
 =========
 
+.. meta::
+   :description: The file suffix .PageSize controls the maximum number of lines on a page including header, body and footer. Part of the aimms Function Reference.
+   :keywords: PageSize, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

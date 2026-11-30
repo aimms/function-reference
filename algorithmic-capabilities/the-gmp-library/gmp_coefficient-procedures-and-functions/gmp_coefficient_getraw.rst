@@ -5,6 +5,10 @@
 GMP::Coefficient::GetRaw
 =============================
 
+.. meta::
+   :description: The procedure GMP::Coefficient::GetRaw retrieves a collection of (linear) coefficients in a generated mathematical program.
+   :keywords: GMP::Coefficient::GetRaw, GMP::Coefficient, GetRaw, aimms procedure, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Coefficient::GetRaw` retrieves a collection of (linear) coefficients
 in a generated mathematical program. The retrieved collection is indicated by the given row and column sets.
 

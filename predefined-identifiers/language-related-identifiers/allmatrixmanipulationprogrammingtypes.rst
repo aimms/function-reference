@@ -5,6 +5,10 @@
 AllMatrixManipulationProgrammingTypes
 =====================================
 
+.. meta::
+   :description: The predefined set AllMatrixManipulationProgrammingTypes contains the mathematical programming types that you can use with the GMP library.
+   :keywords: AllMatrixManipulationProgrammingTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllMatrixManipulationProgrammingTypes` contains
 the collection of mathematical programming types that can be used in
 conjunction with the GMP library of AIMMS.

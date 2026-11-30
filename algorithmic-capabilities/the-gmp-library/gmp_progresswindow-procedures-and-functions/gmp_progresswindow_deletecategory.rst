@@ -5,6 +5,10 @@
 GMP::ProgressWindow::DeleteCategory
 ===================================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::DeleteCategory deletes a progress category. See its syntax, arguments, return value and an example.
+   :keywords: GMP::ProgressWindow::DeleteCategory, GMP::ProgressWindow, DeleteCategory, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::DeleteCategory` deletes a progress
 category.
 

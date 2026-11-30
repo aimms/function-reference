@@ -3,6 +3,10 @@
 .unit
 =====
 
+.. meta::
+   :description: The suffix .unit returns the unit of the identifier at hand. See its datatype, dimension and how to use it in your model.
+   :keywords: unit, suffix, Common Suffices, Suffices, function reference
+
 Definition
 ----------
 

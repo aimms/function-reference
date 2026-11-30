@@ -5,6 +5,10 @@
 GMP::Instance::AddLimitBinaryDeviationRow
 =========================================
 
+.. meta::
+   :description: The procedure GMP::Instance::AddLimitBinaryDeviationRow adds a row that limits how many binary columns of given variables may change their value.
+   :keywords: GMP::Instance::AddLimitBinaryDeviationRow, GMP::Instance, AddLimitBinaryDeviationRow, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::AddLimitBinaryDeviationRow` adds a row to a GMP that sets a
 limit on the number of binary columns, from a given set of variables, of which the solution value is allowed
 to vary.

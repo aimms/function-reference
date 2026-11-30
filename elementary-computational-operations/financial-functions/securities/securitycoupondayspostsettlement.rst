@@ -5,6 +5,10 @@
 SecurityCouponDaysPostSettlement
 ================================
 
+.. meta::
+   :description: The function SecurityCouponDaysPostSettlement returns the number of days from the settlement date to the next coupon date of a coupon-paying security.
+   :keywords: SecurityCouponDaysPostSettlement, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityCouponDaysPostSettlement` returns the number of
 days from the first coupon-date next to settlement date until settlement
 date of a security that pays interest at the end of each coupon period.

@@ -5,6 +5,10 @@
 SecurityMaturityYield
 =====================
 
+.. meta::
+   :description: The function SecurityMaturityYield returns the yield of a security that pays interest at maturity. See its syntax, arguments, return value and an example.
+   :keywords: SecurityMaturityYield, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityMaturityYield` returns the yield of a security
 that pays interest at maturity.
 

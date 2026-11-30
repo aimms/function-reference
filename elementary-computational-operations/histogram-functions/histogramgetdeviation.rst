@@ -5,6 +5,10 @@
 HistogramGetDeviation
 =====================
 
+.. meta::
+   :description: The function HistogramGetDeviation returns the standard deviation of all observations in a histogram. See its syntax, arguments, return value and an example.
+   :keywords: HistogramGetDeviation, aimms function, Histogram Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`HistogramGetDeviation` returns the standard deviation of
 all observations in a histogram.
 

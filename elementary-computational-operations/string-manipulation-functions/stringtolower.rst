@@ -5,6 +5,10 @@
 StringToLower
 =============
 
+.. meta::
+   :description: The function StringToLower converts all characters of a string to lower case. See its syntax, arguments, return value and an example.
+   :keywords: StringToLower, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringToLower` converts all characters of a string to
 lower case.
 

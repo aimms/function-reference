@@ -5,6 +5,10 @@
 CaseDialogSelectForLoad
 =======================
 
+.. meta::
+   :description: The procedure CaseDialogSelectForLoad shows the case file selection dialog box. See its syntax, arguments, return value and an example.
+   :keywords: CaseDialogSelectForLoad, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseDialogSelectForLoad` shows the case file selection
 dialog box. This dialog box allows the user to select an existing case
 file. The procedure only results in the url of the selected case file,

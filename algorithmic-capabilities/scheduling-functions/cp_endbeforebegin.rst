@@ -5,6 +5,10 @@
 cp::EndBeforeBegin
 ==================
 
+.. meta::
+   :description: The function cp::EndBeforeBegin returns 1 if activity a or b is absent, or if the end of a plus a delay d is at most the begin of b; otherwise 0.
+   :keywords: cp::EndBeforeBegin, cp, EndBeforeBegin, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::EndBeforeBegin(a,b,d)`` returns 1 if one of the
 activities :math:`a` and :math:`b` is absent, or if the end of activity
 :math:`a` plus a nonnegative time period :math:`d` is less than or equal

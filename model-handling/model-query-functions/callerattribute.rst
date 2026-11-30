@@ -5,6 +5,10 @@
 CallerAttribute
 ===============
 
+.. meta::
+   :description: The function CallerAttribute returns the attribute of a node that is on the current execution stack. See its syntax, arguments, return value and an example.
+   :keywords: CallerAttribute, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`CallerAttribute` returns the attribute of a node that is
 on the current execution stack.
 

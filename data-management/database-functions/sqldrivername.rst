@@ -5,6 +5,10 @@
 SQLDriverName
 =============
 
+.. meta::
+   :description: With the function SQLDriverName you can determine the name of a certain ODBC driver on your system. See its syntax, arguments, return value and an example.
+   :keywords: SQLDriverName, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLDriverName` you can determine the name of a
 certain ODBC driver on your system. This function is designed to be used
 in conjunction with the :aimms:func:`SQLNumberOfDrivers` function.

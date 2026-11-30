@@ -5,6 +5,10 @@
 Log
 ===
 
+.. meta::
+   :description: The function Log returns the natural logarithm of a positive scalar numerical expression in aimms. See its syntax, arguments and return value.
+   :keywords: Log, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Log(

@@ -5,6 +5,10 @@
 OptionGetKeywords
 =================
 
+.. meta::
+   :description: The procedure OptionGetKeywords returns the keywords of an aimms option, as shown in the Options dialog box, that match its numerical values.
+   :keywords: OptionGetKeywords, aimms procedure, Option Manipulation, System Interaction, function reference
+
 With the procedure :aimms:func:`OptionGetKeywords` you can obtain set of string
 keywords, as displayed in the AIMMS **Options** dialog box, that
 correspond to the numerical (integer) values of an option.

@@ -5,6 +5,10 @@
 GMP::Solution::GetTimeUsed
 ==========================
 
+.. meta::
+   :description: The function GMP::Solution::GetTimeUsed returns the elapsed time used to create a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::GetTimeUsed, GMP::Solution, GetTimeUsed, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetTimeUsed` returns the elapsed time (in
 1/100th seconds) used to create a solution in the solution repository of
 a generated mathematical program.

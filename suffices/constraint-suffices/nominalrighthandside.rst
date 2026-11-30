@@ -3,6 +3,10 @@
 .NominalRightHandSide
 =====================
 
+.. meta::
+   :description: The constraint suffix .NominalRightHandSide holds the right hand side value of a constraint used in the right hand side range sensitivity analysis.
+   :keywords: NominalRightHandSide, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

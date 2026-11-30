@@ -5,6 +5,10 @@
 StringCapitalize
 ================
 
+.. meta::
+   :description: The function StringCapitalize converts the first character of a string to upper case, and all other characters to lower case.
+   :keywords: StringCapitalize, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringCapitalize` converts the first character of a
 string to upper case, and all other characters to lower case.
 

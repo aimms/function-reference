@@ -1,6 +1,10 @@
 GMP::Instance Procedures and Functions
 --------------------------------------
 
+.. meta::
+   :description: The GMP::Instance procedures and functions that generate, copy, solve and manage mathematical program instances, with a link to each reference page.
+   :keywords: GMP::Instance Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for creating and
 managing generated mathematical program instances:
 

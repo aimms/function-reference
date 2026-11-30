@@ -5,6 +5,10 @@
 IdentifierShowTreeLocation
 ==========================
 
+.. meta::
+   :description: The function IdentifierShowTreeLocation allows you to programmatically show the position of a specific identifier in the Model Explorer tree.
+   :keywords: IdentifierShowTreeLocation, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierShowTreeLocation` allows you to
 programmatically show the position of a specific identifier in the Model
 Explorer tree. If the Model Explorer is not currently opened, it will

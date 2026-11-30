@@ -3,6 +3,10 @@
 .NominalCoefficient
 ===================
 
+.. meta::
+   :description: The variable suffix .NominalCoefficient holds the objective coefficient of a variable used in the coefficient range sensitivity analysis of a solve.
+   :keywords: NominalCoefficient, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

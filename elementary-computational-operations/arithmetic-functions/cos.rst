@@ -5,6 +5,10 @@
 Cos
 ===
 
+.. meta::
+   :description: The function Cos returns the cosine of a scalar numerical expression given in radians. See its syntax, arguments, return value and an example.
+   :keywords: Cos, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Cos(

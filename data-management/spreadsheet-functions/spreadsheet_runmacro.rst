@@ -13,6 +13,10 @@
 Spreadsheet::RunMacro
 =====================
 
+.. meta::
+   :description: The procedure Spreadsheet::RunMacro executes an Excel or OpenOffice Calc macro. See its syntax, arguments, return value and an example.
+   :keywords: Spreadsheet::RunMacro, Spreadsheet, RunMacro, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::RunMacro` executes an Excel or OpenOffice
 Calc macro.
 

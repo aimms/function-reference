@@ -1,6 +1,10 @@
 Set Related Functions
 ---------------------
 
+.. meta::
+   :description: The set related functions of aimms, such as Card, Element, Ord and StringToElement, with a link to the reference page of each function.
+   :keywords: Set Related Functions, overview, Elementary Computational Operations, aimms, function reference
+
 AIMMS supports the following set related functions:
 
 .. toctree::

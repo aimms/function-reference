@@ -5,6 +5,10 @@
 UserColorAdd
 ============
 
+.. meta::
+   :description: With the procedure UserColorAdd you can programmatically add a new color to the set of user colors. See its syntax, arguments, return value and an example.
+   :keywords: UserColorAdd, aimms procedure, User Colors, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`UserColorAdd` you can programmatically add a new
 color to the set of user colors.
 

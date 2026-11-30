@@ -5,6 +5,10 @@
 GMP::Solution::GetObjective
 ===========================
 
+.. meta::
+   :description: The function GMP::Solution::GetObjective retrieves the objective function value of a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::GetObjective, GMP::Solution, GetObjective, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetObjective` retrieves the objective
 function value of a solution in the solution repository of a generated
 mathematical program.

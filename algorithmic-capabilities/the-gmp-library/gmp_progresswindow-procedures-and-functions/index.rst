@@ -1,6 +1,10 @@
 GMP::ProgressWindow Procedures and Functions
 --------------------------------------------
 
+.. meta::
+   :description: The GMP::ProgressWindow procedures and functions that show progress information of solver sessions in the aimms progress window, with links to each page.
+   :keywords: GMP::ProgressWindow Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for displaying
 progress information in the Progress Window:
 

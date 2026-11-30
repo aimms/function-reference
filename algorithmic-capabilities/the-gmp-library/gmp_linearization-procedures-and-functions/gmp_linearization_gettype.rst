@@ -5,6 +5,10 @@
 GMP::Linearization::GetType
 ===========================
 
+.. meta::
+   :description: The function GMP::Linearization::GetType returns the row type of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::GetType, GMP::Linearization, GetType, aimms function, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Linearization::GetType` returns the row type of a
 linearization of a row in a generated mathematical program.
 

@@ -5,6 +5,10 @@
 Last
 ====
 
+.. meta::
+   :description: With the function Last you can retrieve the last element from a set. See its syntax, arguments, return value and an example.
+   :keywords: Last, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`Last` you can retrieve the last element from a set.
 
 .. code-block:: aimms

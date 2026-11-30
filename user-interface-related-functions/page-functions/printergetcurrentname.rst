@@ -5,6 +5,10 @@
 PrinterGetCurrentName
 =====================
 
+.. meta::
+   :description: With the procedure PrinterGetCurrentName you can retrieve the name of the currently selected printer. See its syntax, arguments, return value and an example.
+   :keywords: PrinterGetCurrentName, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PrinterGetCurrentName` you can retrieve the name
 of the currently selected printer.
 

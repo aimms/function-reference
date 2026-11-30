@@ -5,6 +5,10 @@
 GMP::Column::SetUpperBound
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Column::SetUpperBound changes the upper bound of a column in the generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::SetUpperBound, GMP::Column, SetUpperBound, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetUpperBound` changes the upper bound of
 a column in the generated mathematical program.
 

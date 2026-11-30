@@ -5,6 +5,10 @@
 StringToUpper
 =============
 
+.. meta::
+   :description: The function StringToUpper converts all characters of a string to upper case. See its syntax, arguments, return value and an example.
+   :keywords: StringToUpper, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringToUpper` converts all characters of a string to
 upper case.
 

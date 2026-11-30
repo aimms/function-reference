@@ -12,6 +12,10 @@
 Spreadsheet::GetAllSheets
 =========================
 
+.. meta::
+   :description: The procedure Spreadsheet::GetAllSheets obtains the names of all sheets currently present in the specified Excel or OpenOffice Calc workbook.
+   :keywords: Spreadsheet::GetAllSheets, Spreadsheet, GetAllSheets, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::GetAllSheets` obtains the names of all
 sheets currently present in the specified Excel or OpenOffice Calc
 workbook.

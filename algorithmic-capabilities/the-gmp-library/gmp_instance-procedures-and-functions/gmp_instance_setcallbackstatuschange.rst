@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackStatusChange
 ======================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackStatusChange installs a callback procedure that is called every time the status changes during the solution process.
+   :keywords: GMP::Instance::SetCallbackStatusChange, GMP::Instance, SetCallbackStatusChange, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackStatusChange` installs a
 callback procedure that is called every time the status changes during
 the solution process.

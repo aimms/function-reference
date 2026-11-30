@@ -5,6 +5,10 @@
 FindReplaceNthString
 ====================
 
+.. meta::
+   :description: The function FindReplaceNthString returns a string in which the Nth occurrence of a substring is replaced by another string. See its syntax and arguments.
+   :keywords: FindReplaceNthString, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`FindReplaceNthString` constructs a string by searching
 for the Nth occurrence of a substring (a key) within a search string and
 replacing this occurrence with another string. It returns the

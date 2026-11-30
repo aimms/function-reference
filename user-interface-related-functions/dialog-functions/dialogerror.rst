@@ -5,6 +5,10 @@
 DialogError
 ===========
 
+.. meta::
+   :description: The procedure DialogError displays a small dialog box containing a specified error message and an OK button. Part of the aimms Function Reference.
+   :keywords: DialogError, aimms function, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogError` displays a small dialog box containing a
 specified error message and an **OK** button. The execution will be
 halted until the user presses the **OK** button.

@@ -5,6 +5,10 @@
 PageGetChild
 ============
 
+.. meta::
+   :description: The procedure PageGetChild retrieves the name of the first child page for a specific page in the Page Manager tree. Part of the aimms Function Reference.
+   :keywords: PageGetChild, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageGetChild` retrieves the name of the first child
 page for a specific page in the Page Manager tree.
 

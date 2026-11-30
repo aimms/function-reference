@@ -5,6 +5,10 @@
 CaseDelete
 ==========
 
+.. meta::
+   :description: The procedure CaseDelete deletes a specific case node from the Data Management tree. See its syntax, arguments, return value and an example.
+   :keywords: CaseDelete, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseDelete` deletes a specific case node from the Data
 Management tree.
 

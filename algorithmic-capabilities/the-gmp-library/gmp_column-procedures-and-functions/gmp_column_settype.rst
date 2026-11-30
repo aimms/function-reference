@@ -5,6 +5,10 @@
 GMP::Column::SetType
 ====================
 
+.. meta::
+   :description: The procedure GMP::Column::SetType changes the type of a column in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Column::SetType, GMP::Column, SetType, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetType` changes the type of a column in
 a generated mathematical program.
 

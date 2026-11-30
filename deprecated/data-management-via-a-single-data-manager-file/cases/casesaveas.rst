@@ -5,6 +5,10 @@
 CaseSaveAs
 ==========
 
+.. meta::
+   :description: The procedure CaseSaveAs shows a dialog box in which the user can specify a (new) case to which the data is saved. Part of the aimms Function Reference.
+   :keywords: CaseSaveAs, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSaveAs` shows a dialog box in which the user can
 specify a (new) case to which the data is saved. If the case has active
 references to datasets that contain changed data, then these datasets

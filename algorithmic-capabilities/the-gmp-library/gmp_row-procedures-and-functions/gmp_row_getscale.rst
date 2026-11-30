@@ -5,6 +5,10 @@
 GMP::Row::GetScale
 ==================
 
+.. meta::
+   :description: The function GMP::Row::GetScale returns the scaling factor of a row in the generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::GetScale, GMP::Row, GetScale, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetScale` returns the scaling factor of a row
 in the generated mathematical program.
 

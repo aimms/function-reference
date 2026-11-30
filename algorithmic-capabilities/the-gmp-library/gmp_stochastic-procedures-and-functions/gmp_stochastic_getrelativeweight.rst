@@ -5,6 +5,10 @@
 GMP::Stochastic::GetRelativeWeight
 ==================================
 
+.. meta::
+   :description: The function GMP::Stochastic::GetRelativeWeight returns the relative weight of a scenario at a stage in the scenario tree of a stochastic program.
+   :keywords: GMP::Stochastic::GetRelativeWeight, GMP::Stochastic, GetRelativeWeight, aimms function, GMP::Stochastic Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Stochastic::GetRelativeWeight` returns the relative
 weight of a scenario at some stage in the scenario tree belonging to a
 stochastic mathematical program. The weight is relative to the sum of

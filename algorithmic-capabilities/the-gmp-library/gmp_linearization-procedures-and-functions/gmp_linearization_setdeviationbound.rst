@@ -5,6 +5,10 @@
 GMP::Linearization::SetDeviationBound
 =====================================
 
+.. meta::
+   :description: The procedure GMP::Linearization::SetDeviationBound sets the deviation bound of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::SetDeviationBound, GMP::Linearization, SetDeviationBound, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::SetDeviationBound` sets the
 deviation bound of a linearization of a row in a generated mathematical
 program. The lower bound of the extra column generated for the

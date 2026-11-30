@@ -5,6 +5,10 @@
 GMP::Row::Delete
 ================
 
+.. meta::
+   :description: The procedure GMP::Row::Delete marks a row in a generated mathematical program as deleted. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Row::Delete, GMP::Row, Delete, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::Delete` marks a row in a
 generated mathematical program as deleted.
 

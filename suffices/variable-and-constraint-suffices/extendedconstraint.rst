@@ -3,6 +3,10 @@
 .ExtendedConstraint
 ===================
 
+.. meta::
+   :description: The suffix .ExtendedConstraint is the extended constraint associated with a constraint, variable or mathematical program.
+   :keywords: ExtendedConstraint, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 GMP::Column::SetLowerBoundMulti
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Column::SetLowerBoundMulti changes the lower bounds of a group of columns, belonging to a variable, in a generated mathematical program.
+   :keywords: GMP::Column::SetLowerBoundMulti, GMP::Column, SetLowerBoundMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetLowerBoundMulti` changes the lower
 bounds of a group of columns, belonging to a variable, in a generated
 mathematical program.

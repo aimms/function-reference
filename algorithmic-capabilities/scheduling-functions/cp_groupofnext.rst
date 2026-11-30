@@ -5,6 +5,10 @@
 cp::GroupOfNext
 ===============
 
+.. meta::
+   :description: The function cp::GroupOfNext refers to the group of the next activity in a sequence of activities. See its syntax, arguments, return value and an example.
+   :keywords: cp::GroupOfNext, cp, GroupOfNext, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::GroupOfNext` refers to the group of the next
 activity in a sequence of activities. The group of an activity is
 specified in the ``group definition`` attribute of the sequential

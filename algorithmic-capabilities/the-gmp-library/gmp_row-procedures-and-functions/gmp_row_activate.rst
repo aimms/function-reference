@@ -5,6 +5,10 @@
 GMP::Row::Activate
 ==================
 
+.. meta::
+   :description: The procedure GMP::Row::Activate activates a deactivated row in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Row::Activate, GMP::Row, Activate, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::Activate` activates a deactivated row in a
 generated mathematical program.
 

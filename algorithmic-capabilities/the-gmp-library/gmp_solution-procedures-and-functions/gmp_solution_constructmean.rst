@@ -5,6 +5,10 @@
 GMP::Solution::ConstructMean
 ============================
 
+.. meta::
+   :description: The procedure GMP::Solution::ConstructMean builds the weighted average of two solutions of a generated mathematical program from their column levels.
+   :keywords: GMP::Solution::ConstructMean, GMP::Solution, ConstructMean, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::ConstructMean` constructs the weighted
 average of two solutions of a generated mathematical program by using
 the column level values in both solutions. The first solution is

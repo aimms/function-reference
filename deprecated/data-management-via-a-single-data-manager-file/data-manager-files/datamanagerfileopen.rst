@@ -5,6 +5,10 @@
 DataManagerFileOpen
 ===================
 
+.. meta::
+   :description: With the procedure DataManagerFileOpen you can open an existing data file. See its syntax, arguments, return value and an example.
+   :keywords: DataManagerFileOpen, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataManagerFileOpen` you can open an existing data
 file. On success, the data file will be used as the current data file
 for the project.

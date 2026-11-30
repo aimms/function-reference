@@ -5,6 +5,10 @@
 cp::ActivityBegin
 =================
 
+.. meta::
+   :description: The function cp::ActivityBegin(a,d) returns the begin of activity a when it is present or default value d when it is absent.
+   :keywords: cp::ActivityBegin, cp, ActivityBegin, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::ActivityBegin(a,d)`` returns the begin of activity
 :math:`a` when it is present or default value :math:`d` when it is
 absent.

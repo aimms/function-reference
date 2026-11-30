@@ -5,6 +5,10 @@
 AllCaseFileContentTypes
 =======================
 
+.. meta::
+   :description: The predefined set AllCaseFileContentTypes contains the references to all case file content types that can be used within a particular aimms project.
+   :keywords: AllCaseFileContentTypes, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllCaseFileContentTypes` contains the references
 to all case file content types that can be used within a particular
 AIMMS project.

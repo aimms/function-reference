@@ -5,6 +5,10 @@
 cp::EndAtBegin
 ==============
 
+.. meta::
+   :description: The function cp::EndAtBegin returns 1 if activity a or b is absent, or if the end of a plus a nonnegative delay d equals the begin of b; else 0.
+   :keywords: cp::EndAtBegin, cp, EndAtBegin, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::EndAtBegin(a,b,d)`` returns 1 if one of the
 activities :math:`a` and :math:`b` is absent, or if the begin of
 activity :math:`a` plus a nonnegative time period :math:`d` is equal to

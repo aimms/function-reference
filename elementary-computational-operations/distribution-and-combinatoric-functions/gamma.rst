@@ -5,6 +5,10 @@
 Gamma
 =====
 
+.. meta::
+   :description: The function Gamma draws a random value from a gamma distribution. See its syntax, arguments, return value and an example.
+   :keywords: Gamma, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Gamma` draws a random value from a gamma distribution.
 
 .. code-block:: aimms

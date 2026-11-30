@@ -5,6 +5,10 @@
 GMP::Instance::GetObjectiveRowNumber
 ====================================
 
+.. meta::
+   :description: The function GMP::Instance::GetObjectiveRowNumber returns the number of the row that defines the objective of a generated mathematical program.
+   :keywords: GMP::Instance::GetObjectiveRowNumber, GMP::Instance, GetObjectiveRowNumber, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetObjectiveRowNumber` returns the row
 number corresponding to the constraint or variable definition that
 defines the objective of a generated mathematical program.

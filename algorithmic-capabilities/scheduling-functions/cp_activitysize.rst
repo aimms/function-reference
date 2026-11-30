@@ -5,6 +5,10 @@
 cp::ActivitySize
 ================
 
+.. meta::
+   :description: The function cp::ActivitySize(a,d) returns the size of activity a when it is present or default value d when it is absent.
+   :keywords: cp::ActivitySize, cp, ActivitySize, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::ActivitySize(a,d)`` returns the size of activity
 :math:`a` when it is present or default value :math:`d` when it is
 absent.

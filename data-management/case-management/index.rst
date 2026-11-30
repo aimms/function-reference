@@ -1,6 +1,10 @@
 Case Management
 ===============
 
+.. meta::
+   :description: The case management functions of aimms for projects that store cases as disk files and folders: load, save and manage cases, with a link to each page.
+   :keywords: Case Management, overview, Data Management, aimms, function reference
+
 If your project has set the option ``Data_Management_style`` to
 ``Disk_files_and_folders``, AIMMS supports a set of data management
 functions, that allow you to modify the default data management
@@ -48,6 +52,7 @@ case.
 -  :aimms:func:`DataManagementExit`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    casefileload

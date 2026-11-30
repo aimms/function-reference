@@ -5,6 +5,10 @@
 DistributionVariance
 ====================
 
+.. meta::
+   :description: The function DistributionVariance computes the variance of a given distribution. See its syntax, arguments, return value and an example.
+   :keywords: DistributionVariance, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionVariance` computes the variance of a given
 distribution.
 

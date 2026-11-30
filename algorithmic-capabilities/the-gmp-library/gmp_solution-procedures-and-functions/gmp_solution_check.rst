@@ -5,6 +5,10 @@
 GMP::Solution::Check
 ====================
 
+.. meta::
+   :description: The procedure GMP::Solution::Check checks the validity of a solution for a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Solution::Check, GMP::Solution, Check, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::Check` checks the validity of a solution
 for a generated mathematical program.
 

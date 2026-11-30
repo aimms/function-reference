@@ -5,6 +5,10 @@
 LocaleLongDateFormat
 ====================
 
+.. meta::
+   :description: The predefined string parameter LocaleLongDateFormat holds the aimms date-time format that matches the long date format of the system locale.
+   :keywords: LocaleLongDateFormat, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`LocaleLongDateFormat` contains the
 AIMMS date-time format equivalent with the long date format as specified
 in the current system locale.

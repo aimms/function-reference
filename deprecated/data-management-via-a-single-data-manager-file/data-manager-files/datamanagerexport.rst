@@ -5,6 +5,10 @@
 DataManagerExport
 =================
 
+.. meta::
+   :description: With the procedure DataManagerExport you can export a collection of cases and datasets from the data management tree to a new data file.
+   :keywords: DataManagerExport, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataManagerExport` you can export a collection of
 cases and datasets from the data management tree to a new data file.
 

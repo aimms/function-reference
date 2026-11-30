@@ -5,6 +5,10 @@
 AllMatrixManipulationDirections
 ===============================
 
+.. meta::
+   :description: The predefined set AllMatrixManipulationDirections contains the list of optimization directions supported by the GMP library of aimms.
+   :keywords: AllMatrixManipulationDirections, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllMatrixManipulationDirections` contains the list
 of optimization directions supported by the GMP library of AIMMS.
 

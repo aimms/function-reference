@@ -5,6 +5,10 @@
 CaseDialogSelectMultiple
 ========================
 
+.. meta::
+   :description: The procedure CaseDialogSelectMultiple shows a case file selection dialog box in which you can select multiple case files.
+   :keywords: CaseDialogSelectMultiple, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseDialogSelectMultiple` shows a case file selection
 dialog box in which you can select multiple case files. The result is a
 subset of :aimms:set:`AllCases` that can be used in multiple case views, or in

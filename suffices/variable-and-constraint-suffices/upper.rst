@@ -3,6 +3,10 @@
 .Upper
 ======
 
+.. meta::
+   :description: The suffix .Upper holds the upper bound of a variable, or the upper limit of a constraint's left hand side. See its datatype and how to use it in your model.
+   :keywords: Upper, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

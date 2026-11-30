@@ -5,6 +5,10 @@
 Div
 ===
 
+.. meta::
+   :description: The function Div returns the integer quotient of two scalar numerical expressions in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Div, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Div(

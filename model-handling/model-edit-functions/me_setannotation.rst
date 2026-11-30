@@ -5,6 +5,10 @@
 me::SetAnnotation
 =================
 
+.. meta::
+   :description: The procedure me::SetAnnotation changes an annotation of a runtime identifier. See its syntax, arguments, return value and an example.
+   :keywords: me::SetAnnotation, me, SetAnnotation, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::SetAnnotation` changes an annotation of a runtime
 identifier.
 

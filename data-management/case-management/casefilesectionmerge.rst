@@ -5,6 +5,10 @@
 CaseFileSectionMerge
 ====================
 
+.. meta::
+   :description: With the function CaseFileSectionMerge, you can merge the data of a user section in an existing case file with the current data in memory.
+   :keywords: CaseFileSectionMerge, aimms procedure, Case Management, Data Management, function reference
+
 With the function :aimms:func:`CaseFileSectionMerge`, you can merge the data of a
 user section in an existing case file with the current data in memory.
 When merging, the current data in memory will only be overwritten by the

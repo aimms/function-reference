@@ -5,6 +5,10 @@
 DateDifferenceDays
 ==================
 
+.. meta::
+   :description: The function DateDifferenceDays calculates the number of days between two dates based on the specified day count basis. Part of the aimms Function Reference.
+   :keywords: DateDifferenceDays, aimms function, Day Count Bases and Dates, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DateDifferenceDays` calculates the number of days
 between two dates based on the specified day count basis.
 

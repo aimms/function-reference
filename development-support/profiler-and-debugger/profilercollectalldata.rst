@@ -5,6 +5,10 @@
 ProfilerCollectAllData
 ======================
 
+.. meta::
+   :description: With the procedure ProfilerCollectAllData you can retrieve the current results of the profiler into a parameter in your model.
+   :keywords: ProfilerCollectAllData, aimms function, Profiler and Debugger, Development Support, function reference
+
 With the procedure :aimms:func:`ProfilerCollectAllData` you can retrieve the
 current results of the profiler into a parameter in your model. This
 procedure is especially usefull when you want to investigate timings of

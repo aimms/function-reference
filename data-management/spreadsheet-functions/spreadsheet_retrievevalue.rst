@@ -12,6 +12,10 @@
 Spreadsheet::RetrieveValue
 ==========================
 
+.. meta::
+   :description: The procedure Spreadsheet::RetrieveValue reads the value of an Excel or OpenOffice Calc cell into a scalar aimms parameter.
+   :keywords: Spreadsheet::RetrieveValue, Spreadsheet, RetrieveValue, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::RetrieveValue` reads the value of an Excel
 or OpenOffice Calc cell into a scalar AIMMS parameter.
 

@@ -5,6 +5,10 @@
 TimeZoneOffSet
 ==============
 
+.. meta::
+   :description: The function TimeZoneOffSet computes, in minutes, the offset between two time zones. See its syntax, arguments, return value and an example.
+   :keywords: TimeZoneOffSet, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TimeZoneOffSet` computes, in minutes, the offset between
 two time zones.
 

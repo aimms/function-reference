@@ -5,6 +5,10 @@
 ArcSinh
 =======
 
+.. meta::
+   :description: The function ArcSinh returns the inverse hyperbolic sine of a scalar numerical expression in aimms. See its syntax, arguments and return value.
+   :keywords: ArcSinh, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ArcSinh(

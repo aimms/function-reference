@@ -5,6 +5,10 @@
 GMP::Solution::RandomlyGenerate
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Solution::RandomlyGenerate generates random level values in a solution for all columns in a generated mathematical program.
+   :keywords: GMP::Solution::RandomlyGenerate, GMP::Solution, RandomlyGenerate, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::RandomlyGenerate` generates random level
 values in a solution for all columns in a generated mathematical
 program. Each level value is sampled from the uniform distribution by

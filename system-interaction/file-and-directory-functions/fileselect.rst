@@ -5,6 +5,10 @@
 FileSelect
 ==========
 
+.. meta::
+   :description: With the procedure FileSelect you can let the user select an existing file name using Windows' standard file selection dialog box.
+   :keywords: FileSelect, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`FileSelect` you can let the user select an
 existing file name using Windows' standard file selection dialog box.
 Usually you use this procedure to select some input file (i.e. a file

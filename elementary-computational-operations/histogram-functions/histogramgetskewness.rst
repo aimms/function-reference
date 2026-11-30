@@ -5,6 +5,10 @@
 HistogramGetSkewness
 ====================
 
+.. meta::
+   :description: The function HistogramGetSkewness returns the skewness of all observations in a histogram. See its syntax, arguments, return value and an example.
+   :keywords: HistogramGetSkewness, aimms function, Histogram Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`HistogramGetSkewness` returns the skewness of all
 observations in a histogram.
 

@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackBranch
 ================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackBranch installs a callback that runs after a branch is selected, before it is carried out, during a MIP solve.
+   :keywords: GMP::Instance::SetCallbackBranch, GMP::Instance, SetCallbackBranch, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackBranch` installs a callback
 procedure to be called after a branch has been selected but before the
 branch is carried out during the MIP optimization. In the callback

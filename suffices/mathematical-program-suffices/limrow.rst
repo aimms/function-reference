@@ -3,6 +3,10 @@
 .limrow
 =======
 
+.. meta::
+   :description: The suffix .limrow limits the number of rows printed in the constraint listing per symbolic constraint. Part of the aimms Function Reference.
+   :keywords: limrow, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

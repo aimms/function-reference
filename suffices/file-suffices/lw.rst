@@ -3,6 +3,10 @@
 .lw
 ===
 
+.. meta::
+   :description: The file suffix .lw controls the field width of elements when you write them to a file. See its datatype, dimension and how to use it in your model.
+   :keywords: lw, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

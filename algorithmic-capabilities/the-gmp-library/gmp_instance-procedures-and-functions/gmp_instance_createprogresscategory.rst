@@ -5,6 +5,10 @@
 GMP::Instance::CreateProgressCategory
 =====================================
 
+.. meta::
+   :description: The function GMP::Instance::CreateProgressCategory creates a new GMP progress category for a generated mathematical program.
+   :keywords: GMP::Instance::CreateProgressCategory, GMP::Instance, CreateProgressCategory, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::CreateProgressCategory` creates a new GMP
 progress category for a generated mathematical program. This progress
 category can be used to display GMP related information in the progress

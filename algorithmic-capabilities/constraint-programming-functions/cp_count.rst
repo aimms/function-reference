@@ -5,6 +5,10 @@
 cp::Count
 =========
 
+.. meta::
+   :description: The function cp::Count can be used to restrict the number of occurrences of a particular value in (a slice of) an indexed identifier or expression.
+   :keywords: cp::Count, cp, Count, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::Count` can be used to restrict the number of
 occurrences of a particular value in (a slice of) an indexed identifier
 or expression. This function is typically used in constraints that

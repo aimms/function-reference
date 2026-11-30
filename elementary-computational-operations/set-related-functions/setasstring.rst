@@ -5,6 +5,10 @@
 SetAsString
 ===========
 
+.. meta::
+   :description: With the function SetAsString you can cast a set expression to a string. See its syntax, arguments, return value and an example.
+   :keywords: SetAsString, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`SetAsString` you can cast a set expression to a string.
 
 .. code-block:: aimms

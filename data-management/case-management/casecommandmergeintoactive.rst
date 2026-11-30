@@ -5,6 +5,10 @@
 CaseCommandMergeIntoActive
 ==========================
 
+.. meta::
+   :description: The procedure CaseCommandMergeIntoActive executes the same code that is behind the menu command Data-Load Case-Merging into Active in the IDE by default.
+   :keywords: CaseCommandMergeIntoActive, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseCommandMergeIntoActive` executes the same code that
 is behind the menu command **Data-Load Case-Merging into Active** in the
 IDE by default (please note that you can override items in the **Data**

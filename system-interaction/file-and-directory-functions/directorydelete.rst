@@ -5,6 +5,10 @@
 DirectoryDelete
 ===============
 
+.. meta::
+   :description: The procedure DirectoryDelete deletes a directory from your disk. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryDelete, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryDelete` deletes a directory from your disk. If
 this directory contains files, then these files are deleted as well.
 

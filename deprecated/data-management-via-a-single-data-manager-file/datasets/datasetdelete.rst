@@ -5,6 +5,10 @@
 DatasetDelete
 =============
 
+.. meta::
+   :description: The procedure DatasetDelete deletes a specific dataset node from the Data Management tree. See its syntax, arguments, return value and an example.
+   :keywords: DatasetDelete, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetDelete` deletes a specific dataset node from the
 Data Management tree.
 

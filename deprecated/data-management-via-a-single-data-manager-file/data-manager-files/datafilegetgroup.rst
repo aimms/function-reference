@@ -5,6 +5,10 @@
 DataFileGetGroup
 ================
 
+.. meta::
+   :description: With the procedure DataFileGetGroup you can obtain the group name associated with the user that currently owns a specific case or dataset.
+   :keywords: DataFileGetGroup, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileGetGroup` you can obtain the group name
 associated with the user that currently owns a specific case or dataset.
 

@@ -5,6 +5,10 @@
 PriceDecimal
 ============
 
+.. meta::
+   :description: The function PriceDecimal converts a price written as a fraction, such as a security price, to a decimal price, given the fraction base.
+   :keywords: PriceDecimal, aimms function, General Conversions, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`PriceDecimal` converts a price expressed as a fractional
 number to a price expressed as a decimal number depending on the input
 parameter *FractionBase*.

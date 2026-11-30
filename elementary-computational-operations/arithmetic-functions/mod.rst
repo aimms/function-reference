@@ -5,6 +5,10 @@
 Mod
 ===
 
+.. meta::
+   :description: The function Mod returns the remainder of dividing one scalar numerical expression by another in aimms. See its syntax, arguments and return value.
+   :keywords: Mod, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Mod(

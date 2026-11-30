@@ -5,6 +5,10 @@
 AllNonLinearConstraints
 =======================
 
+.. meta::
+   :description: The predefined set AllNonLinearConstraints contains the names of all non-linear constraints within an aimms model. Part of the aimms Function Reference.
+   :keywords: AllNonLinearConstraints, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllNonLinearConstraints` contains the names of all
 non-linear constraints within an AIMMS model.
 

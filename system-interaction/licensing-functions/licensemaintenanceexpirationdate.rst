@@ -5,6 +5,10 @@
 LicenseMaintenanceExpirationDate
 ================================
 
+.. meta::
+   :description: The procedure LicenseMaintenanceExpirationDate returns the maintenance expiration date of the current aimms license. Part of the aimms Function Reference.
+   :keywords: LicenseMaintenanceExpirationDate, aimms procedure, Licensing Functions, System Interaction, function reference
+
 The procedure :aimms:func:`LicenseMaintenanceExpirationDate` returns the
 maintenance expiration date of the current AIMMS license.
 

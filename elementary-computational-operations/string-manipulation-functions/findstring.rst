@@ -5,6 +5,10 @@
 FindString
 ==========
 
+.. meta::
+   :description: The function FindString searches for the occurrence of a substring (a key) within a search string. See its syntax, arguments, return value and an example.
+   :keywords: FindString, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`FindString` searches for the occurrence of a substring
 (a key) within a search string.
 

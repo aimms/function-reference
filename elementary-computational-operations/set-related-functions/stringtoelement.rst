@@ -5,6 +5,10 @@
 StringToElement
 ===============
 
+.. meta::
+   :description: With the function StringToElement you can convert a string into an (existing) element of a set. See its syntax, arguments, return value and an example.
+   :keywords: StringToElement, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`StringToElement` you can convert a string into an
 (existing) element of a set.
 

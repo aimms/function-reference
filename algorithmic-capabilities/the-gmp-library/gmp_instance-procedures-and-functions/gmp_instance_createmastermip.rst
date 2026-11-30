@@ -5,6 +5,10 @@
 GMP::Instance::CreateMasterMIP
 ==============================
 
+.. meta::
+   :description: The function GMP::Instance::CreateMasterMIP creates a Master MIP copy of the specified generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::CreateMasterMIP, GMP::Instance, CreateMasterMIP, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::CreateMasterMIP` creates a Master MIP
 copy of the specified generated mathematical program. The copy will
 remove all nonlinear rows from the GMP.

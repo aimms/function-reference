@@ -5,6 +5,10 @@
 HistogramGetAverage
 ===================
 
+.. meta::
+   :description: The function HistogramGetAverage returns the arithmetic mean of all observations in a histogram. See its syntax, arguments, return value and an example.
+   :keywords: HistogramGetAverage, aimms function, Histogram Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`HistogramGetAverage` returns the arithmetic mean of all
 observations in a histogram.
 

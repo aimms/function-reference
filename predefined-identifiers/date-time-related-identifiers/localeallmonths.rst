@@ -5,6 +5,10 @@
 LocaleAllMonths
 ===============
 
+.. meta::
+   :description: The predefined set LocaleAllMonths contains the unabbreviated names of all months according the current system locale. Part of the aimms Function Reference.
+   :keywords: LocaleAllMonths, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`LocaleAllMonths` contains the unabbreviated names
 of all months according the current system locale.
 

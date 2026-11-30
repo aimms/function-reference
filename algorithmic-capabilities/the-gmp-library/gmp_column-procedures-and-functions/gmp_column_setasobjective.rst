@@ -5,6 +5,10 @@
 GMP::Column::SetAsObjective
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Column::SetAsObjective sets a column as the new objective of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::SetAsObjective, GMP::Column, SetAsObjective, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetAsObjective` sets a column as the new
 objective of a generated mathematical program.
 

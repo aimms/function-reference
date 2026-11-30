@@ -5,6 +5,10 @@
 GMP::Instance::SaveState
 ========================
 
+.. meta::
+   :description: With the procedure GMP::Instance::SaveState you can save the current state of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::SaveState, GMP::Instance, SaveState, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 With the procedure :aimms:func:`GMP::Instance::SaveState` you can save the current state of
 a generated mathematical program. Later on, after manipulating the generated mathematical
 program, you can restore this state by calling :aimms:func:`GMP::Instance::RestoreState`.

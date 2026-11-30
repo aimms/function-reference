@@ -5,6 +5,10 @@
 GMP::Coefficient::SetRaw
 ========================
 
+.. meta::
+   :description: The procedure GMP::Coefficient::SetRaw sets the value of a range of (linear) coefficients for a group of columns and rows in a generated mathematical program.
+   :keywords: GMP::Coefficient::SetRaw, GMP::Coefficient, SetRaw, aimms procedure, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Coefficient::SetRaw` sets the value of a range
 of (linear) coefficients for a group of columns and rows in a generated
 mathematical program.

@@ -5,6 +5,10 @@
 Exponential
 ===========
 
+.. meta::
+   :description: The function Exponential draws a random value from an exponential distribution. See its syntax, arguments, return value and an example.
+   :keywords: Exponential, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Exponential` draws a random value from an exponential
 distribution.
 

@@ -5,6 +5,10 @@
 GMP::Solver::SetEnvironmentStringParameter
 ==========================================
 
+.. meta::
+   :description: The procedure GMP::Solver::SetEnvironmentStringParameter sets a string-valued parameter that is used when a solver environment starts.
+   :keywords: GMP::Solver::SetEnvironmentStringParameter, GMP::Solver, SetEnvironmentStringParameter, aimms procedure, GMP::Solver Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Solver::SetEnvironmentStringParameter` can be used to
   set a string-valued parameter to be used for starting a solver environment. This
   procedure is typically used for solvers running on a remote server or a cloud system.

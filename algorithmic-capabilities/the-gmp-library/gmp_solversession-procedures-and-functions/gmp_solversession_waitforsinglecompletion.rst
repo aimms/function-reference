@@ -5,6 +5,10 @@
 GMP::SolverSession::WaitForSingleCompletion
 ===========================================
 
+.. meta::
+   :description: The routine GMP::SolverSession::WaitForSingleCompletion has a set of objects as its input. See its syntax, arguments, return value and an example.
+   :keywords: GMP::SolverSession::WaitForSingleCompletion, GMP::SolverSession, WaitForSingleCompletion, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The routine :aimms:func:`GMP::SolverSession::WaitForSingleCompletion` has a set of
 objects as its input. The set of objects may contain solver sessions
 that are asynchronous executing and events. This routine lets AIMMS

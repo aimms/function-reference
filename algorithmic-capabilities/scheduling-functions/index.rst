@@ -1,6 +1,10 @@
 Scheduling Functions
 --------------------
 
+.. meta::
+   :description: The scheduling functions of aimms for activities and resources, such as cp::BeginAtEnd and cp::Span, with a link to the reference page of each one.
+   :keywords: Scheduling Functions, overview, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following functions for scheduling:
 
 .. toctree::

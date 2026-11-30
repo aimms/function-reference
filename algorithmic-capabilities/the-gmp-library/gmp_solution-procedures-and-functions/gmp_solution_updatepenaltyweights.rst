@@ -5,6 +5,10 @@
 GMP::Solution::UpdatePenaltyWeights
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Solution::UpdatePenaltyWeights updates the penalty weights stored as shadow prices in a solution of a generated program.
+   :keywords: GMP::Solution::UpdatePenaltyWeights, GMP::Solution, UpdatePenaltyWeights, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::UpdatePenaltyWeights` updates the
 penalty weights which are stored as shadow prices in a first solution of
 a generated mathematical program. The shadow price of a row in this

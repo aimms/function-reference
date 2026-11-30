@@ -5,6 +5,10 @@
 AllDataSourceProperties
 =======================
 
+.. meta::
+   :description: The predefined set AllDataSourceProperties contains all datasource properties, which can be queried using the function GetDataSourceProperty.
+   :keywords: AllDataSourceProperties, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDataSourceProperties` contains all datasource
 properties, which can be queried using the function
 :aimms:func:`GetDataSourceProperty`.

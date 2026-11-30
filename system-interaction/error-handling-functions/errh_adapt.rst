@@ -5,6 +5,10 @@
 errh::Adapt
 ===========
 
+.. meta::
+   :description: The procedure errh::Adapt adapts an error with the specified information. See its syntax, arguments, return value and an example.
+   :keywords: errh::Adapt, errh, Adapt, aimms function, Error Handling Functions, System Interaction, function reference
+
 The procedure :aimms:func:`errh::Adapt` adapts an error with the specified
 information.
 

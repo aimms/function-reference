@@ -5,6 +5,10 @@
 FindNthString
 =============
 
+.. meta::
+   :description: The function FindNthString searches for the n-th occurrence of a substring (a key) within a search string. Part of the aimms Function Reference.
+   :keywords: FindNthString, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`FindNthString` searches for the :math:`n`-th occurrence
 of a substring (a key) within a search string.
 

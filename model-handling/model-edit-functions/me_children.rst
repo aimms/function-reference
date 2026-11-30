@@ -5,6 +5,10 @@
 me::Children
 ============
 
+.. meta::
+   :description: The procedure me::Children returns the number of children of a runtime identifier and fills an output parameter with those children.
+   :keywords: me::Children, me, Children, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::Children` returns the number of children of a
 runtime identifier and fills an output parameter with those children.
 

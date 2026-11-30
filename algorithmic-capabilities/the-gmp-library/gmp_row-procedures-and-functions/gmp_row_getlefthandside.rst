@@ -5,6 +5,10 @@
 GMP::Row::GetLeftHandSide
 =========================
 
+.. meta::
+   :description: The function GMP::Row::GetLeftHandSide returns the left hand side of a row in a generated mathematical program; it does not return the row's level value.
+   :keywords: GMP::Row::GetLeftHandSide, GMP::Row, GetLeftHandSide, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The function :aimms:func:`GMP::Row::GetLeftHandSide` returns the left-hand-side
   value of a row as present in the generated mathematical program. This
   function is typically used for ranged constraints.

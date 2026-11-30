@@ -12,6 +12,10 @@
 Spreadsheet::SaveWorkbook
 =========================
 
+.. meta::
+   :description: The procedure Spreadsheet::SaveWorkbook saves the specified Excel or OpenOffice Calc workbook. See its syntax, arguments, return value and an example.
+   :keywords: Spreadsheet::SaveWorkbook, Spreadsheet, SaveWorkbook, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::SaveWorkbook` saves the specified Excel or
 OpenOffice Calc workbook. The workbook is saved with the name under
 which it is known in AIMMS, unless the *SaveAsName* argument is

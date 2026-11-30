@@ -5,6 +5,10 @@
 AllRowTypes
 ===========
 
+.. meta::
+   :description: The predefined set AllRowTypes contains the collection of all possible row types and is the superset of . See its definition and how to use it in your model.
+   :keywords: AllRowTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllRowTypes` contains the collection of all
 possible row types and is the superset of .
 

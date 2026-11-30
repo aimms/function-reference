@@ -5,6 +5,10 @@
 DialogAsk
 =========
 
+.. meta::
+   :description: The procedure DialogAsk displays a small dialog box containing a message and two or three buttons. See its syntax, arguments, return value and an example.
+   :keywords: DialogAsk, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogAsk` displays a small dialog box containing a
 message and two or three buttons. Usually these buttons are an **OK**
 and **Cancel**, or **Yes**, **No** and **Cancel**, but they can contain

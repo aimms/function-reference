@@ -5,6 +5,10 @@
 LicenseType
 ===========
 
+.. meta::
+   :description: The procedure LicenseType returns the type and size of the current aimms license. See its syntax, arguments, return value and an example.
+   :keywords: LicenseType, aimms procedure, Licensing Functions, System Interaction, function reference
+
 The procedure :aimms:func:`LicenseType` returns the type and size of the current
 AIMMS license.
 

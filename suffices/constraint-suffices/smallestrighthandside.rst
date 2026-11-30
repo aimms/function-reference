@@ -3,6 +3,10 @@
 .SmallestRightHandSide
 ======================
 
+.. meta::
+   :description: The constraint suffix .SmallestRightHandSide holds the smallest right hand side for which the optimal basis stays the same, from a sensitivity analysis.
+   :keywords: SmallestRightHandSide, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

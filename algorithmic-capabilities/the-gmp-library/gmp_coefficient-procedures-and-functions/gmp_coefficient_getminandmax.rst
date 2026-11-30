@@ -5,6 +5,10 @@
 GMP::Coefficient::GetMinAndMax
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Coefficient::GetMinAndMax determines the minimum and maximum value of (linear) coefficients in a generated mathematical program.
+   :keywords: GMP::Coefficient::GetMinAndMax, GMP::Coefficient, GetMinAndMax, aimms procedure, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Coefficient::GetMinAndMax` determines the minimum and maximum value of (linear) coefficients
 in a generated mathematical program. The domain of this evaluation is indicated by the given row and column sets.
 

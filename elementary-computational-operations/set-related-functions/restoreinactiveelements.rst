@@ -5,6 +5,10 @@
 RestoreInactiveElements
 =======================
 
+.. meta::
+   :description: The procedure RestoreInactiveElements finds and restores elements removed from a set for which inactive data still exists in given identifiers.
+   :keywords: RestoreInactiveElements, aimms procedure, Set Related Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:procedure:`RestoreInactiveElements` finds and restores all
 elements that were previously removed from a particular set, but for
 which inactive data still exists in a given collection of indexed model

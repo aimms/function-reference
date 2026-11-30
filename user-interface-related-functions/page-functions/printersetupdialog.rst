@@ -5,6 +5,10 @@
 PrinterSetupDialog
 ==================
 
+.. meta::
+   :description: With the procedure PrinterSetupDialog you can open the standard printer setup dialog. See its syntax, arguments, return value and an example.
+   :keywords: PrinterSetupDialog, aimms function, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PrinterSetupDialog` you can open the standard
 printer setup dialog. This same dialog is also available via the menu
 command ``File - Print Setup``.

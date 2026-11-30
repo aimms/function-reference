@@ -5,6 +5,10 @@
 AllDatabaseTables
 =================
 
+.. meta::
+   :description: The predefined set AllDatabaseTables contains the names of all database tables declared within an aimms model. Part of the aimms Function Reference.
+   :keywords: AllDatabaseTables, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDatabaseTables` contains the names of all
 database tables declared within an AIMMS model.
 

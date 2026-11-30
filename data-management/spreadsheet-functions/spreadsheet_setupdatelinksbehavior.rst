@@ -12,6 +12,10 @@
 Spreadsheet::SetUpdateLinksBehavior
 ===================================
 
+.. meta::
+   :description: The procedure Spreadsheet::SetUpdateLinksBehavior sets how Excel or OpenOffice Calc workbooks with links to other workbooks are opened.
+   :keywords: Spreadsheet::SetUpdateLinksBehavior, Spreadsheet, SetUpdateLinksBehavior, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 This procedure specifies how Excel or OpenOffice Calc workbooks
 containing links to other workbooks should be opened. In the Excel case,
 such links can be either links to external workbooks or to remote

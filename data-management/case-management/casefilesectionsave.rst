@@ -5,6 +5,10 @@
 CaseFileSectionSave
 ===================
 
+.. meta::
+   :description: The procedure CaseFileSectionSave saves data to a user-defined section of a case file, in addition to the main data area that CaseFileSave writes.
+   :keywords: CaseFileSectionSave, aimms procedure, Case Management, Data Management, function reference
+
 Beside the main data area in a case file, which is written using the
 function :aimms:func:`CaseFileSave`, you can store additional data in user defined
 sections of the case file. To save data in a user section, you call the

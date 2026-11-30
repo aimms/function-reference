@@ -5,6 +5,10 @@
 GMP::Instance::CreateFeasibility
 ================================
 
+.. meta::
+   :description: The function GMP::Instance::CreateFeasibility creates a feasibility problem for a generated mathematical program, for linear and nonlinear problems.
+   :keywords: GMP::Instance::CreateFeasibility, GMP::Instance, CreateFeasibility, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The function :aimms:func:`GMP::Instance::CreateFeasibility` creates a
   mathematical program that is the feasibility problem of a generated
   mathematical program. Its main purpose is to identify infeasibilities

@@ -5,6 +5,10 @@
 SetElementAdd
 =============
 
+.. meta::
+   :description: With the procedure SetElementAdd you can add new elements to a one-dimensional set. See its syntax, arguments, return value and an example.
+   :keywords: SetElementAdd, aimms procedure, Set Related Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:procedure:`SetElementAdd` you can add new elements to a one-dimensional set.
 When you apply :aimms:procedure:`SetElementAdd` to a root set, the element will be
 added to that root set. When you apply it to a subset, the element will

@@ -5,6 +5,10 @@
 ReferencedIdentifiers
 =====================
 
+.. meta::
+   :description: The function ReferencedIdentifiers determines which identifiers are used in the specified attributes of a subset of AllIdentifiers.
+   :keywords: ReferencedIdentifiers, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`ReferencedIdentifiers` determines which identifiers are
 used in the specified attributes of a subset of :aimms:set:`AllIdentifiers`.
 

@@ -3,6 +3,10 @@
 .NumberOfConstraints
 ====================
 
+.. meta::
+   :description: The mathematical program suffix .NumberOfConstraints contains the number of individual constraints in the generated mathematical program.
+   :keywords: NumberOfConstraints, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

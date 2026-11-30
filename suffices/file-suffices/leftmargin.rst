@@ -3,6 +3,10 @@
 .LeftMargin
 ===========
 
+.. meta::
+   :description: The .LeftMargin is the left margin in number of characters. See its datatype, dimension and how to use it in your model.
+   :keywords: LeftMargin, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

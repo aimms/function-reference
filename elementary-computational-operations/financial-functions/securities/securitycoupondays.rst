@@ -5,6 +5,10 @@
 SecurityCouponDays
 ==================
 
+.. meta::
+   :description: The function SecurityCouponDays returns the number of days of the coupon period in which settlement date falls. Part of the aimms Function Reference.
+   :keywords: SecurityCouponDays, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityCouponDays` returns the number of days of the
 coupon period in which settlement date falls. In other words the number
 of days from the last coupon-date previous to settlement date until the

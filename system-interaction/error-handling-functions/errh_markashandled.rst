@@ -5,6 +5,10 @@
 errh::MarkAsHandled
 ===================
 
+.. meta::
+   :description: The procedure errh::MarkAsHandled marks or unmarks an error as handled. See its syntax, arguments, return value and an example.
+   :keywords: errh::MarkAsHandled, errh, MarkAsHandled, aimms function, Error Handling Functions, System Interaction, function reference
+
 The procedure :aimms:func:`errh::MarkAsHandled` marks or unmarks an error as
 handled.
 

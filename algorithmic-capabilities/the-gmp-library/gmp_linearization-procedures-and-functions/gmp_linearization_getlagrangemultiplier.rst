@@ -5,6 +5,10 @@
 GMP::Linearization::GetLagrangeMultiplier
 =========================================
 
+.. meta::
+   :description: The function GMP::Linearization::GetLagrangeMultiplier returns the Lagrange multiplier used when a linearization row was added to a generated program.
+   :keywords: GMP::Linearization::GetLagrangeMultiplier, GMP::Linearization, GetLagrangeMultiplier, aimms function, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Linearization::GetLagrangeMultiplier` returns the
 Lagrange multiplier used when adding the linearization of a row to a
 generated mathematical program. (In other words, the marginal value of

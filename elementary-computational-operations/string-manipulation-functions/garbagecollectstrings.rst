@@ -5,6 +5,10 @@
 GarbageCollectStrings
 =====================
 
+.. meta::
+   :description: The procedure GarbageCollectStrings removes any unused strings in the internal data structures of aimms. See its syntax, arguments, return value and an example.
+   :keywords: GarbageCollectStrings, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`GarbageCollectStrings` removes any unused strings in
 the internal data structures of AIMMS. If you do not call this procedure
 explicitly, AIMMS performs an automatic garbage collect at certain

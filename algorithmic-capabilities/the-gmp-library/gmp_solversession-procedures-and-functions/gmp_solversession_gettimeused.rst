@@ -5,6 +5,10 @@
 GMP::SolverSession::GetTimeUsed
 ===============================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetTimeUsed returns the elapsed time (in 1/100th seconds) needed to execute a solver session.
+   :keywords: GMP::SolverSession::GetTimeUsed, GMP::SolverSession, GetTimeUsed, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetTimeUsed` returns the elapsed
 time (in 1/100th seconds) needed to execute a solver session.
 

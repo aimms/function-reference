@@ -5,6 +5,10 @@
 GMP::Benders::UpdateSubProblem
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Benders::UpdateSubProblem updates a Benders' subproblem using the solution of a Benders' master problem.
+   :keywords: GMP::Benders::UpdateSubProblem, GMP::Benders, UpdateSubProblem, aimms procedure, GMP::Benders Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Benders::UpdateSubProblem` updates a Benders'
 subproblem (or the corresponding feasibility problem) using the solution
 of a Benders' master problem. This procedure is typically used in a

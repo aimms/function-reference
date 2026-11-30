@@ -5,6 +5,10 @@
 LicenseNumber
 =============
 
+.. meta::
+   :description: The procedure LicenseNumber returns the license number of the current aimms license. See its syntax, arguments, return value and an example.
+   :keywords: LicenseNumber, aimms procedure, Licensing Functions, System Interaction, function reference
+
 The procedure :aimms:func:`LicenseNumber` returns the license number of the
 current AIMMS license.
 

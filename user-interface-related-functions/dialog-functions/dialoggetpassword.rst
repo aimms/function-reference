@@ -5,6 +5,10 @@
 DialogGetPassword
 =================
 
+.. meta::
+   :description: The procedure DialogGetPassword displays a small dialog box in which the user can enter a password string. Part of the aimms Function Reference.
+   :keywords: DialogGetPassword, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetPassword` displays a small dialog box in which
 the user can enter a password string. In the dialog box the string is
 presented by a sequence of asterisks. The dialog box remains on the

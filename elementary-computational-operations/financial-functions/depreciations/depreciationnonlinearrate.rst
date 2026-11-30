@@ -5,6 +5,10 @@
 DepreciationNonLinearRate
 =========================
 
+.. meta::
+   :description: The function DepreciationNonLinearRate returns the depreciation of an asset for the specified period, using factor-declining depreciation.
+   :keywords: DepreciationNonLinearRate, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationNonLinearRate` returns the depreciation of
 an asset for the specified period, using factor-declining depreciation.
 The *DepreciationRate* determines the factor. The accounting periods

@@ -3,6 +3,10 @@
 Deprecated Language Elements
 ============================
 
+.. meta::
+   :description: Deprecated aimms language elements that still work but may be removed in a future version of aimms, with a link to the reference page of each one.
+   :keywords: Deprecated Language Elements, overview, Deprecated, aimms, function reference
+
 The current implementation of AIMMS supports the following deprecated
 features, but it may cease to do so in a future implementation. The
 current implementation does so to support converted ``GAMS`` and AIMMS 2

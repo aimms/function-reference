@@ -5,6 +5,10 @@
 errh::Attribute
 ===============
 
+.. meta::
+   :description: The function errh::Attribute returns the attribute of the identifier or node in which the error occurred. Part of the aimms Function Reference.
+   :keywords: errh::Attribute, errh, Attribute, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Attribute` returns the attribute 
 of the identifier or node in which the error occurred.
 

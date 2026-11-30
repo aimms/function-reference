@@ -5,6 +5,10 @@
 CaseTypeCategories
 ==================
 
+.. meta::
+   :description: The procedure CaseTypeCategories retrieves the sub-collection of data categories that is included in a specific case type.
+   :keywords: CaseTypeCategories, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseTypeCategories` retrieves the sub-collection of
 data categories that is included in a specific case type.
 

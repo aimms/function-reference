@@ -5,6 +5,10 @@
 GMP::Tuning::TuneSingleGMP
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Tuning::TuneSingleGMP tunes the solver options for a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Tuning::TuneSingleGMP, GMP::Tuning, TuneSingleGMP, aimms procedure, GMP::Tuning Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Tuning::TuneSingleGMP` tunes the solver options
 for a generated mathematical program.
 

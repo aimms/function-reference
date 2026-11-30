@@ -5,6 +5,10 @@
 Sinh
 ====
 
+.. meta::
+   :description: The function Sinh returns the hyperbolic sine of a scalar numerical expression in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Sinh, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Sinh(

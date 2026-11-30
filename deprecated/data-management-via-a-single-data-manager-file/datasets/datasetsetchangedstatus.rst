@@ -5,6 +5,10 @@
 DatasetSetChangedStatus
 =======================
 
+.. meta::
+   :description: The procedure DatasetSetChangedStatus can set the status of a data category to either changed or unchanged. Part of the aimms Function Reference.
+   :keywords: DatasetSetChangedStatus, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSetChangedStatus` can set the status of a data
 category to either changed or unchanged.
 

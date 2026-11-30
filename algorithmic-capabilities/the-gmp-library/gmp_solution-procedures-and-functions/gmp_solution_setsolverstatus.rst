@@ -5,6 +5,10 @@
 GMP::Solution::SetSolverStatus
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetSolverStatus sets the solver status of a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::SetSolverStatus, GMP::Solution, SetSolverStatus, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SetSolverStatus` sets the solver status
 of a solution in the solution repository of a generated mathematical
 program.

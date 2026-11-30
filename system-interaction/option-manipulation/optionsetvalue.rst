@@ -5,6 +5,10 @@
 OptionSetValue
 ==============
 
+.. meta::
+   :description: With the procedure OptionSetValue you can set the value of a numeric aimms option. See its syntax, arguments, return value and an example.
+   :keywords: OptionSetValue, aimms procedure, Option Manipulation, System Interaction, function reference
+
 With the procedure :aimms:func:`OptionSetValue` you can set the value of a numeric
 AIMMS option. The value assigned to the option must be contained in the
 option range displayed in the AIMMS **Options** dialog box.

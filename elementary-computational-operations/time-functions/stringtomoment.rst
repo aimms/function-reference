@@ -5,6 +5,10 @@
 StringToMoment
 ==============
 
+.. meta::
+   :description: The function StringToMoment converts a given time string (in a free time format) to the elapsed time with a respect to a specific reference date.
+   :keywords: StringToMoment, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringToMoment` converts a given time string (in a free
 time format) to the elapsed time with a respect to a specific reference
 date.

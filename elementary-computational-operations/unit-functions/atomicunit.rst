@@ -5,6 +5,10 @@
 AtomicUnit
 ==========
 
+.. meta::
+   :description: With the function AtomicUnit you can retrieve the atomic unit expression corresponding to the unit expression passed as the argument to the function.
+   :keywords: AtomicUnit, aimms function, Unit Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`AtomicUnit` you can retrieve the atomic unit
 expression corresponding to the unit expression passed as the argument
 to the function.

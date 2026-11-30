@@ -3,6 +3,10 @@
 .domlim
 =======
 
+.. meta::
+   :description: When the number of domain violations during the optimization of a nonlinear program exceeds the value of the suffix .domlim the solution process is stopped.
+   :keywords: domlim, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

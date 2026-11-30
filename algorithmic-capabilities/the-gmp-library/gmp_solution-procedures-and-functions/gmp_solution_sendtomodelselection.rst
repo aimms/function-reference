@@ -5,6 +5,10 @@
 GMP::Solution::SendToModelSelection
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Solution::SendToModelSelection sets a selection of model identifiers to the values of a solution in the solution repository.
+   :keywords: GMP::Solution::SendToModelSelection, GMP::Solution, SendToModelSelection, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SendToModelSelection` initializes a part
 of the model identifiers with the values in the solution from the
 solution repository of a generated mathematical program.

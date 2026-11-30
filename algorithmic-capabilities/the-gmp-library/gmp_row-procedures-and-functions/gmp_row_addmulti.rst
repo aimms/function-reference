@@ -5,6 +5,10 @@
 GMP::Row::AddMulti
 ==================
 
+.. meta::
+   :description: The procedure GMP::Row::AddMulti adds a group of empty rows, belonging to a constraint, to the matrix of a generated mathematical program.
+   :keywords: GMP::Row::AddMulti, GMP::Row, AddMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::AddMulti` adds a group of empty rows, belonging to a constraint,
 to the matrix of a generated mathematical program.
 

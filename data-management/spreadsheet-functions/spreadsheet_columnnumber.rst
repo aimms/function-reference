@@ -12,6 +12,10 @@
 Spreadsheet::ColumnNumber
 =========================
 
+.. meta::
+   :description: The function Spreadsheet::ColumnNumber returns the number of the Excel or OpenOffice Calc column with the given name. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::ColumnNumber, Spreadsheet, ColumnNumber, aimms function, Spreadsheet Functions, Data Management, function reference
+
 The function :aimms:func:`Spreadsheet::ColumnNumber` returns the number of the
 Excel or OpenOffice Calc column with the given name.
 

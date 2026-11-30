@@ -5,6 +5,10 @@
 GMP::Linearization::GetWeight
 =============================
 
+.. meta::
+   :description: The function GMP::Linearization::GetWeight returns the weight of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::GetWeight, GMP::Linearization, GetWeight, aimms function, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Linearization::GetWeight` returns the weight of a
 linearization of a row in a generated mathematical program. The weight
 of a linearization is defined as the objective coefficient of the column

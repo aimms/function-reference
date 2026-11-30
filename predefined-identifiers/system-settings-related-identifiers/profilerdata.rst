@@ -5,6 +5,10 @@
 ProfilerData
 ============
 
+.. meta::
+   :description: The predefined parameter ProfilerData can be used by aimms to store profiling information about the execution of procedures and the updating of definitions.
+   :keywords: ProfilerData, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined parameter :aimms:set:`ProfilerData` can be used by AIMMS to store
 profiling information about the execution of procedures and the updating
 of definitions.

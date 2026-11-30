@@ -5,6 +5,10 @@
 StartTransaction
 ================
 
+.. meta::
+   :description: The procedure StartTransaction starts a database transaction around several WRITE statements, so you can commit or roll them back together.
+   :keywords: StartTransaction, aimms procedure, Database Functions, Data Management, function reference
+
 By default, AIMMS places a transaction around any *single* ``WRITE``
 statement to a database table. In this way, AIMMS makes sure that the
 complete ``WRITE`` statement can be rolled back in the event of a

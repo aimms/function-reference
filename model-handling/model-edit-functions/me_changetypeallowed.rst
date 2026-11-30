@@ -5,6 +5,10 @@
 me::ChangeTypeAllowed
 =====================
 
+.. meta::
+   :description: The function me::ChangeTypeAllowed returns 1 if the type of runtime identifier runtimeId can be changed into type newType.
+   :keywords: me::ChangeTypeAllowed, me, ChangeTypeAllowed, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::ChangeTypeAllowed` returns 1 if the type of runtime
 identifier ``runtimeId`` can be changed into type ``newType``.
 

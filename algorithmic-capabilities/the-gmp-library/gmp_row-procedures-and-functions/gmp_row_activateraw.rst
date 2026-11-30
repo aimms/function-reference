@@ -5,6 +5,10 @@
 GMP::Row::ActivateRaw
 =====================
 
+.. meta::
+   :description: The procedure GMP::Row::ActivateRaw activates a group of deactivated rows in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::ActivateRaw, GMP::Row, ActivateRaw, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::ActivateRaw` activates a group of deactivated rows
 in a generated mathematical program.
 

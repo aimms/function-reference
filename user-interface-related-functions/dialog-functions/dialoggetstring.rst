@@ -5,6 +5,10 @@
 DialogGetString
 ===============
 
+.. meta::
+   :description: The procedure DialogGetString displays a small dialog in which the user can enter a text string. See its syntax, arguments, return value and an example.
+   :keywords: DialogGetString, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetString` displays a small dialog in which the
 user can enter a text string. The dialog remains on the screen (and thus
 halts the execution) until the user presses either the **OK** or the

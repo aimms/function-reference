@@ -3,6 +3,10 @@
 .nd
 ===
 
+.. meta::
+   :description: The file suffix .nd controls the number of decimals of numbers written to a file. See its datatype, dimension and how to use it in your model.
+   :keywords: nd, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

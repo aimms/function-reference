@@ -5,6 +5,10 @@
 GMP::Row::GetRightHandSideRaw
 =============================
 
+.. meta::
+   :description: The procedure GMP::Row::GetRightHandSideRaw returns the right-hand-side values of a given set of rows in a generated mathematical program in one call.
+   :keywords: GMP::Row::GetRightHandSideRaw, GMP::Row, GetRightHandSideRaw, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:procedure:`GMP::Row::GetRightHandSideRaw` retrieves 
 a collection of right-hand-side values corresponding to a given set of row 
 numbers in the generated mathematical program.

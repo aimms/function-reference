@@ -5,6 +5,10 @@
 ProfilerContinue
 ================
 
+.. meta::
+   :description: The procedure ProfilerContinue continues measuring the execution time of statements and definitions. See its syntax, arguments, return value and an example.
+   :keywords: ProfilerContinue, aimms function, Profiler and Debugger, Development Support, function reference
+
 The procedure :aimms:func:`ProfilerContinue` continues measuring the execution
 time of statements and definitions.
 

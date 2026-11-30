@@ -5,6 +5,10 @@
 DataFileGetComment
 ==================
 
+.. meta::
+   :description: The procedure DataFileGetComment returns the comment of a case or dataset, an element of the integer set AllDataFiles managed by the data manager.
+   :keywords: DataFileGetComment, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The predefined set :aimms:set:`AllDataFiles` (and its subsets :aimms:set:`AllCases` and
 :aimms:set:`AllDataSets`), is an integer set. The mapping of these integers onto
 the cases and datasets in the project is maintained by the data manager,

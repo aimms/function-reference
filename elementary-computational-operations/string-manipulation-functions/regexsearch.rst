@@ -5,6 +5,10 @@
 RegexSearch
 ===========
 
+.. meta::
+   :description: The function RegexSearch tells if there is a substring in the search string that matches the regex pattern. Part of the aimms Function Reference.
+   :keywords: RegexSearch, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`RegexSearch` tells if there is a substring in the search
 string that matches the regex pattern.
 

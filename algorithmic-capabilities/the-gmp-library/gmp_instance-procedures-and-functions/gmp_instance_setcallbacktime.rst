@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackTime
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackTime installs a callback procedure that is called after a specified number of (elapsed) seconds.
+   :keywords: GMP::Instance::SetCallbackTime, GMP::Instance, SetCallbackTime, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackTime` installs a callback
 procedure that is called after a specified number of (elapsed) seconds.
 By default this callback procedure is called every two seconds.

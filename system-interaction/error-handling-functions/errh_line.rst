@@ -5,6 +5,10 @@
 errh::Line
 ==========
 
+.. meta::
+   :description: The function errh::Line returns the line number in the file or attribute in which the error occured. See its syntax, arguments, return value and an example.
+   :keywords: errh::Line, errh, Line, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Line` returns the line number in the file or
 attribute in which the error occured.
 

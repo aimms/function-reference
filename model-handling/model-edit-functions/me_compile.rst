@@ -5,6 +5,10 @@
 me::Compile
 ===========
 
+.. meta::
+   :description: The procedure me::Compile compiles a runtime identifier and all runtime identifiers below that identifier. Part of the aimms Function Reference.
+   :keywords: me::Compile, me, Compile, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::Compile` compiles a runtime identifier and all
 runtime identifiers below that identifier. If that runtime identifier is
 a runtime library, all procedures can be run and set/parameter

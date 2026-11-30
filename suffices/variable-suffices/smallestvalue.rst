@@ -3,6 +3,10 @@
 .SmallestValue
 ==============
 
+.. meta::
+   :description: The variable suffix .SmallestValue holds the smallest value of a variable for which the objective value stays the same, from a value range sensitivity analysis.
+   :keywords: SmallestValue, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

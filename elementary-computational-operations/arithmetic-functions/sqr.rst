@@ -5,6 +5,10 @@
 Sqr
 ===
 
+.. meta::
+   :description: The function Sqr returns the square of a scalar numerical expression in aimms. See its syntax, arguments, return value and an example of its use.
+   :keywords: Sqr, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Sqr(

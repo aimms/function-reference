@@ -5,6 +5,10 @@
 ListingFileDelete
 =================
 
+.. meta::
+   :description: The function ListingFileDelete deletes the current contents of the listing file associated with an aimms project. Part of the aimms Function Reference.
+   :keywords: ListingFileDelete, aimms function, Deprecated aimms 220 Functions, Deprecated, function reference
+
 The function :aimms:func:`ListingFileDelete` deletes the current contents of the
 listing file associated with an AIMMS project.
 

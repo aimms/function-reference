@@ -5,6 +5,10 @@
 CharacterNumber
 ===============
 
+.. meta::
+   :description: The function CharacterNumber returns the character number of the first character in a string. See its syntax, arguments, return value and an example.
+   :keywords: CharacterNumber, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`CharacterNumber` returns the character number of the
 first character in a string. It returns 0 for the empty string.
 

@@ -5,6 +5,10 @@
 CaseCreateDifferenceFile
 ========================
 
+.. meta::
+   :description: With the procedure CaseCreateDifferenceFile you can create an aimms input file containing the differences between the current data and a reference case.
+   :keywords: CaseCreateDifferenceFile, aimms function, Case Management, Data Management, function reference
+
 With the procedure :aimms:func:`CaseCreateDifferenceFile` you can create an AIMMS
 input file containing the differences between the current data and a
 reference case.

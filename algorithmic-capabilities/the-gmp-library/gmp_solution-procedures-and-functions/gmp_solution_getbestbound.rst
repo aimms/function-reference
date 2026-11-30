@@ -5,6 +5,10 @@
 GMP::Solution::GetBestBound
 ===========================
 
+.. meta::
+   :description: The function GMP::Solution::GetBestBound returns the best known bound on a solution. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Solution::GetBestBound, GMP::Solution, GetBestBound, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetBestBound` returns the the best known
 bound on a solution.
 

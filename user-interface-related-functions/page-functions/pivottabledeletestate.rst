@@ -5,6 +5,10 @@
 PivotTableDeleteState
 =====================
 
+.. meta::
+   :description: With the procedure PivotTableDeleteState you can delete a specific state in either the Developer or End User state file.
+   :keywords: PivotTableDeleteState, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PivotTableDeleteState` you can delete a specific
 state in either the Developer or End User state file.
 

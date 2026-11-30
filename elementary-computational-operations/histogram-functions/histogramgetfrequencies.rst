@@ -5,6 +5,10 @@
 HistogramGetFrequencies
 =======================
 
+.. meta::
+   :description: Through the procedure HistogramGetFrequencies you can obtain the observed frequencies for each interval in a histogram. Part of the aimms Function Reference.
+   :keywords: HistogramGetFrequencies, aimms procedure, Histogram Functions, Elementary Computational Operations, function reference
+
 Through the procedure :aimms:func:`HistogramGetFrequencies` you can obtain the
 observed frequencies for each interval in a histogram.
 

@@ -3,6 +3,10 @@
 .NumberOfInfeasibilities
 ========================
 
+.. meta::
+   :description: The mathematical program suffix .NumberOfInfeasibilities contains the number of individual constraints that are infeasible at the end of the solve.
+   :keywords: NumberOfInfeasibilities, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

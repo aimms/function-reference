@@ -5,6 +5,10 @@
 FileCopy
 ========
 
+.. meta::
+   :description: The procedure FileCopy copies one or more files to a new name or to another directory. See its syntax, arguments, return value and an example.
+   :keywords: FileCopy, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileCopy` copies one or more files to a new name or to
 another directory.
 

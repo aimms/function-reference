@@ -5,6 +5,10 @@
 DaylightSavingEndDate
 =====================
 
+.. meta::
+   :description: The function DaylightSavingEndDate computes the end date of daylight saving time for a particular year in a particular time zone.
+   :keywords: DaylightSavingEndDate, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DaylightSavingEndDate` computes the end date of daylight
 saving time for a particular year in a particular time zone.
 

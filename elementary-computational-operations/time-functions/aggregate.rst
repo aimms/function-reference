@@ -5,6 +5,10 @@
 Aggregate
 =========
 
+.. meta::
+   :description: With the procedure Aggregate you can aggregate time-dependent data from a calendar time scale (time slots) to a horizon time scale (periods).
+   :keywords: Aggregate, aimms procedure, Time Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:procedure:`Aggregate` you can aggregate time-dependent data
 from a calendar time scale (time slots) to a horizon time scale
 (periods).

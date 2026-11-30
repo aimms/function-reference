@@ -12,6 +12,10 @@
 Spreadsheet::AssignSet
 ======================
 
+.. meta::
+   :description: The procedure Spreadsheet::AssignSet writes the elements of an aimms set into the given range of an Excel or OpenOffice Calc workbook.
+   :keywords: Spreadsheet::AssignSet, Spreadsheet, AssignSet, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::AssignSet` writes the elements of an AIMMS
 set into the given range of an Excel or OpenOffice Calc workbook.
 

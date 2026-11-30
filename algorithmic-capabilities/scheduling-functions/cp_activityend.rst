@@ -5,6 +5,10 @@
 cp::ActivityEnd
 ===============
 
+.. meta::
+   :description: The function cp::ActivityEnd(a,d) returns the end of activity a if it is present or default value d when it is absent. Part of the aimms Function Reference.
+   :keywords: cp::ActivityEnd, cp, ActivityEnd, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::ActivityEnd(a,d)`` returns the end of activity
 :math:`a` if it is present or default value :math:`d` when it is absent.
 

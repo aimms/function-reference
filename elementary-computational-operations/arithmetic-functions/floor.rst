@@ -5,6 +5,10 @@
 Floor
 =====
 
+.. meta::
+   :description: The function Floor rounds a scalar numerical expression down to the nearest integer. See its syntax, arguments, return value and an example.
+   :keywords: Floor, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Floor(

@@ -5,6 +5,10 @@
 GMP::Solution::Count
 ====================
 
+.. meta::
+   :description: The function GMP::Solution::Count returns the number of non-empty solutions in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::Count, GMP::Solution, Count, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::Count` returns the number of non-empty
 solutions in the solution repository of a generated mathematical
 program.

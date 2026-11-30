@@ -5,6 +5,10 @@
 DepreciationLinearRate
 ======================
 
+.. meta::
+   :description: The function DepreciationLinearRate returns the depreciation of an asset for the specified period, using linear depreciation.
+   :keywords: DepreciationLinearRate, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationLinearRate` returns the depreciation of an
 asset for the specified period, using linear depreciation. The
 accounting periods have a length of one year, but they don't necessary

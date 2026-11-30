@@ -5,6 +5,10 @@
 GenerateXML
 ===========
 
+.. meta::
+   :description: The procedure GenerateXML generates XML output data for a given set of aimms identifiers. See its syntax, arguments, return value and an example.
+   :keywords: GenerateXML, aimms procedure, XML Functions, Data Management, function reference
+
 The procedure :aimms:func:`GenerateXML` generates XML output data for a given set
 of AIMMS identifiers.
 

@@ -5,6 +5,10 @@
 GMP::SolverSession::GetObjective
 ================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetObjective returns the objective function value associated with a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::GetObjective, GMP::SolverSession, GetObjective, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetObjective` returns the objective
 function value associated with a solver session.
 

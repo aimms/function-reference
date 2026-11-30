@@ -5,6 +5,10 @@
 CaseFileURLtoElement
 ====================
 
+.. meta::
+   :description: The procedure CaseFileURLtoElement returns the element of the predefined set AllCases that belongs to a case file URL, so you can work with selected cases.
+   :keywords: CaseFileURLtoElement, aimms procedure, Case Management, Data Management, function reference
+
 For each case file that has been accessed during an AIMMS session, a new
 element is created in the predefined set :aimms:set:`AllCases`. The predefined
 string parameter :aimms:set:`CaseFileURL` is updated accordingly. When working with a

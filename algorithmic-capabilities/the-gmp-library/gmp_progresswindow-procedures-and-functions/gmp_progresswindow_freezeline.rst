@@ -5,6 +5,10 @@
 GMP::ProgressWindow::FreezeLine
 ===============================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::FreezeLine freezes (or locks) a line in the Progress Window. See its syntax, arguments, return value and an example.
+   :keywords: GMP::ProgressWindow::FreezeLine, GMP::ProgressWindow, FreezeLine, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::FreezeLine` freezes (or locks) a
 line in the Progress Window.
 

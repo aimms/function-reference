@@ -5,6 +5,10 @@
 LocaleTimeZoneName
 ==================
 
+.. meta::
+   :description: The predefined string parameter LocaleTimeZoneName contains the local name of all standard time zones. See its definition and how to use it in your model.
+   :keywords: LocaleTimeZoneName, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`LocaleTimeZoneName` contains the
 local name of all standard time zones.
 

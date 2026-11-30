@@ -5,6 +5,10 @@
 CaseDialogConfirmAndSave
 ========================
 
+.. meta::
+   :description: The procedure CaseDialogConfirmAndSave shows the standard dialog that asks the user whether to save the active data before continuing, and handles the answer.
+   :keywords: CaseDialogConfirmAndSave, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseDialogConfirmAndSave` shows and handles the
 standard confirmation dialog box, in which the user is asked whether he
 wants to save the currently active data before continuing.

@@ -5,6 +5,10 @@
 CurrentFileName
 ===============
 
+.. meta::
+   :description: The predefined string parameter CurrentFileName contains the file name associated with the file identifier to which output is currently directed.
+   :keywords: CurrentFileName, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`CurrentFileName` contains the file
 name associated with the file identifier to which output is currently
 directed.

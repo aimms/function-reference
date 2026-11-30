@@ -5,6 +5,10 @@
 Trunc
 =====
 
+.. meta::
+   :description: The function Trunc truncates a scalar numerical expression to its integer part, dropping the decimals. See its syntax, arguments and return value.
+   :keywords: Trunc, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Trunc(

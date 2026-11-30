@@ -5,6 +5,10 @@
 HistogramCreate
 ===============
 
+.. meta::
+   :description: The function HistogramCreate sets up a new histogram and returns its id, to which you then add observations. See its syntax, arguments and return value.
+   :keywords: HistogramCreate, aimms function, Histogram Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`HistogramCreate` sets up a new histogram. The created
 histogram does not yet contain any observations. These observations must
 be added later using the function :aimms:func:`HistogramAddObservation` or

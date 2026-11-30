@@ -5,6 +5,10 @@
 Val
 ===
 
+.. meta::
+   :description: The function Val converts a scalar string or element expression to a numerical value in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Val, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Val(

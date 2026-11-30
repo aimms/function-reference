@@ -5,6 +5,10 @@
 InvestmentVariablePresentValueInPeriodic
 ========================================
 
+.. meta::
+   :description: The function InvestmentVariablePresentValueInPeriodic returns the net present value of in-periodic cash flows, at the date of the first cash flow.
+   :keywords: InvestmentVariablePresentValueInPeriodic, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentVariablePresentValueInPeriodic` returns the
 net present value on the date of the first cash flow for an investment
 based on a series of in-periodic cash flows and a constant interest

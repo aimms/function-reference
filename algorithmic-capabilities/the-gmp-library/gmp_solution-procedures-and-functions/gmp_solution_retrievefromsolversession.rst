@@ -5,6 +5,10 @@
 GMP::Solution::RetrieveFromSolverSession
 ========================================
 
+.. meta::
+   :description: The procedure GMP::Solution::RetrieveFromSolverSession stores the solution of a solver session in the solution repository of a generated program.
+   :keywords: GMP::Solution::RetrieveFromSolverSession, GMP::Solution, RetrieveFromSolverSession, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::RetrieveFromSolverSession` stores the
 solution from a solver session into the solution repository of a
 generated mathematical program.

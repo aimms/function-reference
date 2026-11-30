@@ -5,6 +5,10 @@
 GMP::Instance::Solve
 ====================
 
+.. meta::
+   :description: The procedure GMP::Instance::Solve starts up a solver session to solve a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Instance::Solve, GMP::Instance, Solve, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::Solve` starts up a solver session to
 solve a generated mathematical program. In addition, it copies the
 initial solution from the model identifiers via solution 1 in the

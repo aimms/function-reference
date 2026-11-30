@@ -5,6 +5,10 @@
 AllValueKeywords
 ================
 
+.. meta::
+   :description: The predefined set AllValueKeywords serves as the root set of various other predefined sets containing aimms keywords. Part of the aimms Function Reference.
+   :keywords: AllValueKeywords, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllValueKeywords` serves as the root set of
 various other predefined sets containing AIMMS keywords.
 

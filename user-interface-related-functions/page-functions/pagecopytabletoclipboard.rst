@@ -5,6 +5,10 @@
 PageCopyTableToClipboard
 ========================
 
+.. meta::
+   :description: The procedure PageCopyTableToClipboard copies a table on a page to the clipboard, so that you can paste it in another application.
+   :keywords: PageCopyTableToClipboard, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageCopyTableToClipboard` you can copy (part of) a
 specific table on a specific page to the clipboard, so that you
 subsequently can paste it in any other application.

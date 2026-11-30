@@ -5,6 +5,10 @@
 DataManagerFileGetCurrent
 =========================
 
+.. meta::
+   :description: With the procedure DataManagerFileGetCurrent you can obtain the name of the current data file. See its syntax, arguments, return value and an example.
+   :keywords: DataManagerFileGetCurrent, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataManagerFileGetCurrent` you can obtain the name
 of the current data file.
 

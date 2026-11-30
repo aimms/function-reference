@@ -5,6 +5,10 @@
 MomentToTimeSlot
 ================
 
+.. meta::
+   :description: The function MomentToTimeSlot returns the time slot of a calendar that matches a moment given as the elapsed time since a reference date.
+   :keywords: MomentToTimeSlot, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`MomentToTimeSlot` determines the time slot in a calendar
 that corresponds with the a moment that is specified as the elapsed time
 since a specific reference date.

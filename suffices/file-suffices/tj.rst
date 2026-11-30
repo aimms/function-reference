@@ -3,6 +3,10 @@
 .tj
 ===
 
+.. meta::
+   :description: The suffix .tj controls the justification when putting the text associated with identifiers. See its datatype, dimension and how to use it in your model.
+   :keywords: tj, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

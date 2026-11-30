@@ -5,6 +5,10 @@
 GMP::SolverSession::GetMemoryUsed
 =================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetMemoryUsed returns the memory used by the solver: the current amount during a solve and the peak amount after it.
+   :keywords: GMP::SolverSession::GetMemoryUsed, GMP::SolverSession, GetMemoryUsed, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The function :aimms:func:`GMP::SolverSession::GetMemoryUsed` returns the amount
   of memory used by the solver session.
 |

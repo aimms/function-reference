@@ -5,6 +5,10 @@
 HistogramDelete
 ===============
 
+.. meta::
+   :description: The procedure HistogramDelete deletes a histogram that was created using the HistogramCreate procedure. See its syntax, arguments, return value and an example.
+   :keywords: HistogramDelete, aimms procedure, Histogram Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`HistogramDelete` deletes a histogram that was created
 using the :aimms:func:`HistogramCreate` procedure. After the historgram has been
 deleted, the histogram id is no longer valid.

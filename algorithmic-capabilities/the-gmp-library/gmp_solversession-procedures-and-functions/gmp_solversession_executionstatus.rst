@@ -5,6 +5,10 @@
 GMP::SolverSession::ExecutionStatus
 ===================================
 
+.. meta::
+   :description: The function GMP::SolverSession::ExecutionStatus returns the execution status of a solver session. See its syntax, arguments, return value and an example.
+   :keywords: GMP::SolverSession::ExecutionStatus, GMP::SolverSession, ExecutionStatus, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::ExecutionStatus` returns the
 execution status of a solver session.
 

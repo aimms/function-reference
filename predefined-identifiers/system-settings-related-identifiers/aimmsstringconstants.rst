@@ -5,6 +5,10 @@
 AimmsStringConstants
 ====================
 
+.. meta::
+   :description: The predefined string parameter AimmsStringConstants contains the constituents that determine the running version of aimms.
+   :keywords: AimmsStringConstants, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`AimmsStringConstants` contains the
 constituents that determine the running version of AIMMS. It is used to
 determine which installation of AIMMS is running.

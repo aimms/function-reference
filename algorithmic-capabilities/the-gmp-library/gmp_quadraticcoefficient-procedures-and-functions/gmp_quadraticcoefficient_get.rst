@@ -5,6 +5,10 @@
 GMP::QuadraticCoefficient::Get
 ==============================
 
+.. meta::
+   :description: The function GMP::QuadraticCoefficient::Get retrieves a quadratic coefficient in a quadratic row of a generated mathematical program.
+   :keywords: GMP::QuadraticCoefficient::Get, GMP::QuadraticCoefficient, Get, aimms function, GMP::QuadraticCoefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::QuadraticCoefficient::Get` retrieves a quadratic
 coefficient in a quadratic row of a generated mathematical program.
 

@@ -5,6 +5,10 @@
 CaseTypeContents
 ================
 
+.. meta::
+   :description: The procedure CaseTypeContents retrieves the sub-collection of identifiers that is contained in a specific case type. Part of the aimms Function Reference.
+   :keywords: CaseTypeContents, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseTypeContents` retrieves the sub-collection of
 identifiers that is contained in a specific case type.
 

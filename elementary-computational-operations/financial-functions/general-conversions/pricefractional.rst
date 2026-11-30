@@ -5,6 +5,10 @@
 PriceFractional
 ===============
 
+.. meta::
+   :description: The function PriceFractional converts a decimal price to a price written as a fraction, such as a security price, given the fraction base.
+   :keywords: PriceFractional, aimms function, General Conversions, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`PriceFractional` converts a price expressed as a decimal
 number to a price expressed as a fractional number depending on the
 input parameter *FractionBase*.

@@ -5,6 +5,10 @@
 InvestmentVariableInternalRateReturn
 ====================================
 
+.. meta::
+   :description: The function InvestmentVariableInternalRateReturn returns the internal rate of return for an investment based on a series of periodic cash flows.
+   :keywords: InvestmentVariableInternalRateReturn, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentVariableInternalRateReturn` returns the
 internal rate of return for an investment based on a series of periodic
 cash flows. The internal rate of return is the rate received for an

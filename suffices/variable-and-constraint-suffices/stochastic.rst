@@ -3,6 +3,10 @@
 .Stochastic
 ===========
 
+.. meta::
+   :description: When the property Stochastic of a parameter or variable is set, the .Stochastic suffix contains the stochastic data of that parameter or variable.
+   :keywords: Stochastic, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

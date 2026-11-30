@@ -5,6 +5,10 @@
 GMP::Linearization::GetDeviation
 ================================
 
+.. meta::
+   :description: The function GMP::Linearization::GetDeviation returns the deviation of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::GetDeviation, GMP::Linearization, GetDeviation, aimms function, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Linearization::GetDeviation` returns the deviation
 of a linearization of a row in a generated mathematical program.
 

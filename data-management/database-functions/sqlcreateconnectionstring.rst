@@ -5,6 +5,10 @@
 SQLCreateConnectionString
 =========================
 
+.. meta::
+   :description: The function SQLCreateConnectionString helps you build a connection string for the Data source attribute of database tables, functions and procedures.
+   :keywords: SQLCreateConnectionString, aimms function, Database Functions, Data Management, function reference
+
 The function :aimms:func:`SQLCreateConnectionString` assists you in creating a
 *connection string*, which can be used to specify the ``Data source``
 attribute of database tables, functions or procedures. Using a

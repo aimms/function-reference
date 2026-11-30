@@ -5,6 +5,10 @@
 CurrentUser
 ===========
 
+.. meta::
+   :description: The predefined string parameter CurrentUser contains the name of the user currently logged on to an aimms project. Part of the aimms Function Reference.
+   :keywords: CurrentUser, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`CurrentUser` contains the name of the
 user currently logged on to an AIMMS project.
 

@@ -5,6 +5,10 @@
 GMP::ProgressWindow::DisplaySolverStatus
 ========================================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::DisplaySolverStatus writes the solver status to the Progress Window. See its syntax, arguments, return value and an example.
+   :keywords: GMP::ProgressWindow::DisplaySolverStatus, GMP::ProgressWindow, DisplaySolverStatus, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::DisplaySolverStatus` writes the
 solver status to the Progress Window.
 

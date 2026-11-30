@@ -5,6 +5,10 @@
 GMP::Instance::SetMathematicalProgrammingType
 =============================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetMathematicalProgrammingType changes the type of a generated mathematical program from MIP into RMIP, or from MINLP to RMINLP.
+   :keywords: GMP::Instance::SetMathematicalProgrammingType, GMP::Instance, SetMathematicalProgrammingType, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetMathematicalProgrammingType` changes
 the type of a generated mathematical program from MIP into RMIP (or vice
 versa), or from MINLP to RMINLP (or vice versa). Also the type can be

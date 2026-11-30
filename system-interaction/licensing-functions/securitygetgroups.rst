@@ -5,6 +5,10 @@
 SecurityGetGroups
 =================
 
+.. meta::
+   :description: With the procedure SecurityGetGroups you can fill a set with group names from the user database that is linked to the project.
+   :keywords: SecurityGetGroups, aimms procedure, Licensing Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`SecurityGetGroups` you can fill a set with group
 names from the user database that is linked to the project.
 

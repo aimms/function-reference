@@ -5,6 +5,10 @@
 SecurityCouponDaysPreSettlement
 ===============================
 
+.. meta::
+   :description: The function SecurityCouponDaysPreSettlement returns the number of days from the last coupon date before settlement to the settlement date of a security.
+   :keywords: SecurityCouponDaysPreSettlement, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityCouponDaysPreSettlement` returns the number of
 days from the last coupon-date previous to settlement date until
 settlement date of a security that pays interest at the end of each

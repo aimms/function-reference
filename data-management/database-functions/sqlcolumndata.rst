@@ -5,6 +5,10 @@
 SQLColumnData
 =============
 
+.. meta::
+   :description: With the function SQLColumnData you can determine the characteristics of a certain column of a database table. Part of the aimms Function Reference.
+   :keywords: SQLColumnData, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLColumnData` you can determine the
 characteristics of a certain column of a database table.
 

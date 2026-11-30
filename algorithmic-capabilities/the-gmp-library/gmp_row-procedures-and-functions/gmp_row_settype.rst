@@ -5,6 +5,10 @@
 GMP::Row::SetType
 =================
 
+.. meta::
+   :description: The procedure GMP::Row::SetType changes the type of a row in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Row::SetType, GMP::Row, SetType, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetType` changes the type of a row in
 a generated mathematical program.
 

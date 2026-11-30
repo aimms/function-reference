@@ -5,6 +5,10 @@
 AllVariablesConstraints
 =======================
 
+.. meta::
+   :description: The predefined set AllVariablesConstraints contains the names of all variables and constraints within an aimms model. Part of the aimms Function Reference.
+   :keywords: AllVariablesConstraints, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllVariablesConstraints` contains the names of all
 variables and constraints within an AIMMS model.
 

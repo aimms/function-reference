@@ -5,6 +5,10 @@
 DirectoryExists
 ===============
 
+.. meta::
+   :description: With the procedure DirectoryExists you can check whether a specific directory name currently exists. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryExists, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`DirectoryExists` you can check whether a specific
 directory name currently exists.
 

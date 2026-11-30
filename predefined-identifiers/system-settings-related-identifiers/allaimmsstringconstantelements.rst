@@ -5,6 +5,10 @@
 AllAimmsStringConstantElements
 ==============================
 
+.. meta::
+   :description: The predefined set AllAimmsStringConstantElements contains the elements for which the predeclared string parameter AimmsStringConstants has a value.
+   :keywords: AllAimmsStringConstantElements, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllAimmsStringConstantElements` contains the
 elements for which the predeclared string parameter :aimms:set:`AimmsStringConstants` has a
 value.

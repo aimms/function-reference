@@ -5,6 +5,10 @@
 MaximizingMinimizing
 ====================
 
+.. meta::
+   :description: The predefined set MaximizingMinimizing defines the set of possible optimization directions of mathematical programs. Part of the aimms Function Reference.
+   :keywords: MaximizingMinimizing, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`MaximizingMinimizing` defines the set of possible
 optimization directions of mathematical programs.
 

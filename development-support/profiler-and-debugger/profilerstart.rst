@@ -5,6 +5,10 @@
 ProfilerStart
 =============
 
+.. meta::
+   :description: The procedure ProfilerStart starts measuring the execution time of statements and definitions. See its syntax, arguments, return value and an example.
+   :keywords: ProfilerStart, aimms function, Profiler and Debugger, Development Support, function reference
+
 The procedure :aimms:func:`ProfilerStart` starts measuring the execution time of
 statements and definitions.
 

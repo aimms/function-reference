@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfNonzeros
 ==================================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfNonzeros returns the number of nonzero elements in the coefficient matrix of a generated mathematical program.
+   :keywords: GMP::Instance::GetNumberOfNonzeros, GMP::Instance, GetNumberOfNonzeros, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfNonzeros` returns the number
 of nonzero elements in the coefficient matrix of a generated
 mathematical program.

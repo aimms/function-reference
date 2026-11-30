@@ -12,6 +12,10 @@
 Spreadsheet::Print
 ==================
 
+.. meta::
+   :description: The procedure Spreadsheet::Print makes it possible to print an Excel or OpenOffice Calc sheet from aimms. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::Print, Spreadsheet, Print, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::Print` makes it possible to print an Excel
 or OpenOffice Calc sheet from AIMMS.
 

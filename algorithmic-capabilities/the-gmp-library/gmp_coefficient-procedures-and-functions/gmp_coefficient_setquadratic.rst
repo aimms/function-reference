@@ -5,6 +5,10 @@
 GMP::Coefficient::SetQuadratic
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Coefficient::SetQuadratic sets the value of a quadratic product between two columns in a generated mathematical program.
+   :keywords: GMP::Coefficient::SetQuadratic, GMP::Coefficient, SetQuadratic, aimms procedure, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Coefficient::SetQuadratic` sets the value of a
 quadratic product between two columns in a generated mathematical
 program.

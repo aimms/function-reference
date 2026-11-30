@@ -5,6 +5,10 @@
 CaseWriteToSingleFile
 =====================
 
+.. meta::
+   :description: The procedure CaseWriteToSingleFile writes the current data to a case file on disk. See its syntax, arguments, return value and an example.
+   :keywords: CaseWriteToSingleFile, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseWriteToSingleFile` writes the current data to a
 case file on disk.
 

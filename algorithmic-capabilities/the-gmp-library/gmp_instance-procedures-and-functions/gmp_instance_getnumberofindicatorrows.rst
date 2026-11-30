@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfIndicatorRows
 =======================================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfIndicatorRows returns the number of indicator rows of a generated mathematical program.
+   :keywords: GMP::Instance::GetNumberOfIndicatorRows, GMP::Instance, GetNumberOfIndicatorRows, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfIndicatorRows` returns the
 number of indicator rows of a generated mathematical program.
 

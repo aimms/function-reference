@@ -5,6 +5,10 @@
 TestDatabaseColumn
 ==================
 
+.. meta::
+   :description: With the procedure TestDatabaseColumn you can check whether a given column is present in a database table on a specific datasource.
+   :keywords: TestDatabaseColumn, aimms procedure, Database Functions, Data Management, function reference
+
 With the procedure :aimms:func:`TestDatabaseColumn` you can check whether a given
 column is present in a database table on a specific datasource.
 

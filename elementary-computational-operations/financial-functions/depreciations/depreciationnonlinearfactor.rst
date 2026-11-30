@@ -5,6 +5,10 @@
 DepreciationNonLinearFactor
 ===========================
 
+.. meta::
+   :description: The function DepreciationNonLinearFactor returns the depreciation of an asset in a period, with double-declining balance or another factor you specify.
+   :keywords: DepreciationNonLinearFactor, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationNonLinearFactor` returns the depreciation of
 an asset for the specified period, using double-declining balance
 depreciation or some other method you specify. The accounting periods

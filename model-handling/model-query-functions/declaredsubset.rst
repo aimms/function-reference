@@ -5,6 +5,10 @@
 DeclaredSubset
 ==============
 
+.. meta::
+   :description: The function DeclaredSubset returns 1 if a one-dimensional set is declared, directly or indirectly, as a subset of another set. See its arguments.
+   :keywords: DeclaredSubset, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`DeclaredSubset` returns 1 if both subsetName and
 superName refer to a one-dimensional set and ``subsetName`` is directly
 or indirectly declared to be a subset of ``supersetName``.

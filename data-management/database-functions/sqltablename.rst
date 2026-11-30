@@ -5,6 +5,10 @@
 SQLTableName
 ============
 
+.. meta::
+   :description: With the function SQLTableName you can determine the name of a certain table in a datasource. See its syntax, arguments, return value and an example.
+   :keywords: SQLTableName, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLTableName` you can determine the name of a
 certain table in a datasource. This function is designed to be used in
 conjunction with the :aimms:func:`SQLNumberOfTables` function.

@@ -5,6 +5,10 @@
 GMP::Coefficient::Set
 =====================
 
+.. meta::
+   :description: The procedure GMP::Coefficient::Set sets the value of a (linear) coefficient in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Coefficient::Set, GMP::Coefficient, Set, aimms procedure, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Coefficient::Set` sets the value of a (linear)
 coefficient in a generated mathematical program.
 

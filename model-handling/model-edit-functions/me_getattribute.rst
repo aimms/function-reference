@@ -5,6 +5,10 @@
 me::GetAttribute
 ================
 
+.. meta::
+   :description: The function me::GetAttribute returns the contents of an attribute as a string. See its syntax, arguments, return value and an example.
+   :keywords: me::GetAttribute, me, GetAttribute, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::GetAttribute` returns the contents of an attribute
 as a string.
 

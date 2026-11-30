@@ -5,6 +5,10 @@
 GMP::Solution::SetRowValue
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetRowValue sets the level value or shadow price of a row in a solution of a generated mathematical program.
+   :keywords: GMP::Solution::SetRowValue, GMP::Solution, SetRowValue, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SetRowValue` sets the level value or
 shadow price of a row in a solution in the solution repository of a
 generated mathematical program.

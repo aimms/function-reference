@@ -5,6 +5,10 @@
 AllFiles
 ========
 
+.. meta::
+   :description: The predefined set AllFiles contains the names of all files declared within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllFiles, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllFiles` contains the names of all files declared
 within an AIMMS model.
 

@@ -5,6 +5,10 @@
 GMP::Instance::DeleteSolverSession
 ==================================
 
+.. meta::
+   :description: The procedure GMP::Instance::DeleteSolverSession deletes the specified solver session. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Instance::DeleteSolverSession, GMP::Instance, DeleteSolverSession, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::DeleteSolverSession` deletes the
 specified solver session.
 

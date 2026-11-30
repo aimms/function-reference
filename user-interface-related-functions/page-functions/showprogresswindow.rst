@@ -5,6 +5,10 @@
 ShowProgressWindow
 ==================
 
+.. meta::
+   :description: With the procedure ShowProgressWindow you programmatically open or close the aimms progress window. See its syntax, arguments, return value and an example.
+   :keywords: ShowProgressWindow, aimms function, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`ShowProgressWindow` you programmatically open or
 close the AIMMS progress window.
 

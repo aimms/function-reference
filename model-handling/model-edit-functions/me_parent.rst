@@ -5,6 +5,10 @@
 me::Parent
 ==========
 
+.. meta::
+   :description: The function me::Parent returns the parent of a runtime identifier. See its syntax, arguments, return value and an example.
+   :keywords: me::Parent, me, Parent, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::Parent` returns the parent of a runtime identifier.
 
 .. code-block:: aimms

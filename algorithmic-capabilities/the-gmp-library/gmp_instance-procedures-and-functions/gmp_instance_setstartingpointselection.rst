@@ -5,6 +5,10 @@
 GMP::Instance::SetStartingPointSelection
 ========================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetStartingPointSelection specifies a selection of columns for which an initial value is given.
+   :keywords: GMP::Instance::SetStartingPointSelection, GMP::Instance, SetStartingPointSelection, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetStartingPointSelection` specifies a
 selection of columns for which an initial value is given. This selection
 is only used for mathematical programs of type ``COP`` and ``CSP``.

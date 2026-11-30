@@ -5,6 +5,10 @@
 DataChangeMonitorCreate
 =======================
 
+.. meta::
+   :description: With the function DataChangeMonitorCreate, you can create a new data change monitor. See its syntax, arguments, return value and an example.
+   :keywords: DataChangeMonitorCreate, aimms function, Data Change Monitor Functions, Data Management, function reference
+
 With the function :aimms:func:`DataChangeMonitorCreate`, you can create a new data
 change monitor. With a data change monitor, you can determine whether
 any identifiers in a subset of :aimms:set:`AllIdentifiers` have been changed

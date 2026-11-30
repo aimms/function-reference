@@ -3,6 +3,10 @@
 .SolutionTime
 =============
 
+.. meta::
+   :description: The mathematical program suffix .SolutionTime contains the time required to solve the mathematical program. Part of the aimms Function Reference.
+   :keywords: SolutionTime, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

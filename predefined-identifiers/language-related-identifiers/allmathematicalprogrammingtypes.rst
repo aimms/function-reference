@@ -5,6 +5,10 @@
 AllMathematicalProgrammingTypes
 ===============================
 
+.. meta::
+   :description: The predefined set AllMathematicalProgrammingTypes contains the list of mathematical programming types supported by aimms.
+   :keywords: AllMathematicalProgrammingTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllMathematicalProgrammingTypes` contains the list
 of mathematical programming types supported by AIMMS.
 

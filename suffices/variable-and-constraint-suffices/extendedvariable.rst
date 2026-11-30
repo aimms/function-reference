@@ -3,6 +3,10 @@
 .ExtendedVariable
 =================
 
+.. meta::
+   :description: The suffix .ExtendedVariable is the extended variable associated with a constraint, variable or mathematical program. Part of the aimms Function Reference.
+   :keywords: ExtendedVariable, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

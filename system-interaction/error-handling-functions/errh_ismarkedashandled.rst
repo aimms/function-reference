@@ -5,6 +5,10 @@
 errh::IsMarkedAsHandled
 =======================
 
+.. meta::
+   :description: The function errh::IsMarkedAsHandled returns 1 if the error is marked as handled and 0 otherwise. See its syntax, arguments, return value and an example.
+   :keywords: errh::IsMarkedAsHandled, errh, IsMarkedAsHandled, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::IsMarkedAsHandled` returns 1 if the error is
 marked as handled and 0 otherwise.
 

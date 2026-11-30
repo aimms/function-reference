@@ -5,6 +5,10 @@
 CreateTimeTable
 ===============
 
+.. meta::
+   :description: With the procedure CreateTimeTable you can create a timetable in aimms. See its syntax, arguments, return value and an example.
+   :keywords: CreateTimeTable, aimms procedure, Time Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:procedure:`CreateTimeTable` you can create a timetable in
 AIMMS.
 

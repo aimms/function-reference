@@ -5,6 +5,10 @@
 LocaleAllWeekdays
 =================
 
+.. meta::
+   :description: The predefined set LocaleAllWeekdays contains the unabbreviated names of all weekdays according the current system locale.
+   :keywords: LocaleAllWeekdays, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`LocaleAllWeekdays` contains the unabbreviated
 names of all weekdays according the current system locale.
 

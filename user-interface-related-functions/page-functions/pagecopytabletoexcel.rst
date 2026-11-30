@@ -5,6 +5,10 @@
 PageCopyTableToExcel
 ====================
 
+.. meta::
+   :description: With the procedure PageCopyTableToExcel you can copy (part of) a specific table on a specific page directly to a range in Excel.
+   :keywords: PageCopyTableToExcel, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageCopyTableToExcel` you can copy (part of) a
 specific table on a specific page directly to a range in Excel.
 

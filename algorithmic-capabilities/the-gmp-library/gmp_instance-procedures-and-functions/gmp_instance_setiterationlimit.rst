@@ -5,6 +5,10 @@
 GMP::Instance::SetIterationLimit
 ================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetIterationLimit limits the number of iterations that can be used to solve a generated mathematical program.
+   :keywords: GMP::Instance::SetIterationLimit, GMP::Instance, SetIterationLimit, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetIterationLimit` limits the number of
 iterations that can be used to solve a generated mathematical program.
 

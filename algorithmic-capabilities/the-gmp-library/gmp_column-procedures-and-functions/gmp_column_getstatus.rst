@@ -5,6 +5,10 @@
 GMP::Column::GetStatus
 ======================
 
+.. meta::
+   :description: The function GMP::Column::GetStatus returns the status of a column in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Column::GetStatus, GMP::Column, GetStatus, aimms function, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Column::GetStatus` returns the status of a column
 in a generated mathematical program.
 

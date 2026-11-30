@@ -1,6 +1,10 @@
 Distribution and Combinatoric Functions
 ---------------------------------------
 
+.. meta::
+   :description: The aimms functions for random numbers from discrete and continuous distributions and for combinatorics, with a link to the reference page of each one.
+   :keywords: Distribution and Combinatoric Functions, overview, Elementary Computational Operations, aimms, function reference
+
 AIMMS supports several functions to obtain random numbers from discrete
 or continuous distribution, and additionally some combinatoric
 functions.
@@ -46,6 +50,7 @@ The combinatoric functions are:
 -  :aimms:func:`Permutation`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    binomial

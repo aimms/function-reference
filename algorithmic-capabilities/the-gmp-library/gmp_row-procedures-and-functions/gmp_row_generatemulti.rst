@@ -5,6 +5,10 @@
 GMP::Row::GenerateMulti
 =======================
 
+.. meta::
+   :description: The procedure GMP::Row::GenerateMulti generates a group of rows, belonging to a constraint, and adds them to the matrix of a generated mathematical program.
+   :keywords: GMP::Row::GenerateMulti, GMP::Row, GenerateMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::GenerateMulti` generates a group of rows, belonging to a constraint,
 and adds them to the matrix of a generated mathematical program. The rows are generated according
 to the definition of the associated symbolic constraint, or to the definition of the associated

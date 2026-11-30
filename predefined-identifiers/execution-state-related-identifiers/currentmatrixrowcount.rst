@@ -5,6 +5,10 @@
 CurrentMatrixRowCount
 =====================
 
+.. meta::
+   :description: The predefined parameter CurrentMatrixRowCount contains the number of rows for the last mathematical program generated. Part of the aimms Function Reference.
+   :keywords: CurrentMatrixRowCount, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined parameter :aimms:set:`CurrentMatrixRowCount` contains the number
 of rows for the last mathematical program generated.
 

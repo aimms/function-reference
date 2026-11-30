@@ -3,6 +3,10 @@
 Financial Functions
 -------------------
 
+.. meta::
+   :description: The financial functions of aimms for depreciations, investments, securities, conversions and day count bases, with a link to each reference page.
+   :keywords: Financial Functions, overview, Elementary Computational Operations, aimms, function reference
+
 Financial functions can be of great use in modeling financial
 optimization models. They perform common business calculations, such as
 determining

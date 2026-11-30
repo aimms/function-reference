@@ -5,6 +5,10 @@
 Exp
 ===
 
+.. meta::
+   :description: The function Exp returns the exponential function, e to the power of a scalar numerical expression, in aimms. See its syntax, arguments and return value.
+   :keywords: Exp, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Exp(

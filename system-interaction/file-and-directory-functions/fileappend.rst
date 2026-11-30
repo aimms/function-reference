@@ -5,6 +5,10 @@
 FileAppend
 ==========
 
+.. meta::
+   :description: The procedure FileAppend appends the contents of one file to the end of another file. See its syntax, arguments, return value and an example.
+   :keywords: FileAppend, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileAppend` appends the contents of one file to the end
 of another file. Both files must be text files.
 

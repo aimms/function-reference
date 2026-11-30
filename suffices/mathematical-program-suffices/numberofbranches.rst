@@ -3,6 +3,10 @@
 .NumberOfBranches
 =================
 
+.. meta::
+   :description: The mathematical program suffix .NumberOfBranches contains the number of nodes visited by a CP solver. Part of the aimms Function Reference.
+   :keywords: NumberOfBranches, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

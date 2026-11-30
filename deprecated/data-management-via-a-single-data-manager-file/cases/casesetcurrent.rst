@@ -5,6 +5,10 @@
 CaseSetCurrent
 ==============
 
+.. meta::
+   :description: The procedure CaseSetCurrent sets the case that is regarded as the current case. See its syntax, arguments, return value and an example.
+   :keywords: CaseSetCurrent, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSetCurrent` sets the case that is regarded as the
 current case. It does not load or save any data or checks whether data
 needs to be saved. You can, for example, use it to make a newly created

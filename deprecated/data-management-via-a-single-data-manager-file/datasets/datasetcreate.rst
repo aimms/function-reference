@@ -5,6 +5,10 @@
 DatasetCreate
 =============
 
+.. meta::
+   :description: The procedure DatasetCreate creates a new dataset node in the Data Management tree. See its syntax, arguments, return value and an example.
+   :keywords: DatasetCreate, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetCreate` creates a new dataset node in the Data
 Management tree. The data category, the name of the dataset and the
 folder in which it is created is given as an argument to the procedure.

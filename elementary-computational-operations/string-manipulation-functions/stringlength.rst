@@ -5,6 +5,10 @@
 StringLength
 ============
 
+.. meta::
+   :description: The function StringLength returns the number of characters in a string. See its syntax, arguments, return value and an example.
+   :keywords: StringLength, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringLength` returns the number of characters in a
 string.
 

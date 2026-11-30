@@ -5,6 +5,10 @@
 DialogGetNumber
 ===============
 
+.. meta::
+   :description: The procedure DialogGetNumber displays a small dialog box in which the user can enter a single numerical value. Part of the aimms Function Reference.
+   :keywords: DialogGetNumber, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetNumber` displays a small dialog box in which
 the user can enter a single numerical value. The dialog box remains on
 the screen (and thus halts the execution) until the user presses either

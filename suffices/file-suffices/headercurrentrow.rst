@@ -3,6 +3,10 @@
 .HeaderCurrentRow
 =================
 
+.. meta::
+   :description: The .HeaderCurrentRow contains the current row number in the header of the page. See its datatype, dimension and how to use it in your model.
+   :keywords: HeaderCurrentRow, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

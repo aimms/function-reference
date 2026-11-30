@@ -5,6 +5,10 @@
 SessionArgument
 ===============
 
+.. meta::
+   :description: With the procedure SessionArgument you can retrieve the string value of any user defined command line argument, that was specified during startup of aimms.
+   :keywords: SessionArgument, aimms procedure, Invoking Actions, System Interaction, function reference
+
 With the procedure :aimms:func:`SessionArgument` you can retrieve the string value
 of any user defined command line argument, that was specified during
 startup of AIMMS.

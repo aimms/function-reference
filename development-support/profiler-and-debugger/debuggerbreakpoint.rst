@@ -5,6 +5,10 @@
 DebuggerBreakPoint
 ==================
 
+.. meta::
+   :description: The procedure DebuggerBreakPoint breaks execution and activates the debugger when needed. See its syntax, arguments, return value and an example.
+   :keywords: DebuggerBreakPoint, aimms function, Profiler and Debugger, Development Support, function reference
+
 The procedure :aimms:func:`DebuggerBreakPoint` breaks execution and activates the
 debugger when needed.
 

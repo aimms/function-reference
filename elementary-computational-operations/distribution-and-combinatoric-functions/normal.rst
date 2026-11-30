@@ -5,6 +5,10 @@
 Normal
 ======
 
+.. meta::
+   :description: The function Normal draws a random value from a normal distribution. See its syntax, arguments, return value and an example.
+   :keywords: Normal, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Normal` draws a random value from a normal distribution.
 
 .. code-block:: aimms

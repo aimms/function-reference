@@ -5,6 +5,10 @@
 GMP::Row::DeleteMulti
 =====================
 
+.. meta::
+   :description: The procedure GMP::Row::DeleteMulti marks a group of rows in a generated mathematical program, belonging to a constraint, as deleted.
+   :keywords: GMP::Row::DeleteMulti, GMP::Row, DeleteMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::DeleteMulti` marks a group of rows
 in a generated mathematical program, belonging to a constraint, as deleted.
 

@@ -5,6 +5,10 @@
 FileTime
 ========
 
+.. meta::
+   :description: The procedure FileTime retrieves the last modification time of an existing file. See its syntax, arguments, return value and an example.
+   :keywords: FileTime, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileTime` retrieves the last modification time of an
 existing file.
 

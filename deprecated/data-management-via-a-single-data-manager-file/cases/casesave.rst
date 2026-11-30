@@ -5,6 +5,10 @@
 CaseSave
 ========
 
+.. meta::
+   :description: The procedure CaseSave saves the data to the current case in the deprecated single data manager file. See its syntax, arguments and return value.
+   :keywords: CaseSave, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSave` saves the data to the current case. If there
 is no current case, then the procedure behaves exactly as the
 :aimms:func:`CaseSaveAs` procedure. If the case has active references to datasets

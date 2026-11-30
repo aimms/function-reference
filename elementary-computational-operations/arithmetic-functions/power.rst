@@ -5,6 +5,10 @@
 Power
 =====
 
+.. meta::
+   :description: The function Power raises a scalar numerical expression to a given power in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Power, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Power(

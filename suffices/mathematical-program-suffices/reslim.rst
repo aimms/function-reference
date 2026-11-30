@@ -3,6 +3,10 @@
 .reslim
 =======
 
+.. meta::
+   :description: When specified, the solution process stops after .reslim seconds. See its datatype, dimension and how to use it in your model.
+   :keywords: reslim, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

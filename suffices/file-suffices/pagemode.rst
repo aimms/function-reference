@@ -3,6 +3,10 @@
 .PageMode
 =========
 
+.. meta::
+   :description: The file suffix .PageMode controls the formatting style of the page. See its datatype, dimension and how to use it in your model.
+   :keywords: PageMode, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

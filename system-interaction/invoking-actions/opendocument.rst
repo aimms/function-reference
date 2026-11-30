@@ -5,6 +5,10 @@
 OpenDocument
 ============
 
+.. meta::
+   :description: The procedure OpenDocument uses the current association of Windows to open documents, run programs, etc. See its syntax, arguments, return value and an example.
+   :keywords: OpenDocument, aimms procedure, Invoking Actions, System Interaction, function reference
+
 The procedure :aimms:func:`OpenDocument` uses the current association of Windows
 to open documents, run programs, etc. Its procedureality is similar to
 that of the **Run** command in the **Start Menu** of Windows. You can

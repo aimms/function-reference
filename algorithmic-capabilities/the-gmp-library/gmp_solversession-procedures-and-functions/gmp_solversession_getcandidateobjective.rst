@@ -5,6 +5,10 @@
 GMP::SolverSession::GetCandidateObjective
 =========================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetCandidateObjective returns the objective of a candidate MIP solution from a candidate or lazy constraint callback.
+   :keywords: GMP::SolverSession::GetCandidateObjective, GMP::SolverSession, GetCandidateObjective, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetCandidateObjective` returns the
 objective value of a candidate solution during MIP optimization from
 within a candidate or lazy constraint callback.

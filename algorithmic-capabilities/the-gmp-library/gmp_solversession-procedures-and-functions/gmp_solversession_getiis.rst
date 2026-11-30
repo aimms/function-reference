@@ -5,6 +5,10 @@
 GMP::SolverSession::GetIIS
 ==========================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::GetIIS returns an irreducible infeasible set (IIS) of an infeasible program: the rows and columns that form it.
+   :keywords: GMP::SolverSession::GetIIS, GMP::SolverSession, GetIIS, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::GetIIS` returns an
 irreducible infeasible set (IIS) for an infeasible math program, by
 returning the numbers of the rows and columns that are part of the IIS.

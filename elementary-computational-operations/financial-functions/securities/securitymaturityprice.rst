@@ -5,6 +5,10 @@
 SecurityMaturityPrice
 =====================
 
+.. meta::
+   :description: The function SecurityMaturityPrice returns the price at settlement date of a security that pays interest at maturity. Part of the aimms Function Reference.
+   :keywords: SecurityMaturityPrice, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityMaturityPrice` returns the price at settlement
 date of a security that pays interest at maturity.
 

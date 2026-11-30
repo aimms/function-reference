@@ -5,6 +5,10 @@
 DialogGetElementByText
 ======================
 
+.. meta::
+   :description: The procedure DialogGetElementByText displays a dialog box in which the user can select an element from a set. Part of the aimms Function Reference.
+   :keywords: DialogGetElementByText, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetElementByText` displays a dialog box in which
 the user can select an element from a set. However, other than
 :aimms:func:`DialogGetElement`, this procedure does not show a list of element

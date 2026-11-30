@@ -5,6 +5,10 @@
 GMP::Row::SetRightHandSideRaw
 =============================
 
+.. meta::
+   :description: The procedure GMP::Row::SetRightHandSideRaw changes the right-hand-sides of a group of rows in a generated mathematical program.
+   :keywords: GMP::Row::SetRightHandSideRaw, GMP::Row, SetRightHandSideRaw, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetRightHandSideRaw` changes the
 right-hand-sides of a group of rows in a generated mathematical program.
 

@@ -5,6 +5,10 @@
 ArcSin
 ======
 
+.. meta::
+   :description: The function ArcSin returns the arc sine of a scalar numerical expression in the range [-1,1], in radians. See its syntax, arguments and return value.
+   :keywords: ArcSin, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ArcSin(

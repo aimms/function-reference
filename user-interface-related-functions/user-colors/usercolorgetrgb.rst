@@ -5,6 +5,10 @@
 UserColorGetRGB
 ===============
 
+.. meta::
+   :description: With the procedure UserColorGetRGB you can programmatically obtain the RGB values of a color in the set of user colors. Part of the aimms Function Reference.
+   :keywords: UserColorGetRGB, aimms procedure, User Colors, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`UserColorGetRGB` you can programmatically obtain
 the RGB values of a color in the set of user colors.
 

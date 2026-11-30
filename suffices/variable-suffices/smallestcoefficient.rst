@@ -3,6 +3,10 @@
 .SmallestCoefficient
 ====================
 
+.. meta::
+   :description: The variable suffix .SmallestCoefficient holds the smallest objective coefficient for which the optimal basis stays the same, from a sensitivity analysis.
+   :keywords: SmallestCoefficient, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

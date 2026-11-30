@@ -3,6 +3,10 @@
 .BestBound
 ==========
 
+.. meta::
+   :description: The suffix .BestBound contains the current best bound during the branch-and-bound solution process of MIP, MIQP and MIQCP problems.
+   :keywords: BestBound, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 LicenseStartDate
 ================
 
+.. meta::
+   :description: The procedure LicenseStartDate returns the start date of the current aimms license. See its syntax, arguments, return value and an example.
+   :keywords: LicenseStartDate, aimms procedure, Licensing Functions, System Interaction, function reference
+
 The procedure :aimms:func:`LicenseStartDate` returns the start date of the current
 AIMMS license.
 

@@ -5,6 +5,10 @@
 First
 =====
 
+.. meta::
+   :description: With the function First you can retrieve the first element from a set. See its syntax, arguments, return value and an example.
+   :keywords: First, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`First` you can retrieve the first element from a
 set.
 

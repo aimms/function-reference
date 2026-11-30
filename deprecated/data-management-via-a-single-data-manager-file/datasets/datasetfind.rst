@@ -5,6 +5,10 @@
 DatasetFind
 ===========
 
+.. meta::
+   :description: The procedure DatasetFind searches the Data Management tree for a dataset with a specific name and belonging to a specific data category.
+   :keywords: DatasetFind, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetFind` searches the Data Management tree for a
 dataset with a specific name and belonging to a specific data category.
 

@@ -5,6 +5,10 @@
 AllSymbols
 ==========
 
+.. meta::
+   :description: The predefined set AllSymbols contains the names of identifiers, predeclared identifiers, keywords, and intrinsics. Part of the aimms Function Reference.
+   :keywords: AllSymbols, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSymbols` contains the names of identifiers,
 predeclared identifiers, keywords, and intrinsics.
 

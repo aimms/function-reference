@@ -5,6 +5,10 @@
 cp::Channel
 ===========
 
+.. meta::
+   :description: The function cp::Channel links two arrays of variables such that they are uniquely matched to each other. Part of the aimms Function Reference.
+   :keywords: cp::Channel, cp, Channel, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::Channel` links two arrays of variables such that
 they are uniquely matched to each other. For instance, see
 :numref:`fig:cp:Channel`. This function is often used to model different perspectives

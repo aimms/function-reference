@@ -5,6 +5,10 @@
 GMP::Solution::IsInteger
 ========================
 
+.. meta::
+   :description: The function GMP::Solution::IsInteger checks whether the solution for a generated mathematical program is an integer solution.
+   :keywords: GMP::Solution::IsInteger, GMP::Solution, IsInteger, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::IsInteger` checks whether the solution
 for a generated mathematical program is an integer solution.
 

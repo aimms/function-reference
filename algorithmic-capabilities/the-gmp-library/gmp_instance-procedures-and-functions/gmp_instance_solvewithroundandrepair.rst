@@ -5,6 +5,10 @@
 GMP::Instance::SolveWithRoundAndRepair
 ======================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SolveWithRoundAndRepair solves a MIP while rounding and repairing solutions, passing them to the solver as heuristic solutions.
+   :keywords: GMP::Instance::SolveWithRoundAndRepair, GMP::Instance, SolveWithRoundAndRepair, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Instance::SolveWithRoundAndRepair` solves a
   generated mathematical program of type MIP or MIQP, using a round-and-repair
   heuristic to find good integer solutions faster.

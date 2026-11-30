@@ -5,6 +5,10 @@
 GMP::Column::DeleteMulti
 ========================
 
+.. meta::
+   :description: The procedure GMP::Column::DeleteMulti marks a group of columns, belonging to a variable, in a generated mathematical program as deleted.
+   :keywords: GMP::Column::DeleteMulti, GMP::Column, DeleteMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::DeleteMulti` marks a group of columns, belonging
 to a variable, in a generated mathematical program as deleted.
 

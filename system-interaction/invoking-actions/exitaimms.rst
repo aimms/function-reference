@@ -5,6 +5,10 @@
 ExitAimms
 =========
 
+.. meta::
+   :description: With the procedure ExitAimms you can exit the current aimms session from within a procedure. See its syntax, arguments, return value and an example.
+   :keywords: ExitAimms, aimms function, Invoking Actions, System Interaction, function reference
+
 With the procedure :aimms:func:`ExitAimms` you can exit the current AIMMS session
 from within a procedure.
 

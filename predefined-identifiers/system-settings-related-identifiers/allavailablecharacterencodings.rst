@@ -5,6 +5,10 @@
 AllAvailableCharacterEncodings
 ==============================
 
+.. meta::
+   :description: The predefined set AllAvailableCharacterEncodings contains the names of all character encodings available during the current aimms session.
+   :keywords: AllAvailableCharacterEncodings, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllAvailableCharacterEncodings` contains the names
 of all character encodings available during the current AIMMS session.
 

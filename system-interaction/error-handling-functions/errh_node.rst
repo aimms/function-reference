@@ -5,6 +5,10 @@
 errh::Node
 ==========
 
+.. meta::
+   :description: The function errh::Node returns the identifier or node in which the error occurred. See its syntax, arguments, return value and an example.
+   :keywords: errh::Node, errh, Node, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Node` returns the identifier or node in which the
 error occurred.
 

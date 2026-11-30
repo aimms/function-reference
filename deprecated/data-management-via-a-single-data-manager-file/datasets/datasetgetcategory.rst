@@ -5,6 +5,10 @@
 DatasetGetCategory
 ==================
 
+.. meta::
+   :description: The procedure DatasetGetCategory retrieves the data category of a specific dataset. See its syntax, arguments, return value and an example.
+   :keywords: DatasetGetCategory, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetGetCategory` retrieves the data category of a
 specific dataset.
 

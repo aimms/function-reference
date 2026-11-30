@@ -5,6 +5,10 @@
 GMP::Solution::SetObjective
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetObjective sets the objective function value of a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::SetObjective, GMP::Solution, SetObjective, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SetObjective` sets the objective
 function value of a solution in the solution repository of a generated
 mathematical program.

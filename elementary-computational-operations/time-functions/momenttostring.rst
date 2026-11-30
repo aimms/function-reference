@@ -5,6 +5,10 @@
 MomentToString
 ==============
 
+.. meta::
+   :description: The function MomentToString creates a string representation of a moment, that is calculated from a given amount of elapsed time since a specific reference date.
+   :keywords: MomentToString, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`MomentToString` creates a string representation of a
 moment, that is calculated from a given amount of elapsed time since a
 specific reference date.

@@ -5,6 +5,10 @@
 Pareto
 ======
 
+.. meta::
+   :description: The function Pareto draws a random value from a Pareto distribution. See its syntax, arguments, return value and an example.
+   :keywords: Pareto, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Pareto` draws a random value from a Pareto distribution.
 
 .. code-block:: aimms

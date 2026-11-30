@@ -5,6 +5,10 @@
 cp::SequentialSchedule
 ======================
 
+.. meta::
+   :description: The function cp::SequentialSchedule(j,s_j,d_j,e_j) models a resource that can handle only one job at a time. Part of the aimms Function Reference.
+   :keywords: cp::SequentialSchedule, cp, SequentialSchedule, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::SequentialSchedule(j,s_j,d_j,e_j)`` models a resource
 that can handle only one job at a time. A job :math:`j` is scheduled
 from start time :math:`s_j` until, but not including, end time

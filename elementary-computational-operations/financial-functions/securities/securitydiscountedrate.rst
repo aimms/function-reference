@@ -5,6 +5,10 @@
 SecurityDiscountedRate
 ======================
 
+.. meta::
+   :description: The function SecurityDiscountedRate returns the discount rate of a discounted security. See its syntax, arguments, return value and an example.
+   :keywords: SecurityDiscountedRate, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityDiscountedRate` returns the discount rate of a
 discounted security.
 

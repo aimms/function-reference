@@ -5,6 +5,10 @@
 GMP::Linearization::SetType
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Linearization::SetType sets the row type of linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::SetType, GMP::Linearization, SetType, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::SetType` sets the row type of
 linearization of a row in a generated mathematical program.
 

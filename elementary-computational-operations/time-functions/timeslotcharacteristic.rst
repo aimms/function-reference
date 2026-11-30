@@ -5,6 +5,10 @@
 TimeSlotCharacteristic
 ======================
 
+.. meta::
+   :description: The function TimeSlotCharacteristic obtains a numeric value which characterizes the time slot, in terms of its day of the week, its day in the year, etc.
+   :keywords: TimeSlotCharacteristic, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TimeSlotCharacteristic` obtains a numeric value which
 characterizes the time slot, in terms of its day of the week, its day in
 the year, etc.

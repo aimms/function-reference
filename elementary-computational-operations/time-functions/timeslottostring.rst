@@ -5,6 +5,10 @@
 TimeSlotToString
 ================
 
+.. meta::
+   :description: The function TimeSlotToString creates a string representation of a specific time slot in a calendar. See its syntax, arguments, return value and an example.
+   :keywords: TimeSlotToString, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TimeSlotToString` creates a string representation of a
 specific time slot in a calendar.
 

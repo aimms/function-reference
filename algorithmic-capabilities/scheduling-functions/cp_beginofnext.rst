@@ -5,6 +5,10 @@
 cp::BeginOfNext
 ===============
 
+.. meta::
+   :description: The function cp::BeginOfNext refers to the begin of the next activity in a sequence of activities. See its syntax, arguments, return value and an example.
+   :keywords: cp::BeginOfNext, cp, BeginOfNext, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::BeginOfNext` refers to the begin of the next
 activity in a sequence of activities. For a resource :math:`r`, an
 activity :math:`a`, timeslots :math:`l` and :math:`d`, the function

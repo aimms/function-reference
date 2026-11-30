@@ -3,6 +3,10 @@
 .tolinfrep
 ==========
 
+.. meta::
+   :description: The suffix .tolinfrep is the row feasibility tolerance used to compute the suffixes .NumberOfInfeasibilities and .SumOfInfeasibilities.
+   :keywords: tolinfrep, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

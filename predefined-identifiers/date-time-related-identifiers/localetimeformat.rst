@@ -5,6 +5,10 @@
 LocaleTimeFormat
 ================
 
+.. meta::
+   :description: The predefined string parameter LocaleTimeFormat contains the aimms date-time format equivalent with the time format specified in the current system locale.
+   :keywords: LocaleTimeFormat, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`LocaleTimeFormat` contains the AIMMS
 date-time format equivalent with the time format specified in the
 current system locale.

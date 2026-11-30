@@ -12,6 +12,10 @@
 Spreadsheet::SetOption
 ======================
 
+.. meta::
+   :description: The procedure Spreadsheet::SetOption sets a global option that has an effect in all subsequent calls to the spreadsheet functions.
+   :keywords: Spreadsheet::SetOption, Spreadsheet, SetOption, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::SetOption` sets a global option that has
 an effect in all subsequent calls to the spreadsheet functions.
 Currently the following options are supported:

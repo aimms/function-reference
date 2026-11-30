@@ -5,6 +5,10 @@
 Max
 ===
 
+.. meta::
+   :description: The function Max returns the largest of its arguments, which can be numerical, string or element expressions. See its syntax, arguments and an example.
+   :keywords: Max, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Max(

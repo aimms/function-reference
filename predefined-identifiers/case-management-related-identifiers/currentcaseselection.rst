@@ -5,6 +5,10 @@
 CurrentCaseSelection
 ====================
 
+.. meta::
+   :description: The predefined set CurrentCaseSelection contains the current multiple case selection within an aimms project. Part of the aimms Function Reference.
+   :keywords: CurrentCaseSelection, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`CurrentCaseSelection` contains the current
 multiple case selection within an AIMMS project.
 

@@ -5,6 +5,10 @@
 TestDate
 ========
 
+.. meta::
+   :description: The function TestDate tests whether or not a particular date is according to given format. See its syntax, arguments, return value and an example.
+   :keywords: TestDate, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TestDate` tests whether or not a particular date is
 according to given format.
 

@@ -5,6 +5,10 @@
 InvestmentConstantPresentValue
 ==============================
 
+.. meta::
+   :description: The function InvestmentConstantPresentValue returns the present value of an investment based on periodic, constant payments and a constant interest rate.
+   :keywords: InvestmentConstantPresentValue, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantPresentValue` returns the present
 value of an investment based on periodic, constant payments and a
 constant interest rate.

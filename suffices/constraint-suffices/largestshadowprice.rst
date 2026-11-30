@@ -3,6 +3,10 @@
 .LargestShadowPrice
 ===================
 
+.. meta::
+   :description: The constraint suffix .LargestShadowPrice holds the largest shadow price of a constraint while the objective value stays the same, from a sensitivity analysis.
+   :keywords: LargestShadowPrice, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

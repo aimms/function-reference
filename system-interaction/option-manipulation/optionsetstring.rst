@@ -5,6 +5,10 @@
 OptionSetString
 ===============
 
+.. meta::
+   :description: With the procedure OptionSetString you can set the value of a string-valued aimms option. See its syntax, arguments, return value and an example.
+   :keywords: OptionSetString, aimms procedure, Option Manipulation, System Interaction, function reference
+
 With the procedure :aimms:func:`OptionSetString` you can set the value of a
 string-valued AIMMS option. You must use the values as displayed in the
 AIMMS **Options** dialog box.

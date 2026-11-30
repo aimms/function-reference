@@ -5,6 +5,10 @@
 DistributionSkewness
 ====================
 
+.. meta::
+   :description: The function DistributionSkewness computes the skewness of a given distribution. See its syntax, arguments, return value and an example.
+   :keywords: DistributionSkewness, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionSkewness` computes the skewness of a given
 distribution.
 

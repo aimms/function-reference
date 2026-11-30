@@ -3,6 +3,10 @@
 .optca
 ======
 
+.. meta::
+   :description: When specified, the solution process stops if the solver can guarantee that the current best solution is within the value of suffix optca of the global optimum.
+   :keywords: optca, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 PrintEndReport
 ==============
 
+.. meta::
+   :description: The procedure PrintEndReport finishes printing a report that was started with PrintStartReport and sends it to the printer or file.
+   :keywords: PrintEndReport, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure ``PageEndReport`` you finish the printing of a report
 that was started via a call to :aimms:func:`PrintStartReport`.
 

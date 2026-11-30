@@ -5,6 +5,10 @@
 GMP::Benders::AddFeasibilityCut
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Benders::AddFeasibilityCut generates a feasibility cut for a Benders' master problem using the solution of a Benders' subproblem.
+   :keywords: GMP::Benders::AddFeasibilityCut, GMP::Benders, AddFeasibilityCut, aimms procedure, GMP::Benders Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Benders::AddFeasibilityCut` generates a
 feasibility cut for a Benders' master problem using the solution of a
 Benders' subproblem (or the corresponding feasibility problem). This

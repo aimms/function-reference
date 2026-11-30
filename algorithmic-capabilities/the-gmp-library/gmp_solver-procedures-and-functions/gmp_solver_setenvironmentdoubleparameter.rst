@@ -5,6 +5,10 @@
 GMP::Solver::SetEnvironmentDoubleParameter
 ==========================================
 
+.. meta::
+   :description: The procedure GMP::Solver::SetEnvironmentDoubleParameter sets a double-valued parameter that is used when a solver environment starts.
+   :keywords: GMP::Solver::SetEnvironmentDoubleParameter, GMP::Solver, SetEnvironmentDoubleParameter, aimms procedure, GMP::Solver Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Solver::SetEnvironmentDoubleParameter` can be used to
   set a double-valued parameter to be used for starting a solver environment. This
   procedure is typically used for solvers running on a remote server or a cloud system.

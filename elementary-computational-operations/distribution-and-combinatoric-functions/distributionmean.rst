@@ -5,6 +5,10 @@
 DistributionMean
 ================
 
+.. meta::
+   :description: The function DistributionMean computes the mean of a given distribution. See its syntax, arguments, return value and an example.
+   :keywords: DistributionMean, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionMean` computes the mean of a given
 distribution.
 

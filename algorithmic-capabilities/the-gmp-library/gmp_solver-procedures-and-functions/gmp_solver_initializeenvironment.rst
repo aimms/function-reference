@@ -5,6 +5,10 @@
 GMP::Solver::InitializeEnvironment
 ==================================
 
+.. meta::
+   :description: The procedure GMP::Solver::InitializeEnvironment initializes a solver environment and can set environment parameters through its optional arguments.
+   :keywords: GMP::Solver::InitializeEnvironment, GMP::Solver, InitializeEnvironment, aimms procedure, GMP::Solver Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Solver::InitializeEnvironment` can be used to
   initialize a solver environment. By using the procedure
   :aimms:func:`GMP::Solver::FreeEnvironment` you can free a solver environment; by

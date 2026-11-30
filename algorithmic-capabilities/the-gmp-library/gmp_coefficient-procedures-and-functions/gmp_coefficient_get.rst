@@ -5,6 +5,10 @@
 GMP::Coefficient::Get
 =====================
 
+.. meta::
+   :description: The function GMP::Coefficient::Get retrieves a (linear) coefficient in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Coefficient::Get, GMP::Coefficient, Get, aimms function, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Coefficient::Get` retrieves a (linear) coefficient
 in a generated mathematical program.
 

@@ -5,6 +5,10 @@
 GMP::Instance::DeleteMultiObjectives
 ====================================
 
+.. meta::
+   :description: The procedure GMP::Instance::DeleteMultiObjectives deletes all multi-objectives in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::DeleteMultiObjectives, GMP::Instance, DeleteMultiObjectives, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::DeleteMultiObjectives` deletes all
 multi-objectives in a generated mathematical program.
 

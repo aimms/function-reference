@@ -5,6 +5,10 @@
 SubString
 =========
 
+.. meta::
+   :description: The function SubString retrieves a substring from a specific string, based on the start and end position of this substring within this string.
+   :keywords: SubString, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SubString` retrieves a substring from a specific string,
 based on the start and end position of this substring within this
 string.

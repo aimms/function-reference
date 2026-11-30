@@ -5,6 +5,10 @@
 ScalarValue
 ===========
 
+.. meta::
+   :description: The function ScalarValue returns the value of a scalar identifier given as an element of AllIdentifiers. See its syntax, arguments and return value.
+   :keywords: ScalarValue, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ScalarValue(

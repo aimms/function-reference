@@ -3,6 +3,10 @@
 .sw
 ===
 
+.. meta::
+   :description: The suffix .sw controls the field width of the texts associated with elements in a GAMS model. See its datatype, dimension and how to use it in your model.
+   :keywords: sw, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

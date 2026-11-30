@@ -5,6 +5,10 @@
 Sign
 ====
 
+.. meta::
+   :description: The function Sign returns the sign of a scalar numerical expression: 1, 0 or -1. See its syntax, arguments, return value and an example in aimms.
+   :keywords: Sign, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Sign(

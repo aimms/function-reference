@@ -12,6 +12,10 @@
 Spreadsheet::AddNewSheet
 ========================
 
+.. meta::
+   :description: The procedure Spreadsheet::AddNewSheet adds a new empty sheet to the specified Excel or OpenOffice Calc workbook. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::AddNewSheet, Spreadsheet, AddNewSheet, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::AddNewSheet` adds a new empty sheet to the
 specified Excel or OpenOffice Calc workbook.
 

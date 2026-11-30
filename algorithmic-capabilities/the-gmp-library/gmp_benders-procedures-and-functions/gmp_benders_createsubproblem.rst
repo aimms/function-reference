@@ -5,6 +5,10 @@
 GMP::Benders::CreateSubProblem
 ==============================
 
+.. meta::
+   :description: The function GMP::Benders::CreateSubProblem creates a Benders' subproblem for a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Benders::CreateSubProblem, GMP::Benders, CreateSubProblem, aimms function, GMP::Benders Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Benders::CreateSubProblem` creates a Benders'
 subproblem for a generated mathematical program. This subproblem is
 typically used in a Benders' decomposition algorithm.

@@ -5,6 +5,10 @@
 me::ChildTypeAllowed
 ====================
 
+.. meta::
+   :description: The function me::ChildTypeAllowed returns 1 if a child of type newType can be added as a child to runtime identifier runtimeId.
+   :keywords: me::ChildTypeAllowed, me, ChildTypeAllowed, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::ChildTypeAllowed` returns 1 if a child of type
 ``newType`` can be added as a child to runtime identifier
 ``runtimeId``.

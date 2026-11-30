@@ -3,6 +3,10 @@
 .optcr
 ======
 
+.. meta::
+   :description: When specified the solution procedure stops if the solver can guarantee that the current best solution is within suffix .optcr of the global optimum.
+   :keywords: optcr, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

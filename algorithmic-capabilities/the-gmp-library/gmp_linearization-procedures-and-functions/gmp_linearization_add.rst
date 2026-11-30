@@ -5,6 +5,10 @@
 GMP::Linearization::Add
 =======================
 
+.. meta::
+   :description: The procedure GMP::Linearization::Add adds linearization rows for a set of nonlinear constraints, at a solution of a second generated program.
+   :keywords: GMP::Linearization::Add, GMP::Linearization, Add, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::Add` adds a linearization row to a
 generated mathematical program (*GMP1*) with respect to a solution
 (column level values and row marginals) of a second generated

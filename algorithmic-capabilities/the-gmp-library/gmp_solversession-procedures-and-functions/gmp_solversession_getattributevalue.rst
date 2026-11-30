@@ -5,6 +5,10 @@
 GMP::SolverSession::GetAttributeValue
 =====================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetAttributeValue returns the value of a solver attribute that is related to an executed solver session.
+   :keywords: GMP::SolverSession::GetAttributeValue, GMP::SolverSession, GetAttributeValue, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetAttributeValue` can be used to get the value
 of certain solver attributes, related to an executed solver session.
 

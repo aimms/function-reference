@@ -5,6 +5,10 @@
 LogNormal
 =========
 
+.. meta::
+   :description: The function LogNormal draws a random value from a lognormal distribution. See its syntax, arguments, return value and an example.
+   :keywords: LogNormal, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`LogNormal` draws a random value from a lognormal
 distribution.
 

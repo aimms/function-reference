@@ -3,6 +3,10 @@
 .workspace
 ==========
 
+.. meta::
+   :description: The suffix .workspace controls the amount of workspace to be used by the solver in Mb. See its datatype, dimension and how to use it in your model.
+   :keywords: workspace, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

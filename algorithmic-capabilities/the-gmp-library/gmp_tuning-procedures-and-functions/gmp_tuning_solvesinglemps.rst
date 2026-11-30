@@ -5,6 +5,10 @@
 GMP::Tuning::SolveSingleMPS
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Tuning::SolveSingleMPS solves a MPS, LP or SAV file. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Tuning::SolveSingleMPS, GMP::Tuning, SolveSingleMPS, aimms procedure, GMP::Tuning Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Tuning::SolveSingleMPS` solves a MPS, LP or SAV
 file.
 

@@ -5,6 +5,10 @@
 CurrentSolver
 =============
 
+.. meta::
+   :description: The predefined element parameter CurrentSolver holds, for every mathematical programming type, the solver that aimms currently uses for that type.
+   :keywords: CurrentSolver, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`CurrentSolver` contains, for every
 mathematical programming type, the name of the solver that AIMMS will
 currently use to solve models of that type.

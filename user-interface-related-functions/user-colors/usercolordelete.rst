@@ -5,6 +5,10 @@
 UserColorDelete
 ===============
 
+.. meta::
+   :description: With the procedure UserColorDelete you can programmatically delete a color from the set of user colors. See its syntax, arguments, return value and an example.
+   :keywords: UserColorDelete, aimms procedure, User Colors, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`UserColorDelete` you can programmatically delete a
 color from the set of user colors.
 

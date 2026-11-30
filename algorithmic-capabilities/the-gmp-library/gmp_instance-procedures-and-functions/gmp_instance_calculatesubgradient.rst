@@ -5,6 +5,10 @@
 GMP::Instance::CalculateSubGradient
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Instance::CalculateSubGradient can be used to solve By = x for a given vector x, where B is the basis matrix of a linear program.
+   :keywords: GMP::Instance::CalculateSubGradient, GMP::Instance, CalculateSubGradient, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::CalculateSubGradient` can be used to
 solve *By* = *x* for a given vector *x*, where *B* is the basis matrix
 of a linear program. This procedure can only be called after the linear

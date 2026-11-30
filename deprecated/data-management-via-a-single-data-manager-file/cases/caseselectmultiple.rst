@@ -5,6 +5,10 @@
 CaseSelectMultiple
 ==================
 
+.. meta::
+   :description: The procedure CaseSelectMultiple shows a dialog box in which the user can select a number of cases (and datasets). Part of the aimms Function Reference.
+   :keywords: CaseSelectMultiple, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSelectMultiple` shows a dialog box in which the
 user can select a number of cases (and datasets). The selected subset of
 cases and datasets is stored in the pre-defined set

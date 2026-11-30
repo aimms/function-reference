@@ -5,6 +5,10 @@
 AllFunctions
 ============
 
+.. meta::
+   :description: The predefined set AllFunctions contains the names of all functions defined within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllFunctions, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllFunctions` contains the names of all functions
 defined within an AIMMS model.
 

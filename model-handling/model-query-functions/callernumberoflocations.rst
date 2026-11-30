@@ -5,6 +5,10 @@
 CallerNumberOfLocations
 =======================
 
+.. meta::
+   :description: The function CallerNumberOfLocations returns the number of nodes on the current execution stack, not counting the current internal procedure or function.
+   :keywords: CallerNumberOfLocations, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`CallerNumberOfLocations` returns the number of nodes on
 the current execution stack, not counting the current internal procedure
 or function.

@@ -5,6 +5,10 @@
 GMP::QuadraticCoefficient::Set
 ==============================
 
+.. meta::
+   :description: The procedure GMP::QuadraticCoefficient::Set sets the value for a quadratic coefficient in a quadratic row of a generated mathematical program.
+   :keywords: GMP::QuadraticCoefficient::Set, GMP::QuadraticCoefficient, Set, aimms procedure, GMP::QuadraticCoefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::QuadraticCoefficient::Set` sets the value for a
 quadratic coefficient in a quadratic row of a generated mathematical
 program.

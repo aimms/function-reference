@@ -3,6 +3,10 @@
 .Convex
 =======
 
+.. meta::
+   :description: The constraint suffix .Convex is an indicator to the solver Baron that this constraint is convex. See its datatype, dimension and how to use it in your model.
+   :keywords: Convex, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

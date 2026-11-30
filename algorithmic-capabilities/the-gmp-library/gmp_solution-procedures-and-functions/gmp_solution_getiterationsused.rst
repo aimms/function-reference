@@ -5,6 +5,10 @@
 GMP::Solution::GetIterationsUsed
 ================================
 
+.. meta::
+   :description: The function GMP::Solution::GetIterationsUsed returns the number of iterations the solver used to create a solution in the solution repository.
+   :keywords: GMP::Solution::GetIterationsUsed, GMP::Solution, GetIterationsUsed, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetIterationsUsed` returns the number of
 iterations used to create a solution in the solution repository of a
 generated mathematical program.

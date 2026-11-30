@@ -5,6 +5,10 @@
 CaseCompareIdentifier
 =====================
 
+.. meta::
+   :description: With the function CaseCompareIdentifier you can determine whether or not two cases differ with respect to a certain identifier.
+   :keywords: CaseCompareIdentifier, aimms function, Case Management, Data Management, function reference
+
 With the function :aimms:func:`CaseCompareIdentifier` you can determine whether or
 not two cases differ with respect to a certain identifier.
 

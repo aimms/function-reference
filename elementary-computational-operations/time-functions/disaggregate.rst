@@ -5,6 +5,10 @@
 DisAggregate
 ============
 
+.. meta::
+   :description: With the procedure DisAggregate you can disaggregate time-dependent data from a horizon time scale (periods) to a calendar time scale (time slots).
+   :keywords: DisAggregate, aimms procedure, Time Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:procedure:`DisAggregate` you can disaggregate time-dependent
 data from a horizon time scale (periods) to a calendar time scale (time
 slots).

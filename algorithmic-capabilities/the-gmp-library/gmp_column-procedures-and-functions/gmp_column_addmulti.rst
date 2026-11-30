@@ -5,6 +5,10 @@
 GMP::Column::AddMulti
 =====================
 
+.. meta::
+   :description: The procedure GMP::Column::AddMulti adds a group of columns, belonging to a variable, to a generated mathematical program.
+   :keywords: GMP::Column::AddMulti, GMP::Column, AddMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::AddMulti` adds a group of columns, belonging
 to a variable, to a generated mathematical program.
 

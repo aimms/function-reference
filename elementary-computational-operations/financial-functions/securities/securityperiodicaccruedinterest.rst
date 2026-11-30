@@ -5,6 +5,10 @@
 SecurityPeriodicAccruedInterest
 ===============================
 
+.. meta::
+   :description: The function SecurityPeriodicAccruedInterest returns the interest accrued from the start of the coupon period to the settlement date of a security.
+   :keywords: SecurityPeriodicAccruedInterest, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicAccruedInterest` returns the accrued
 interest from the begin of the coupon period until the settlement date
 for a security that pays interest at the end of each coupon period.

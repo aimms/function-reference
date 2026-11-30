@@ -5,6 +5,10 @@
 AllIdentifiers
 ==============
 
+.. meta::
+   :description: The predefined set AllIdentifiers contains the names of all identifiers declared within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllIdentifiers, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllIdentifiers` contains the names of all
 identifiers declared within an AIMMS model.
 

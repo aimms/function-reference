@@ -3,6 +3,10 @@
 .NumberOfNonzeros
 =================
 
+.. meta::
+   :description: The mathematical program suffix .NumberOfNonzeros contains the number of nonzeros in the generated mathematical program.
+   :keywords: NumberOfNonzeros, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

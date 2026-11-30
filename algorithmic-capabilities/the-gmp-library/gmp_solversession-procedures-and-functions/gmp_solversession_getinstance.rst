@@ -5,6 +5,10 @@
 GMP::SolverSession::GetInstance
 ===============================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetInstance returns the generated mathematical program that was used to create a solver session.
+   :keywords: GMP::SolverSession::GetInstance, GMP::SolverSession, GetInstance, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetInstance` returns the generated
 mathematical program that was used to create a solver session.
 

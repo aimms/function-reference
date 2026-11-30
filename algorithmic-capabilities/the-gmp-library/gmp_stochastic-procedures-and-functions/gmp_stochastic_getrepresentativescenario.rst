@@ -5,6 +5,10 @@
 GMP::Stochastic::GetRepresentativeScenario
 ==========================================
 
+.. meta::
+   :description: The function GMP::Stochastic::GetRepresentativeScenario returns the representative scenario of a scenario at a stage in the scenario tree.
+   :keywords: GMP::Stochastic::GetRepresentativeScenario, GMP::Stochastic, GetRepresentativeScenario, aimms function, GMP::Stochastic Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Stochastic::GetRepresentativeScenario` returns the
 representive scenario of a scenario at some stage in the scenario tree
 belonging to a stochastic mathematical program.

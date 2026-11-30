@@ -3,6 +3,10 @@
 .CallbackAddCut
 ===============
 
+.. meta::
+   :description: The mathematical program suffix .CallbackAddCut contains the name of the aimms procedure to be called to add additional cuts.
+   :keywords: CallbackAddCut, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

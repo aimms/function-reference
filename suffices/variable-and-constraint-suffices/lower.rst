@@ -3,6 +3,10 @@
 .Lower
 ======
 
+.. meta::
+   :description: The suffix .Lower holds the lower bound of a variable, or the lower limit of a constraint's left hand side. See its datatype and how to use it in your model.
+   :keywords: Lower, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

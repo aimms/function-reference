@@ -5,6 +5,10 @@
 ASCIICharacterEncodings
 =======================
 
+.. meta::
+   :description: The predefined set ASCIICharacterEncodings contains the names of ASCII character encodings. See its definition and how to use it in your model.
+   :keywords: ASCIICharacterEncodings, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`ASCIICharacterEncodings` contains the names of
 ASCII character encodings. Here an ASCII character encoding is an
 encoding whereby code point 33 thru 126 are the same as the US-ASCII

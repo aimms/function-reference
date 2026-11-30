@@ -5,6 +5,10 @@
 errh::Column
 ============
 
+.. meta::
+   :description: The function errh::Column returns the column number within the line in the file in which the error occured during reading from file.
+   :keywords: errh::Column, errh, Column, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Column` returns the column number within the line
 in the file in which the error occured during reading from file.
 

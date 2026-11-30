@@ -3,6 +3,10 @@
 Model Query Functions
 ---------------------
 
+.. meta::
+   :description: The model query functions of aimms that return the structure of your identifiers, such as their attributes and dimension, with links to each reference page.
+   :keywords: Model Query Functions, overview, Model Handling, aimms, function reference
+
 AIMMS supports the following functions to query the structure of the
 identifiers in the model:
 

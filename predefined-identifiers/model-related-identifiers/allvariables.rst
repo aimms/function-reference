@@ -5,6 +5,10 @@
 AllVariables
 ============
 
+.. meta::
+   :description: The predefined set AllVariables contains the names of all variables within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllVariables, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllVariables` contains the names of all variables
 within an AIMMS model.
 

@@ -5,6 +5,10 @@
 Ord
 ===
 
+.. meta::
+   :description: The function Ord returns the ordinal number of a set element relative to a set. See its syntax, arguments, return value and an example.
+   :keywords: Ord, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Ord` returns the ordinal number of a set element
 relative to a set.
 

@@ -5,6 +5,10 @@
 CurrentAutoUpdatedDefinitions
 =============================
 
+.. meta::
+   :description: The predefined set CurrentAutoUpdatedDefinitions contains the defined identifiers whose values are updated when their inputs change on a page.
+   :keywords: CurrentAutoUpdatedDefinitions, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`CurrentAutoUpdatedDefinitions` contains the names
 of the defined identifiers whose values are updated automatically upon
 change of their input values when displayed in the graphical end-user

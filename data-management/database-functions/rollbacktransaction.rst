@@ -5,6 +5,10 @@
 RollbackTransaction
 ===================
 
+.. meta::
+   :description: The procedure RollbackTransaction undoes all database changes made since StartTransaction, for example when an error occurs during a series of WRITE statements.
+   :keywords: RollbackTransaction, aimms procedure, Database Functions, Data Management, function reference
+
 By default, AIMMS places a transaction around any *single* ``WRITE``
 statement to a database table. In this way, AIMMS makes sure that the
 complete ``WRITE`` statement can be rolled back in the event of a

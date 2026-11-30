@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackIterations
 ====================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackIterations installs a callback procedure that is called after a specified number of iterations.
+   :keywords: GMP::Instance::SetCallbackIterations, GMP::Instance, SetCallbackIterations, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackIterations` installs a
 callback procedure that is called after a specified number of
 iterations.

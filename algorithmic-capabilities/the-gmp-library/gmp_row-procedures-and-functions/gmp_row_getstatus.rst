@@ -5,6 +5,10 @@
 GMP::Row::GetStatus
 ===================
 
+.. meta::
+   :description: The function GMP::Row::GetStatus returns the status of a row in the matrix of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::GetStatus, GMP::Row, GetStatus, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetStatus` returns the status of a row in the
 matrix of a generated mathematical program.
 

@@ -5,6 +5,10 @@
 cp::Alternative
 ===============
 
+.. meta::
+   :description: The function cp::Alternative returns 1 if activity g is present exactly when n of the alternative activities a_i are present, and they match g.
+   :keywords: cp::Alternative, cp, Alternative, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::Alternative(g,i,a_i,n)``, returns
 
 -  if activity :math:`g` is not present, the value 1 if none of the

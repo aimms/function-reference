@@ -5,6 +5,10 @@
 SetAddRecursive
 ===============
 
+.. meta::
+   :description: With the procedure SetAddRecursive you can merge the elements of one set into another set. See its syntax, arguments, return value and an example.
+   :keywords: SetAddRecursive, aimms procedure, Set Related Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:procedure:`SetAddRecursive` you can merge the elements of one
 set into another set.
 

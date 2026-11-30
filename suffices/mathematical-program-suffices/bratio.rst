@@ -3,6 +3,10 @@
 .bratio
 =======
 
+.. meta::
+   :description: The mathematical program suffix .bratio controls the basis acceptance test when a solve starts from an advanced basis. See its datatype and how to use it.
+   :keywords: bratio, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

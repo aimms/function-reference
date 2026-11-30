@@ -3,6 +3,10 @@
 .nr
 ===
 
+.. meta::
+   :description: The file suffix .nr controls the formatting method of numbers written to a file, such as fixed or scientific. See its datatype and how to use it in your model.
+   :keywords: nr, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

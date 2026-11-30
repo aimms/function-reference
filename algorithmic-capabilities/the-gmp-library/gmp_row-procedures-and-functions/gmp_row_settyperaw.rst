@@ -5,6 +5,10 @@
 GMP::Row::SetTypeRaw
 ====================
 
+.. meta::
+   :description: The procedure GMP::Row::SetTypeRaw changes the types of a group of rows in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::SetTypeRaw, GMP::Row, SetTypeRaw, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetTypeRaw` changes the types of a group of rows
 in a generated mathematical program.
 

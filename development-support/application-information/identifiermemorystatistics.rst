@@ -5,6 +5,10 @@
 IdentifierMemoryStatistics
 ==========================
 
+.. meta::
+   :description: The procedure IdentifierMemoryStatistics writes a report with the memory manager statistics of one or more high dimensional identifiers.
+   :keywords: IdentifierMemoryStatistics, aimms procedure, Application Information, Development Support, function reference
+
 With the procedure :aimms:func:`IdentifierMemoryStatistics` you can obtain a
 report containing the statistics collected by AIMMS' memory manager for
 a single or multiple high dimensional identifiers.

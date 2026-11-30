@@ -5,6 +5,10 @@
 GMP::Instance::SetDirection
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetDirection changes the direction of a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Instance::SetDirection, GMP::Instance, SetDirection, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetDirection` changes the direction of a
 generated mathematical program.
 

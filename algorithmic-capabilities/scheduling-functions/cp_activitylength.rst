@@ -5,6 +5,10 @@
 cp::ActivityLength
 ==================
 
+.. meta::
+   :description: The function cp::ActivityLength(a,d) returns the length of activity a when present and default value d when absent. Part of the aimms Function Reference.
+   :keywords: cp::ActivityLength, cp, ActivityLength, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::ActivityLength(a,d)`` returns the length of activity
 :math:`a` when present and default value :math:`d` when absent.
 

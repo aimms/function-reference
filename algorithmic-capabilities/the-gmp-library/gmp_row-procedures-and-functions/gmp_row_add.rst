@@ -5,6 +5,10 @@
 GMP::Row::Add
 =============
 
+.. meta::
+   :description: The procedure GMP::Row::Add adds an empty row to the matrix of a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Row::Add, GMP::Row, Add, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::Add` adds an empty row to the matrix of a
 generated mathematical program.
 

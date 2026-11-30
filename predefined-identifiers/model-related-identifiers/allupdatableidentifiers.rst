@@ -5,6 +5,10 @@
 AllUpdatableIdentifiers
 =======================
 
+.. meta::
+   :description: The predefined set AllUpdatableIdentifiers contains the names of the identifiers that are, in principle, updatable. Part of the aimms Function Reference.
+   :keywords: AllUpdatableIdentifiers, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllUpdatableIdentifiers` contains the names of the
 identifiers that are, in principle, updatable.
 

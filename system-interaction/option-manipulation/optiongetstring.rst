@@ -5,6 +5,10 @@
 OptionGetString
 ===============
 
+.. meta::
+   :description: The procedure OptionGetString returns the current value of an aimms option as a string, as the aimms Options dialog box shows it.
+   :keywords: OptionGetString, aimms procedure, Option Manipulation, System Interaction, function reference
+
 With the procedure :aimms:func:`OptionGetString` you can obtain the string
 representation of the current value of an AIMMS option, as displayed in
 the AIMMS **Options** dialog box.

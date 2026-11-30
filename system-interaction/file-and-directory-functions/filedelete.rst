@@ -5,6 +5,10 @@
 FileDelete
 ==========
 
+.. meta::
+   :description: The procedure FileDelete deletes one or more files from your disk. See its syntax, arguments, return value and an example.
+   :keywords: FileDelete, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileDelete` deletes one or more files from your disk.
 
 .. code-block:: aimms

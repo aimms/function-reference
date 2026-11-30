@@ -3,6 +3,10 @@
 .txt
 ====
 
+.. meta::
+   :description: The suffix .txt returns the contents of the text attribute of the identifier at hand. See its datatype, dimension and how to use it in your model.
+   :keywords: txt, suffix, Common Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -1,6 +1,10 @@
 GMP::Solution Procedures and Functions
 --------------------------------------
 
+.. meta::
+   :description: The GMP::Solution procedures and functions that create and manage solutions in the solution repository of a generated program, with links to each page.
+   :keywords: GMP::Solution Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for creating and
 managing solutions in the solution repository associated with a generated
 mathematical program instance:

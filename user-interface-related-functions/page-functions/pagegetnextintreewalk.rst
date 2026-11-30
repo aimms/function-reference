@@ -5,6 +5,10 @@
 PageGetNextInTreeWalk
 =====================
 
+.. meta::
+   :description: The procedure PageGetNextInTreeWalk returns the next page in the Page Manager tree in a depth-first walk, looking at child pages first.
+   :keywords: PageGetNextInTreeWalk, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageGetNextInTreeWalk` retrieves the name of the next
 page for a specific page in the Page Manager tree by traversing the tree
 in a depth-first manner: This procedure will try to find the next page

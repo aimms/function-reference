@@ -5,6 +5,10 @@
 GMP::Solution::SetProgramStatus
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetProgramStatus sets the program status of a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::SetProgramStatus, GMP::Solution, SetProgramStatus, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SetProgramStatus` sets the program
 status of a solution in the solution repository of a generated
 mathematical program.

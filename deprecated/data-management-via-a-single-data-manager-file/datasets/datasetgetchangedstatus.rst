@@ -5,6 +5,10 @@
 DatasetGetChangedStatus
 =======================
 
+.. meta::
+   :description: The function DatasetGetChangedStatus returns whether the data associated with a specific data category has changed and thus needs to be saved.
+   :keywords: DatasetGetChangedStatus, aimms function, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The function :aimms:func:`DatasetGetChangedStatus` returns whether the data
 associated with a specific data category has changed and thus needs to
 be saved.

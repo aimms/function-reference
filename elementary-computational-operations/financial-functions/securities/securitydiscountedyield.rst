@@ -5,6 +5,10 @@
 SecurityDiscountedYield
 =======================
 
+.. meta::
+   :description: The function SecurityDiscountedYield returns the yield of a discounted security at maturity date. See its syntax, arguments, return value and an example.
+   :keywords: SecurityDiscountedYield, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityDiscountedYield` returns the yield of a
 discounted security at maturity date.
 

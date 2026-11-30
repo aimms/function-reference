@@ -5,6 +5,10 @@
 me::Delete
 ==========
 
+.. meta::
+   :description: The procedure me::Delete a runtime identifier and all runtime identifiers below that identifier. See its syntax, arguments, return value and an example.
+   :keywords: me::Delete, me, Delete, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::Delete` a runtime identifier and all runtime
 identifiers below that identifier.
 

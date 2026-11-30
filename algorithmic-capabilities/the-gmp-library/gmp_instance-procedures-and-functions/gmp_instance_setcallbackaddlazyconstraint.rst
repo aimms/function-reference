@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackAddLazyConstraint
 ===========================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackAddLazyConstraint installs a callback procedure for adding lazy constraints during the solution process of a MIP model.
+   :keywords: GMP::Instance::SetCallbackAddLazyConstraint, GMP::Instance, SetCallbackAddLazyConstraint, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackAddLazyConstraint` installs a
 callback procedure for adding lazy constraints during the solution
 process of a MIP model.

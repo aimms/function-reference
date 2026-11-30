@@ -5,6 +5,10 @@
 DialogGetDate
 =============
 
+.. meta::
+   :description: The procedure DialogGetDate displays a standard Windows date selection dialog box. See its syntax, arguments, return value and an example.
+   :keywords: DialogGetDate, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetDate` displays a standard Windows date
 selection dialog box. The procedure returns the date (in the specified
 format) selected by the user.

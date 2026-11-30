@@ -5,6 +5,10 @@
 FormatString
 ============
 
+.. meta::
+   :description: With the FormatString function you can compose a string that is built up from combinations of numbers, strings and set elements.
+   :keywords: FormatString, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 With the :aimms:func:`FormatString` function you can compose a string that is
 built up from combinations of numbers, strings and set elements. The
 :aimms:func:`FormatString` function accepts a varying number of arguments, defined

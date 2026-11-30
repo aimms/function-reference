@@ -5,6 +5,10 @@
 me::ImportNode
 ==============
 
+.. meta::
+   :description: The procedure me::ImportNode reads a section from a file into your model at runtime. See its syntax, arguments, return value and an example of its use.
+   :keywords: me::ImportNode, me, ImportNode, aimms procedure, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::ImportNode` reads a section from file.
 
 .. code-block:: aimms

@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfNonlinearColumns
 ==========================================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfNonlinearColumns returns the number of nonlinear columns of a generated mathematical program.
+   :keywords: GMP::Instance::GetNumberOfNonlinearColumns, GMP::Instance, GetNumberOfNonlinearColumns, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfNonlinearColumns` returns the
 number of nonlinear columns of a generated mathematical program.
 

@@ -5,6 +5,10 @@
 GMP::Linearization::RemoveDeviation
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Linearization::RemoveDeviation removes the deviation of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::RemoveDeviation, GMP::Linearization, RemoveDeviation, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::RemoveDeviation` removes the
 deviation of a linearization of a row in a generated mathematical
 program. That is, it deletes the extra column created (if any) when

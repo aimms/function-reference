@@ -5,6 +5,10 @@
 SecurityPeriodicYieldAll
 ========================
 
+.. meta::
+   :description: The procedure SecurityPeriodicYieldAll returns the yield(s) of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityPeriodicYieldAll, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`SecurityPeriodicYieldAll` returns the yield(s) of a
 security that pays interest at the end of each coupon period.
 

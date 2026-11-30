@@ -5,6 +5,10 @@
 GMP::Row::GetIndicatorColumn
 ============================
 
+.. meta::
+   :description: The function GMP::Row::GetIndicatorColumn returns, for a row in a generated mathematical program, the column number of the indicator column.
+   :keywords: GMP::Row::GetIndicatorColumn, GMP::Row, GetIndicatorColumn, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetIndicatorColumn` returns, for a row in a
 generated mathematical program, the column number of the indicator
 column.

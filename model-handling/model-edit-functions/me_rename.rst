@@ -5,6 +5,10 @@
 me::Rename
 ==========
 
+.. meta::
+   :description: The procedure me::Rename gives a runtime identifier a new name from within your model. See its syntax, arguments, return value and an example of its use.
+   :keywords: me::Rename, me, Rename, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::Rename` renames a runtime identifier. In addition,
 all text within the runtime library referencing that runtime identifier
 will be adapted accordingly.

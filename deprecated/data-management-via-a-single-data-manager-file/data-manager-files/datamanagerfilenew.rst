@@ -5,6 +5,10 @@
 DataManagerFileNew
 ==================
 
+.. meta::
+   :description: With the procedure DataManagerFileNew you can create a new, empty data file. See its syntax, arguments, return value and an example.
+   :keywords: DataManagerFileNew, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataManagerFileNew` you can create a new, empty
 data file. On success, the new data file will be used as the current
 data file for the project.

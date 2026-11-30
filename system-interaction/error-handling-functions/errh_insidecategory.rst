@@ -5,6 +5,10 @@
 errh::InsideCategory
 ====================
 
+.. meta::
+   :description: The function errh::InsideCategory returns 1 if the error is inside the given category. See its syntax, arguments, return value and an example.
+   :keywords: errh::InsideCategory, errh, InsideCategory, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::InsideCategory` returns 1 if the error is inside
 the given category.
 

@@ -5,6 +5,10 @@
 GMP::SolverSession::GetCallbackInterruptStatus
 ==============================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetCallbackInterruptStatus returns the type of the last callback that was called during a solver session.
+   :keywords: GMP::SolverSession::GetCallbackInterruptStatus, GMP::SolverSession, GetCallbackInterruptStatus, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetCallbackInterruptStatus` returns
 the type of the last callback function that had been called during a
 specific solver session.

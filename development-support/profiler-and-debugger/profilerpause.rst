@@ -5,6 +5,10 @@
 ProfilerPause
 =============
 
+.. meta::
+   :description: The procedure ProfilerPause temporarily disables measuring the execution time of statements and definitions. Part of the aimms Function Reference.
+   :keywords: ProfilerPause, aimms function, Profiler and Debugger, Development Support, function reference
+
 The procedure :aimms:func:`ProfilerPause` temporarily disables measuring the
 execution time of statements and definitions.
 

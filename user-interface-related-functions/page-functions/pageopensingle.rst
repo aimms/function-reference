@@ -5,6 +5,10 @@
 PageOpenSingle
 ==============
 
+.. meta::
+   :description: The procedure PageOpenSingle opens a page like PageOpen does, and then closes all other open pages so that only this page stays open.
+   :keywords: PageOpenSingle, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageOpenSingle` is similar to :aimms:func:`PageOpen`, except that
 after successfull opening the page :aimms:func:`PageOpenSingle` makes sure that
 all other currently opened pages are closed.

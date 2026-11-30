@@ -5,6 +5,10 @@
 GMP::Solution::SetIterationCount
 ================================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetIterationCount sets the iteration count of a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::SetIterationCount, GMP::Solution, SetIterationCount, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SetIterationCount` sets the iteration
 count of a solution in the solution repository of a generated
 mathematical program.

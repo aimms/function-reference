@@ -5,6 +5,10 @@
 GMP::Instance::GetRowNumbers
 ============================
 
+.. meta::
+   :description: The function GMP::Instance::GetRowNumbers returns a subset of the row numbers of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::GetRowNumbers, GMP::Instance, GetRowNumbers, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetRowNumbers` returns a subset of the
 row numbers of a generated mathematical program. It returns the row
 numbers that are generated for a set of constraints.

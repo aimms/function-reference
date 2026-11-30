@@ -5,6 +5,10 @@
 Radians
 =======
 
+.. meta::
+   :description: The function Radians converts an angle in degrees to radians in aimms. See its syntax, arguments, return value and an example of its use.
+   :keywords: Radians, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Radians(

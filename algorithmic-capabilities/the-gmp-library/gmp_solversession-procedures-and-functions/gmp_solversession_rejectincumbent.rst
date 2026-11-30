@@ -5,6 +5,10 @@
 GMP::SolverSession::RejectIncumbent
 ===================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::RejectIncumbent rejects the integer solution found by a solver session during the solution process of a MIP model.
+   :keywords: GMP::SolverSession::RejectIncumbent, GMP::SolverSession, RejectIncumbent, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::RejectIncumbent` rejects the
 integer solution found by a solver session during the solution process
 of a MIP model.

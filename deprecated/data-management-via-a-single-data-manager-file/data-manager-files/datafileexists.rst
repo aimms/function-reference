@@ -5,6 +5,10 @@
 DataFileExists
 ==============
 
+.. meta::
+   :description: With the procedure DataFileExists you can check whether a specific element from the set AllDataFiles still refers to a valid case or dataset.
+   :keywords: DataFileExists, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileExists` you can check whether a specific
 element from the set :aimms:set:`AllDataFiles` still refers to a valid case or
 dataset. Especially when multiple users have access to the same data

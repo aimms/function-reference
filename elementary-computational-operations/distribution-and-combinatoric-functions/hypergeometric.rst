@@ -5,6 +5,10 @@
 HyperGeometric
 ==============
 
+.. meta::
+   :description: The function HyperGeometric draws a random value from a hypergeometric distribution. See its syntax, arguments, return value and an example.
+   :keywords: HyperGeometric, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`HyperGeometric` draws a random value from a
 hypergeometric distribution.
 

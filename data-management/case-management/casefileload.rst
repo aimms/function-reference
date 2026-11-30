@@ -5,6 +5,10 @@
 CaseFileLoad
 ============
 
+.. meta::
+   :description: With the function CaseFileLoad, you can load the data of an existing case file into memory. See its syntax, arguments, return value and an example.
+   :keywords: CaseFileLoad, aimms procedure, Case Management, Data Management, function reference
+
 With the function :aimms:func:`CaseFileLoad`, you can load the data of an existing
 case file into memory. All identifiers read from the case file will
 replace the corresponding data of the identifier in the current model.

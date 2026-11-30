@@ -3,6 +3,10 @@
 .LargestValue
 =============
 
+.. meta::
+   :description: The variable suffix .LargestValue holds the largest value of a variable for which the objective value stays the same, from a value range sensitivity analysis.
+   :keywords: LargestValue, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

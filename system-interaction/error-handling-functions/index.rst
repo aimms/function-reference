@@ -1,6 +1,10 @@
 Error Handling Functions
 ------------------------
 
+.. meta::
+   :description: The error handling functions of aimms, such as errh::Message and errh::MarkAsHandled, with a link to the reference page of each function.
+   :keywords: Error Handling Functions, overview, System Interaction, aimms, function reference
+
 AIMMS supports the following functions for error handling:
 
 .. toctree::

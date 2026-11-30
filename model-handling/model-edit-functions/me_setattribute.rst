@@ -5,6 +5,10 @@
 me::SetAttribute
 ================
 
+.. meta::
+   :description: The procedure me::SetAttribute changes the contents of an attribute of a runtime identifier. See its syntax, arguments, return value and an example.
+   :keywords: me::SetAttribute, me, SetAttribute, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::SetAttribute` changes the contents 
 of an attribute of a runtime identifier.
 

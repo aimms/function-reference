@@ -5,6 +5,10 @@
 Depreciations
 =============
 
+.. meta::
+   :description: The aimms financial functions for the linear and nonlinear depreciation of an asset over its life, with a link to the reference page of each function.
+   :keywords: Depreciations, overview, Financial Functions, Elementary Computational Operations, aimms, function reference
+
 This chapter discusses the functions available in AIMMS for the
 depreciation of an asset. Depreciation can be performed in many ways,
 for example by a fixed amount in every period, or by depreciation
@@ -81,6 +85,7 @@ declining amounts functions:
 
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
    
    depreciationlinearlife

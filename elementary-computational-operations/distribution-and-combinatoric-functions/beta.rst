@@ -5,6 +5,10 @@
 Beta
 ====
 
+.. meta::
+   :description: The function Beta draws a random value from a beta distribution. See its syntax, arguments, return value and an example.
+   :keywords: Beta, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Beta` draws a random value from a beta distribution.
 
 .. code-block:: aimms

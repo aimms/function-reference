@@ -5,6 +5,10 @@
 InvestmentConstantFutureValue
 =============================
 
+.. meta::
+   :description: The function InvestmentConstantFutureValue returns the future value of an investment based on periodic, constant payments and a constant interest rate.
+   :keywords: InvestmentConstantFutureValue, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantFutureValue` returns the future value
 of an investment based on periodic, constant payments and a constant
 interest rate.

@@ -5,6 +5,10 @@
 GMP::Solution::GetFirstOrderDerivative
 ======================================
 
+.. meta::
+   :description: The function GMP::Solution::GetFirstOrderDerivative returns the first order derivative of a row with respect to a column in a solution.
+   :keywords: GMP::Solution::GetFirstOrderDerivative, GMP::Solution, GetFirstOrderDerivative, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetFirstOrderDerivative` returns the
 first order derivative for a column in a row in a solution in the
 solution repository of a generated mathematical program.

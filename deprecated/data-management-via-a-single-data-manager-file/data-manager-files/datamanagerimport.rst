@@ -5,6 +5,10 @@
 DataManagerImport
 =================
 
+.. meta::
+   :description: With the procedure DataManagerImport you can import the entire data management tree that is stored in another data file into your current data management tree.
+   :keywords: DataManagerImport, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataManagerImport` you can import the entire data
 management tree that is stored in another data file into your current
 data management tree. If the imported tree contains cases (or datasets)

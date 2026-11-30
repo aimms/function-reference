@@ -5,6 +5,10 @@
 GMP::SolverSession::SetOptionValue
 ==================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::SetOptionValue sets the value of a solver specific option for a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::SetOptionValue, GMP::SolverSession, SetOptionValue, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::SetOptionValue` sets the value of a
 solver specific option for a solver session. To a solver session
 corresponds to one unique solver, and the option will only be set for

@@ -12,6 +12,10 @@
 Spreadsheet::CreateWorkbook
 ===========================
 
+.. meta::
+   :description: The procedure Spreadsheet::CreateWorkbook creates a new Excel or OpenOffice Calc workbook. See its syntax, arguments, return value and an example.
+   :keywords: Spreadsheet::CreateWorkbook, Spreadsheet, CreateWorkbook, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::CreateWorkbook` creates a new Excel or
 OpenOffice Calc workbook. In the Calc case, the workbook contains three
 empty sheets. In the Excel case, it is dependant of an Excel setting how

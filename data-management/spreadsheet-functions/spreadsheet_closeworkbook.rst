@@ -12,6 +12,10 @@
 Spreadsheet::CloseWorkbook
 ==========================
 
+.. meta::
+   :description: The procedure Spreadsheet::CloseWorkbook closes the specified Excel or OpenOffice Calc workbook. See its syntax, arguments, return value and an example.
+   :keywords: Spreadsheet::CloseWorkbook, Spreadsheet, CloseWorkbook, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::CloseWorkbook` closes the specified Excel
 or OpenOffice Calc workbook. Internally, AIMMS keeps the workbook open
 from the moment that a procedure is applied on it for the first time.

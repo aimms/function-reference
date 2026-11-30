@@ -5,6 +5,10 @@
 CurrentDefaultCaseType
 ======================
 
+.. meta::
+   :description: The predefined element parameter CurrentDefaultCaseType holds the case type that aimms uses by default when it saves a case. See how to use it in your model.
+   :keywords: CurrentDefaultCaseType, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`AllCaseTypes` contains the name of
 the current default case type.
 

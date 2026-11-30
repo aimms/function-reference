@@ -5,6 +5,10 @@
 YesNo
 =====
 
+.. meta::
+   :description: The predefined set YesNo contains the two elements Yes and No, which you can use as the range of yes or no element parameters in your model.
+   :keywords: YesNo, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`YesNo` defines the set of elements ``Yes`` and
 ``No``.
 

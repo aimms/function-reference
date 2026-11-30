@@ -5,6 +5,10 @@
 CurrentMatrixColumnCount
 ========================
 
+.. meta::
+   :description: The predefined parameter CurrentMatrixColumnCount contains the number of columns for the last mathematical program generated.
+   :keywords: CurrentMatrixColumnCount, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined parameter :aimms:set:`CurrentMatrixColumnCount` contains the
 number of columns for the last mathematical program generated.
 

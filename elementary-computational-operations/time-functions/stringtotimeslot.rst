@@ -5,6 +5,10 @@
 StringToTimeSlot
 ================
 
+.. meta::
+   :description: The function StringToTimeSlot determines the time slot in a calendar that corresponds with the a moment that is specified using a free format string.
+   :keywords: StringToTimeSlot, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringToTimeSlot` determines the time slot in a calendar
 that corresponds with the a moment that is specified using a free format
 string.

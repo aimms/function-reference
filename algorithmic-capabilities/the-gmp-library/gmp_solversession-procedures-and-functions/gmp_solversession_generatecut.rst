@@ -5,6 +5,10 @@
 GMP::SolverSession::GenerateCut
 ===============================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::GenerateCut adds a cut to the LP subproblem of the current node during MIP branch-and-cut.
+   :keywords: GMP::SolverSession::GenerateCut, GMP::SolverSession, GenerateCut, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::GenerateCut` adds a cut to the LP
 subproblem of the current node during MIP branch-and-cut. It can also be
 used to add a lazy constraint inside a callback for adding lazy

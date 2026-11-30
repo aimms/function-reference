@@ -5,6 +5,10 @@
 IsRuntimeIdentifier
 ===================
 
+.. meta::
+   :description: The function IsRuntimeIdentifier returns 1 when the argument identifierName is created at runtime. See its syntax, arguments, return value and an example.
+   :keywords: IsRuntimeIdentifier, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IsRuntimeIdentifier` returns 1 when the argument
 ``identifierName`` is created at runtime.
 

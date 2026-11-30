@@ -3,6 +3,10 @@
 .FooterSize
 ===========
 
+.. meta::
+   :description: The .FooterSize contains the number of lines in the footer of the page. See its datatype, dimension and how to use it in your model.
+   :keywords: FooterSize, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

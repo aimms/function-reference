@@ -5,6 +5,10 @@
 GMP::SolverSession::AsynchronousExecute
 =======================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::AsynchronousExecute starts the solve of a generated mathematical program in a solver session, asynchronously.
+   :keywords: GMP::SolverSession::AsynchronousExecute, GMP::SolverSession, AsynchronousExecute, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::AsynchronousExecute` invokes the
 solution algorithm to asynchronous solve a generated mathematical
 program by using a solver session.

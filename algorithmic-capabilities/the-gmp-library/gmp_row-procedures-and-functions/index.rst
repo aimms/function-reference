@@ -1,6 +1,10 @@
 GMP::Row Procedures and Functions
 ---------------------------------
 
+.. meta::
+   :description: The GMP::Row procedures and functions that create and manage the rows of a generated mathematical program, with a link to the reference page of each one.
+   :keywords: GMP::Row Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for creating and
 managing matrix rows associated with a generated mathematical program
 instance:

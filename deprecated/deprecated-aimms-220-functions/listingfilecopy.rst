@@ -5,6 +5,10 @@
 ListingFileCopy
 ===============
 
+.. meta::
+   :description: With the procedure ListingFileCopy you can copy the current contents of the listing file to a given file. Part of the aimms Function Reference.
+   :keywords: ListingFileCopy, aimms procedure, Deprecated aimms 220 Functions, Deprecated, function reference
+
 With the procedure :aimms:func:`ListingFileCopy` you can copy the current contents
 of the listing file to a given file.
 

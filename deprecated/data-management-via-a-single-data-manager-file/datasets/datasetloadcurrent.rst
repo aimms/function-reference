@@ -5,6 +5,10 @@
 DatasetLoadCurrent
 ==================
 
+.. meta::
+   :description: The procedure DatasetLoadCurrent loads an existing dataset as the new current dataset for a specific data category. Part of the aimms Function Reference.
+   :keywords: DatasetLoadCurrent, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetLoadCurrent` loads an existing dataset as the
 new current dataset for a specific data category. You can use it to load
 either a dataset that is passed as argument to the procedure, or a

@@ -5,6 +5,10 @@
 AllColumnTypes
 ==============
 
+.. meta::
+   :description: The predefined set AllColumnTypes contains the names of all column types available in the GMP library of aimms. Part of the aimms Function Reference.
+   :keywords: AllColumnTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllColumnTypes` contains the names of all column
 types available in the GMP library of AIMMS.
 

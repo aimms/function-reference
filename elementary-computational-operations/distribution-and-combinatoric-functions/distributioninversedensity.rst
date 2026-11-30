@@ -5,6 +5,10 @@
 DistributionInverseDensity
 ==========================
 
+.. meta::
+   :description: The function DistributionInverseDensity computes the density of the inverse cumulative function of a given distribution.
+   :keywords: DistributionInverseDensity, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionInverseDensity` computes the density of the
 inverse cumulative function of a given distribution.
 

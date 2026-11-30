@@ -5,6 +5,10 @@
 Unit
 ====
 
+.. meta::
+   :description: The function Unit returns the unit value of a given unit constant. See its syntax, arguments, return value and an example.
+   :keywords: Unit, aimms function, Unit Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Unit` returns the unit value of a given unit constant.
 
 .. code-block:: aimms

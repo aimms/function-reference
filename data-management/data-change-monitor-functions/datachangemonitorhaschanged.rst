@@ -5,6 +5,10 @@
 DataChangeMonitorHasChanged
 ===========================
 
+.. meta::
+   :description: The function DataChangeMonitorHasChanged returns whether any identifier watched by a data change monitor has changed since it was created or reset.
+   :keywords: DataChangeMonitorHasChanged, aimms function, Data Change Monitor Functions, Data Management, function reference
+
 The function :aimms:func:`DataChangeMonitorHasChanged` returns whether the data of
 any identifier that is monitored by the specified data change monitor
 has been changed since a previous call to :aimms:func:`DataChangeMonitorCreate` or

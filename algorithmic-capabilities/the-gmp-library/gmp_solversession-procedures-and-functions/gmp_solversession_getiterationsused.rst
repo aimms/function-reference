@@ -5,6 +5,10 @@
 GMP::SolverSession::GetIterationsUsed
 =====================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetIterationsUsed returns the number of iterations used by a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::GetIterationsUsed, GMP::SolverSession, GetIterationsUsed, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetIterationsUsed` returns the
 number of iterations used by a solver session.
 

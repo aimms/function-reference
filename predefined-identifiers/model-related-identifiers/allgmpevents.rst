@@ -5,6 +5,10 @@
 AllGMPEvents
 ============
 
+.. meta::
+   :description: The predefined set AllGMPEvents contains all events created with GMP::Event::Create, used with asynchronous solver sessions. See how to use it in your model.
+   :keywords: AllGMPEvents, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllGMPEvents` contains all GMP Events.
 
 .. code-block:: aimms

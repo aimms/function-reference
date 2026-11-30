@@ -5,6 +5,10 @@
 GMP::Row::Deactivate
 ====================
 
+.. meta::
+   :description: The procedure GMP::Row::Deactivate deactivates a row in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Row::Deactivate, GMP::Row, Deactivate, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::Deactivate` deactivates a row in a generated
 mathematical program. A deactivated row will not be passed to a solver
 session.

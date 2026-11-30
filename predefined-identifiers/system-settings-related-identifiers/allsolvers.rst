@@ -5,6 +5,10 @@
 AllSolvers
 ==========
 
+.. meta::
+   :description: The predefined set AllSolvers contains the names of all types of solvers associated with the aimms system installed on a particular computer.
+   :keywords: AllSolvers, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSolvers` contains the names of all types of
 solvers associated with the AIMMS system installed on a particular
 computer.

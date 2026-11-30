@@ -5,6 +5,10 @@
 DataFileGetTime
 ===============
 
+.. meta::
+   :description: With the procedure DataFileGetTime you can obtain the time on which the data of a specific case or dataset was last modified (saved).
+   :keywords: DataFileGetTime, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileGetTime` you can obtain the time on which
 the data of a specific case or dataset was last modified (saved).
 

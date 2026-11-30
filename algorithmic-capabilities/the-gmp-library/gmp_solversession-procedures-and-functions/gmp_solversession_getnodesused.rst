@@ -5,6 +5,10 @@
 GMP::SolverSession::GetNodesUsed
 ================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetNodesUsed returns the number of nodes that are processed by a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::GetNodesUsed, GMP::SolverSession, GetNodesUsed, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetNodesUsed` returns the number of
 nodes that are processed by a solver session.
 

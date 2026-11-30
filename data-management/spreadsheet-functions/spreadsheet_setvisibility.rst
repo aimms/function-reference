@@ -12,6 +12,10 @@
 Spreadsheet::SetVisibility
 ==========================
 
+.. meta::
+   :description: The procedure Spreadsheet::SetVisibility turns the visibility mode of the given Excel or OpenOffice Calc workbook on or off.
+   :keywords: Spreadsheet::SetVisibility, Spreadsheet, SetVisibility, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::SetVisibility` turns the visibility mode
 of the given Excel or OpenOffice Calc workbook on or off.
 

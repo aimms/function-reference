@@ -5,6 +5,10 @@
 GetDataSourceProperty
 =====================
 
+.. meta::
+   :description: With the function GetDataSourceProperty you can retrieve some meta-data about a datasource. See its syntax, arguments, return value and an example.
+   :keywords: GetDataSourceProperty, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`GetDataSourceProperty` you can retrieve some
 meta-data about a datasource. This is useful, when you don't know
 beforehand what kind of datasource will be linked with your AIMMS

@@ -5,6 +5,10 @@
 GMP::Row::SetConvex
 ===================
 
+.. meta::
+   :description: The procedure GMP::Row::SetConvex can be used to indicate that a row in a generated mathematical program is convex. Part of the aimms Function Reference.
+   :keywords: GMP::Row::SetConvex, GMP::Row, SetConvex, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetConvex` can be used to indicate that a row
 in a generated mathematical program is convex. Some solvers (like BARON)
 can make use of this information.

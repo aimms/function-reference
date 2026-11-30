@@ -3,6 +3,10 @@
 .case
 =====
 
+.. meta::
+   :description: The suffix .case controls whether or not the output is translated to upper case. See its datatype, dimension and how to use it in your model.
+   :keywords: case, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

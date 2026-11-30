@@ -5,6 +5,10 @@
 GMP::Solution::RetrieveFromModel
 ================================
 
+.. meta::
+   :description: The procedure GMP::Solution::RetrieveFromModel stores the solution from the model identifiers into the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::RetrieveFromModel, GMP::Solution, RetrieveFromModel, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::RetrieveFromModel` stores the solution
 from the model identifiers into the solution repository of a generated
 mathematical program.

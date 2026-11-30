@@ -5,6 +5,10 @@
 SecurityMaturityAccruedInterest
 ===============================
 
+.. meta::
+   :description: The function SecurityMaturityAccruedInterest returns the accrued interest for a security that pays interest at maturity.
+   :keywords: SecurityMaturityAccruedInterest, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityMaturityAccruedInterest` returns the accrued
 interest for a security that pays interest at maturity.
 

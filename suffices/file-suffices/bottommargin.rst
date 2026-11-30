@@ -3,6 +3,10 @@
 .BottomMargin
 =============
 
+.. meta::
+   :description: The file suffix .BottomMargin sets the bottom margin of a page, in number of lines, when you write to a file. See its datatype and how to use it in your model.
+   :keywords: BottomMargin, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

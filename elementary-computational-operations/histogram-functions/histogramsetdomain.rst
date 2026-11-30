@@ -5,6 +5,10 @@
 HistogramSetDomain
 ==================
 
+.. meta::
+   :description: With the procedure HistogramSetDomain you can override the default layout of frequency intervals of a histogram. Part of the aimms Function Reference.
+   :keywords: HistogramSetDomain, aimms procedure, Histogram Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:func:`HistogramSetDomain` you can override the default
 layout of frequency intervals of a histogram.
 

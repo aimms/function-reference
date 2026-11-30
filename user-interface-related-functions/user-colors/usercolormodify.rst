@@ -5,6 +5,10 @@
 UserColorModify
 ===============
 
+.. meta::
+   :description: With the procedure UserColorModify you can programmatically modify an existing color in the set of user colors. Part of the aimms Function Reference.
+   :keywords: UserColorModify, aimms procedure, User Colors, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`UserColorModify` you can programmatically modify
 an existing color in the set of user colors.
 

@@ -5,6 +5,10 @@
 GMP::Column::GetUpperBound
 ==========================
 
+.. meta::
+   :description: The function GMP::Column::GetUpperBound returns the upper bound of a column in the generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::GetUpperBound, GMP::Column, GetUpperBound, aimms function, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Column::GetUpperBound` returns the upper bound of a
 column in the generated mathematical program.
 

@@ -12,6 +12,10 @@
 Spreadsheet::RetrieveParameter
 ==============================
 
+.. meta::
+   :description: The procedure Spreadsheet::RetrieveParameter reads data from the given range in the Excel or OpenOffice Calc workbook into the specified aimms parameter.
+   :keywords: Spreadsheet::RetrieveParameter, Spreadsheet, RetrieveParameter, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::RetrieveParameter` reads data from the
 given range in the Excel or OpenOffice Calc workbook into the specified
 AIMMS parameter.

@@ -12,6 +12,10 @@
 Spreadsheet::SetActiveSheet
 ===========================
 
+.. meta::
+   :description: The procedure Spreadsheet::SetActiveSheet sets the active sheet for the given Excel or OpenOffice Calc workbook. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::SetActiveSheet, Spreadsheet, SetActiveSheet, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::SetActiveSheet` sets the active sheet for
 the given Excel or OpenOffice Calc workbook.
 

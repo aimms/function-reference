@@ -5,6 +5,10 @@
 FileRead
 ========
 
+.. meta::
+   :description: With the procedure FileRead you can read the contents of a file into a string parameter. See its syntax, arguments, return value and an example.
+   :keywords: FileRead, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`FileRead` you can read the contents of a file into
 a string parameter.
 

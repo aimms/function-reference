@@ -5,6 +5,10 @@
 GMP::Instance::CreatePresolved
 ==============================
 
+.. meta::
+   :description: The function GMP::Instance::CreatePresolved creates a generated mathematical program that is the presolved version of another generated program.
+   :keywords: GMP::Instance::CreatePresolved, GMP::Instance, CreatePresolved, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::CreatePresolved` generates a mathematical
 program that is the presolved representation of the specified generated
 mathematical program. The generated mathematical program can be a linear

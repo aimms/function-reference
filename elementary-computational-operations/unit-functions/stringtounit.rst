@@ -5,6 +5,10 @@
 StringToUnit
 ============
 
+.. meta::
+   :description: With the function StringToUnit you can compute a unit value corresponding to a given string expression. See its syntax, arguments, return value and an example.
+   :keywords: StringToUnit, aimms function, Unit Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`StringToUnit` you can compute a unit value
 corresponding to a given string expression.
 

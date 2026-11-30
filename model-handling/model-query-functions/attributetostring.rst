@@ -5,6 +5,10 @@
 AttributeToString
 =================
 
+.. meta::
+   :description: The function AttributeToString converts a specified attribute for a given identifier to a string. See its syntax, arguments, return value and an example.
+   :keywords: AttributeToString, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`AttributeToString` converts a specified attribute for a
 given identifier to a string.
 

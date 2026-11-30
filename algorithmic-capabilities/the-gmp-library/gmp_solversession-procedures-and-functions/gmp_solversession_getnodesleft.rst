@@ -5,6 +5,10 @@
 GMP::SolverSession::GetNodesLeft
 ================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetNodesLeft returns the number of unexplored nodes left in the branch-and-bound tree for a solver session.
+   :keywords: GMP::SolverSession::GetNodesLeft, GMP::SolverSession, GetNodesLeft, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetNodesLeft` returns the number of
 unexplored nodes left in the branch-and-bound tree for a solver session.
 

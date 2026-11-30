@@ -5,6 +5,10 @@
 ProjectDeveloperMode
 ====================
 
+.. meta::
+   :description: The function ProjectDeveloperMode indicates whether a project is opened in developer or end-user mode. See its syntax, arguments, return value and an example.
+   :keywords: ProjectDeveloperMode, aimms function, Licensing Functions, System Interaction, function reference
+
 The function :aimms:func:`ProjectDeveloperMode` indicates whether a project is
 opened in developer or end-user mode.
 

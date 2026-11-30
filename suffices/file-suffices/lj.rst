@@ -3,6 +3,10 @@
 .lj
 ===
 
+.. meta::
+   :description: The file suffix .lj controls the justification of elements when you write them to a file. See its datatype, dimension and how to use it in your model.
+   :keywords: lj, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

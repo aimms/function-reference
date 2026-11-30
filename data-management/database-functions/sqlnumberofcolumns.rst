@@ -5,6 +5,10 @@
 SQLNumberOfColumns
 ==================
 
+.. meta::
+   :description: With the function SQLNumberOfColumns you can determine the number of columns of a database table. See its syntax, arguments, return value and an example.
+   :keywords: SQLNumberOfColumns, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLNumberOfColumns` you can determine the number of
 columns of a database table.
 

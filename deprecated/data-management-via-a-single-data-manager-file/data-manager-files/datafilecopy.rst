@@ -5,6 +5,10 @@
 DataFileCopy
 ============
 
+.. meta::
+   :description: With the procedure DataFileCopy you can copy a data file stored within a data manager file, to another data file within the same data manager file.
+   :keywords: DataFileCopy, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileCopy` you can copy a data file stored
 within a data manager file, to another data file within the same data
 manager file.

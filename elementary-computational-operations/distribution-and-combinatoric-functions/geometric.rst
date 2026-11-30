@@ -5,6 +5,10 @@
 Geometric
 =========
 
+.. meta::
+   :description: The function Geometric draws a random value from a geometric distribution. See its syntax, arguments, return value and an example.
+   :keywords: Geometric, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Geometric` draws a random value from a geometric distribution. 
 It represents the number of failures in a series of drawings whereby the chance of success is ``ProbabilityOfSuccess``.
 

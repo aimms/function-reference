@@ -5,6 +5,10 @@
 errh::Message
 =============
 
+.. meta::
+   :description: The function errh::Message returns the description of an error, so you can show or log it in your error handling. See its syntax, arguments and return value.
+   :keywords: errh::Message, errh, Message, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Message` returns a description of the error.
 
 .. code-block:: aimms

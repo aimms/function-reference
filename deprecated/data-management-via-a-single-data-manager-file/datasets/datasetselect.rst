@@ -5,6 +5,10 @@
 DatasetSelect
 =============
 
+.. meta::
+   :description: The procedure DatasetSelect shows a dialog box in which the user can select an existing dataset for a given data category.
+   :keywords: DatasetSelect, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSelect` shows a dialog box in which the user can
 select an existing dataset for a given data category.
 

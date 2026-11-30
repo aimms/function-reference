@@ -3,6 +3,10 @@
 .NumberOfVariables
 ==================
 
+.. meta::
+   :description: The mathematical program suffix .NumberOfVariables contains the number of individual variables in the generated mathematical program.
+   :keywords: NumberOfVariables, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

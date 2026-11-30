@@ -5,6 +5,10 @@
 RetrieveCurrentVariableValues
 =============================
 
+.. meta::
+   :description: With the procedure RetrieveCurrentVariableValues you can obtain the variable values for a given collection of variables during a running solution process.
+   :keywords: RetrieveCurrentVariableValues, aimms procedure, Miscellaneous Functions, Algorithmic Capabilities, function reference
+
 With the procedure :aimms:procedure:`RetrieveCurrentVariableValues` you can obtain the
 variable values for a given collection of variables during a running
 solution process. This procedure can only be called from within the

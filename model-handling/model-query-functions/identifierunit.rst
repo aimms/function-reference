@@ -5,6 +5,10 @@
 IdentifierUnit
 ==============
 
+.. meta::
+   :description: The function IdentifierUnit returns the unit of identifierName as it is declared. See its syntax, arguments, return value and an example.
+   :keywords: IdentifierUnit, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierUnit` returns the unit of ``identifierName``
 as it is declared.
 
