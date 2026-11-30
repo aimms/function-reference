@@ -5,6 +5,10 @@
 GMP::Solution::GetDistance
 ==========================
 
+.. meta::
+   :description: The function GMP::Solution::GetDistance returns the Euclidean distance between the column level values of two solutions of a generated program.
+   :keywords: GMP::Solution::GetDistance, GMP::Solution, GetDistance, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetDistance` calculates the Euclidean
 distance between the vectors of column level values in a first and
 second solution of a generated mathematical program.

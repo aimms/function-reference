@@ -5,6 +5,10 @@
 TestInternetConnection
 ======================
 
+.. meta::
+   :description: With the procedure TestInternetConnection you can verify whether an internet connection to a given URL is possible. Part of the aimms Function Reference.
+   :keywords: TestInternetConnection, aimms procedure, Environment Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`TestInternetConnection` you can verify whether an
 internet connection to a given URL is possible.
 

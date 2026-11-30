@@ -5,6 +5,10 @@
 PageSetCursor
 =============
 
+.. meta::
+   :description: With the procedure PageSetCursor you have maximum control over where you want to set the current keyboard input focus. Part of the aimms Function Reference.
+   :keywords: PageSetCursor, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageSetCursor` you have maximum control over where
 you want to set the current keyboard input focus. Similar to
 :aimms:func:`PageSetFocus` you can specify which page object should get the focus,

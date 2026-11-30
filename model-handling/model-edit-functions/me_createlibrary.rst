@@ -5,6 +5,10 @@
 me::CreateLibrary
 =================
 
+.. meta::
+   :description: The function me::CreateLibrary creates a new runtime library, which holds the identifiers you create at runtime. See its syntax, arguments and return value.
+   :keywords: me::CreateLibrary, me, CreateLibrary, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::CreateLibrary` creates a new runtime library.
 
 .. code-block:: aimms

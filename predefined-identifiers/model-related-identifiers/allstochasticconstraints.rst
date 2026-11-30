@@ -5,6 +5,10 @@
 AllStochasticConstraints
 ========================
 
+.. meta::
+   :description: The predefined set AllStochasticConstraints contains all constraints whose definition refers to a parameter or variable with the Stochastic property set.
+   :keywords: AllStochasticConstraints, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllStochasticConstraints` contains the names of
 all constraints within an AIMMS which references in its definition a
 parameter or variable with the property ``Stochastic`` set.

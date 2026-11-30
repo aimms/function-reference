@@ -3,6 +3,10 @@
 .LargestCoefficient
 ===================
 
+.. meta::
+   :description: The variable suffix .LargestCoefficient holds the largest objective coefficient for which the optimal basis stays the same, from a sensitivity analysis.
+   :keywords: LargestCoefficient, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 errh::Code
 ==========
 
+.. meta::
+   :description: The function errh::Code returns the identification code of the format string. See its syntax, arguments, return value and an example.
+   :keywords: errh::Code, errh, Code, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Code` returns the identification code of the
 format string.
 

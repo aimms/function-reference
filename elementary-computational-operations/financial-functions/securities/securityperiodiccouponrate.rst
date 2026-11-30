@@ -5,6 +5,10 @@
 SecurityPeriodicCouponRate
 ==========================
 
+.. meta::
+   :description: The function SecurityPeriodicCouponRate returns the coupon rate of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityPeriodicCouponRate, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicCouponRate` returns the coupon rate of a
 security that pays interest at the end of each coupon period.
 

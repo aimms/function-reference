@@ -1,6 +1,10 @@
 Common Suffices
 ===============
 
+.. meta::
+   :description: The suffixes common to all aimms identifier types, such as .Dim, .Txt, .Type and .Unit, with a link to the reference page of each suffix.
+   :keywords: Common Suffices, overview, Suffices, aimms, function reference
+
 The following collection of suffices are common to all identifier types.
 
 .. toctree::

@@ -5,6 +5,10 @@
 GMP::Column::GetLowerBoundRaw
 =============================
 
+.. meta::
+   :description: The procedure GMP::Column::GetLowerBoundRaw returns the lower bounds of a given set of columns in a generated mathematical program in one call.
+   :keywords: GMP::Column::GetLowerBoundRaw, GMP::Column, GetLowerBoundRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:procedure:`GMP::Column::GetLowerBoundRaw` retrieves 
 a collection of lower bound values corresponding to a given set of columns 
 in the generated mathematical program.

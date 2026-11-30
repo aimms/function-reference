@@ -5,6 +5,10 @@
 Weibull
 =======
 
+.. meta::
+   :description: The function Weibull draws a random value from a Weibull distribution. See its syntax, arguments, return value and an example.
+   :keywords: Weibull, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Weibull` draws a random value from a Weibull
 distribution.
 

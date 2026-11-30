@@ -3,6 +3,10 @@
 .Ap
 ===
 
+.. meta::
+   :description: The file suffix .Ap controls whether output is appended to an existing file or overwrites it. See its datatype, dimension and how to use it in your model.
+   :keywords: Ap, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

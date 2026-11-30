@@ -5,6 +5,10 @@
 GMP::SolverSession::CreateProgressCategory
 ==========================================
 
+.. meta::
+   :description: The function GMP::SolverSession::CreateProgressCategory creates a new progress category for a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::CreateProgressCategory, GMP::SolverSession, CreateProgressCategory, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::CreateProgressCategory` creates a
 new progress category for a solver session. This progress category can
 be used to display solver (session) related information in the

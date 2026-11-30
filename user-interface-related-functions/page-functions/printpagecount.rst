@@ -5,6 +5,10 @@
 PrintPageCount
 ==============
 
+.. meta::
+   :description: The procedure PrintPageCount will return how many sheets of paper are needed to print a single print page in the interface.
+   :keywords: PrintPageCount, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PrintPageCount` will return how many sheets of paper
 are needed to print a single print page in the interface.
 

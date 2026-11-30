@@ -3,6 +3,10 @@
 .CallbackIterations
 ===================
 
+.. meta::
+   :description: The suffix .CallbackIterations states after how many iterations the aimms procedure in the suffix .CallbackProcedure should be called.
+   :keywords: CallbackIterations, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

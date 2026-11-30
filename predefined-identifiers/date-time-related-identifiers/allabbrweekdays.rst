@@ -5,6 +5,10 @@
 AllAbbrWeekdays
 ===============
 
+.. meta::
+   :description: The predefined set AllAbbrWeekdays contains the abbreviated English names of all weekdays. See its definition and how to use it in your model.
+   :keywords: AllAbbrWeekdays, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllAbbrWeekdays` contains the abbreviated English
 names of all weekdays.
 

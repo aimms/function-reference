@@ -5,6 +5,10 @@
 AllDataCategories
 =================
 
+.. meta::
+   :description: The predefined set AllDataCategories contains the names of all data categories declared within an aimms project. Part of the aimms Function Reference.
+   :keywords: AllDataCategories, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDataCategories` contains the names of all data
 categories declared within an AIMMS project.
 

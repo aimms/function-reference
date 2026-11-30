@@ -5,6 +5,10 @@
 Character
 =========
 
+.. meta::
+   :description: The function Character returns the string consisting of a single character whose ordinal number is the value of the argument.
+   :keywords: Character, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Character` returns the string consisting of a single
 character whose ordinal number is the value of the argument.
 

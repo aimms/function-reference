@@ -12,6 +12,10 @@
 Spreadsheet::ColumnName
 =======================
 
+.. meta::
+   :description: The function Spreadsheet::ColumnName returns the name of the Excel or OpenOffice Calc column with the given number. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::ColumnName, Spreadsheet, ColumnName, aimms function, Spreadsheet Functions, Data Management, function reference
+
 The function :aimms:func:`Spreadsheet::ColumnName` returns the name of the Excel
 or OpenOffice Calc column with the given number.
 

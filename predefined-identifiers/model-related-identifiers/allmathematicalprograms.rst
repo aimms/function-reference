@@ -5,6 +5,10 @@
 AllMathematicalPrograms
 =======================
 
+.. meta::
+   :description: The predefined set AllMathematicalprograms contains the names of all mathematical programs within an aimms model. Part of the aimms Function Reference.
+   :keywords: AllMathematicalPrograms, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllMathematicalprograms` contains the names of all
 mathematical programs within an AIMMS model.
 

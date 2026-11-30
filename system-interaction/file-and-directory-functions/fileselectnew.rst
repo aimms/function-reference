@@ -5,6 +5,10 @@
 FileSelectNew
 =============
 
+.. meta::
+   :description: With the procedure FileSelectNew the user can select a new (or existing) file using Windows' file selection dialog box. Part of the aimms Function Reference.
+   :keywords: FileSelectNew, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`FileSelectNew` the user can select a new (or
 existing) file using Windows' file selection dialog box. Usually it is
 used to select an output file (i.e. for writing), because other than

@@ -5,6 +5,10 @@
 GMP::Instance::RestoreState
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Instance::RestoreState restores a generated mathematical program to the state it had when you called GMP::Instance::SaveState.
+   :keywords: GMP::Instance::RestoreState, GMP::Instance, RestoreState, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 With procedure :aimms:func:`GMP::Instance::RestoreState` you can restore the state of a
 generated mathematical program as it was on the moment that you called
 :aimms:func:`GMP::Instance::SaveState`.

@@ -5,6 +5,10 @@
 CommitTransaction
 =================
 
+.. meta::
+   :description: The procedure CommitTransaction commits a database transaction that you started with StartTransaction, so that all WRITE statements in it are made final.
+   :keywords: CommitTransaction, aimms procedure, Database Functions, Data Management, function reference
+
 By default, AIMMS places a transaction around any *single* ``WRITE``
 statement to a database table. In this way, AIMMS makes sure that the
 complete ``WRITE`` statement can be rolled back in the event of a

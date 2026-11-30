@@ -3,6 +3,10 @@
 .SmallestShadowPrice
 ====================
 
+.. meta::
+   :description: The constraint suffix .SmallestShadowPrice holds the smallest shadow price of a constraint while the objective stays the same, from a sensitivity analysis.
+   :keywords: SmallestShadowPrice, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

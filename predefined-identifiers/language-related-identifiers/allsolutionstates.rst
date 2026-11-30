@@ -5,6 +5,10 @@
 AllSolutionStates
 =================
 
+.. meta::
+   :description: The predefined set AllSolutionStates contains the names of possible values of the program and solver status of a mathematical program.
+   :keywords: AllSolutionStates, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSolutionStates` contains the names of possible
 values of the program and solver status of a mathematical program.
 

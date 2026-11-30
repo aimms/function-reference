@@ -5,6 +5,10 @@
 GMP::Solution::SendToModel
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Solution::SendToModel sets the model identifiers to the values of a solution in the solution repository of a generated program.
+   :keywords: GMP::Solution::SendToModel, GMP::Solution, SendToModel, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SendToModel` initializes the model
 identifiers with the values in the solution from the solution repository
 of a generated mathematical program.

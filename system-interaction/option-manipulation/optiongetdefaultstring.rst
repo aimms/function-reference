@@ -5,6 +5,10 @@
 OptionGetDefaultString
 ======================
 
+.. meta::
+   :description: The procedure OptionGetDefaultString returns the default value of an aimms option as a string, as the aimms Options dialog box shows it.
+   :keywords: OptionGetDefaultString, aimms procedure, Option Manipulation, System Interaction, function reference
+
 With the procedure :aimms:func:`OptionGetDefaultString` you can obtain the string
 representation of the current value of an AIMMS option, as displayed in
 the AIMMS **Options** dialog box.

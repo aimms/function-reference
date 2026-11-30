@@ -5,6 +5,10 @@
 SetElementRename
 ================
 
+.. meta::
+   :description: With the procedure SetElementRename you can rename an element in a set. See its syntax, arguments, return value and an example.
+   :keywords: SetElementRename, aimms procedure, Set Related Functions, Elementary Computational Operations, function reference
+
 With the procedure :aimms:procedure:`SetElementRename` you can rename an element in a
 set.
 

@@ -5,6 +5,10 @@
 PageOpen
 ========
 
+.. meta::
+   :description: With the procedure PageOpen you can open any page that is defined in the Page Manager. See its syntax, arguments, return value and an example.
+   :keywords: PageOpen, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageOpen` you can open any page that is defined in
 the Page Manager. If the page is already open, then the procedure will
 make this page the active page. The :aimms:func:`PageOpen` procedure does not halt

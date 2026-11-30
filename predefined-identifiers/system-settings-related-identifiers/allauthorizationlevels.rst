@@ -5,6 +5,10 @@
 AllAuthorizationLevels
 ======================
 
+.. meta::
+   :description: The predefined set AllAuthorizationLevels contains the names of all authorization levels associated with an aimms project.
+   :keywords: AllAuthorizationLevels, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllAuthorizationLevels` contains the names of all
 authorization levels associated with an AIMMS project.
 

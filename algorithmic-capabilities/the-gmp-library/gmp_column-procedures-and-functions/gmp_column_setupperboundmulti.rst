@@ -5,6 +5,10 @@
 GMP::Column::SetUpperBoundMulti
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Column::SetUpperBoundMulti changes the upper bounds of a group of columns, belonging to a variable, in the generated mathematical program.
+   :keywords: GMP::Column::SetUpperBoundMulti, GMP::Column, SetUpperBoundMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetUpperBoundMulti` changes the upper
 bounds of a group of columns, belonging to a variable, in the generated
 mathematical program.

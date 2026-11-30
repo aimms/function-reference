@@ -5,6 +5,10 @@
 GMP::Tuning::TuneMultipleMPS
 ============================
 
+.. meta::
+   :description: The procedure GMP::Tuning::TuneMultipleMPS tunes the solver options for a set of problems represented by MPS, LP or SAV files.
+   :keywords: GMP::Tuning::TuneMultipleMPS, GMP::Tuning, TuneMultipleMPS, aimms procedure, GMP::Tuning Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Tuning::TuneMultipleMPS` tunes the solver options
 for a set of problems represented by MPS, LP or SAV files.
 

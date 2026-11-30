@@ -5,6 +5,10 @@
 IdentifierAttributes
 ====================
 
+.. meta::
+   :description: The function IdentifierAttributes determines which attributes a specified identifier has. See its syntax, arguments, return value and an example.
+   :keywords: IdentifierAttributes, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierAttributes` determines which attributes a
 specified identifier has.
 

@@ -5,6 +5,10 @@
 RateEffective
 =============
 
+.. meta::
+   :description: The function RateEffective returns the effective annual interest rate from a nominal interest rate and the number of compounding periods per year.
+   :keywords: RateEffective, aimms function, General Conversions, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`RateEffective` returns the effective annual interest
 rate, expressed as a fraction, on the basis of a nominal interest rate
 plus the number of compounding periods per year.

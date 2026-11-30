@@ -5,6 +5,10 @@
 cp::BinPacking
 ==============
 
+.. meta::
+   :description: The function cp::BinPacking models placing objects with known weights into bins with known capacities, a common constraint in constraint programming models.
+   :keywords: cp::BinPacking, cp, BinPacking, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 This function is used to model the assignment of objects in bins: a set
 of objects, each with its own known 'weight', is to be placed into a set
 of bins, each with its own known capacity.

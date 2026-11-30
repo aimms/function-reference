@@ -5,6 +5,10 @@
 GenerateCut
 ===========
 
+.. meta::
+   :description: The procedure GenerateCut adds a cut during the solution process of a mixed integer program. See its syntax, arguments, return value and an example.
+   :keywords: GenerateCut, aimms procedure, Miscellaneous Functions, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GenerateCut` adds a cut during the
 solution process of a mixed integer program.
 

@@ -5,6 +5,10 @@
 GMP::Column::FreezeRaw
 ======================
 
+.. meta::
+   :description: The procedure GMP::Column::FreezeRaw freezes a group of columns in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Column::FreezeRaw, GMP::Column, FreezeRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::FreezeRaw` freezes a group of columns
 in a generated mathematical program.
 

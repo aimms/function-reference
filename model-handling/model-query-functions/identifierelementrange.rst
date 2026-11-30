@@ -5,6 +5,10 @@
 IdentifierElementRange
 ======================
 
+.. meta::
+   :description: The function IdentifierElementRange returns the range of an element parameter or element variable as a set. See its syntax, arguments and return value.
+   :keywords: IdentifierElementRange, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierElementRange` returns the range as a set.
 
 .. code-block:: aimms

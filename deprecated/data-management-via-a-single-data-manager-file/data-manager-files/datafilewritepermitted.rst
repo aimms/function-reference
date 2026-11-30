@@ -5,6 +5,10 @@
 DataFileWritePermitted
 ======================
 
+.. meta::
+   :description: With the procedure DataFileWritePermitted you can check whether the current user has write permission for the specified case or dataset.
+   :keywords: DataFileWritePermitted, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileWritePermitted` you can check whether the
 current user has write permission for the specified case or dataset. For
 example, you can use this procedure to issue your own error message if

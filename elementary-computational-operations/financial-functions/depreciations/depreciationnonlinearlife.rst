@@ -5,6 +5,10 @@
 DepreciationNonLinearLife
 =========================
 
+.. meta::
+   :description: The function DepreciationNonLinearLife returns the depreciation of an asset for the specified period, using fixed declining balance depreciation.
+   :keywords: DepreciationNonLinearLife, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationNonLinearLife` returns the depreciation of
 an asset for the specified period, using fixed declining balance
 depreciation. The accounting periods have a length of one year, but they

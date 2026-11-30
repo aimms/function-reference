@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfNonlinearRows
 =======================================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfNonlinearRows returns the number of nonlinear rows of a generated mathematical program.
+   :keywords: GMP::Instance::GetNumberOfNonlinearRows, GMP::Instance, GetNumberOfNonlinearRows, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfNonlinearRows` returns the
 number of nonlinear rows of a generated mathematical program.
 

@@ -5,6 +5,10 @@
 ArcCosh
 =======
 
+.. meta::
+   :description: The function ArcCosh returns the inverse hyperbolic cosine of a scalar numerical expression of at least 1. See its syntax, arguments and return value.
+   :keywords: ArcCosh, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ArcCosh(

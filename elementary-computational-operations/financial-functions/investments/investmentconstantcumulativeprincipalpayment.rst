@@ -5,6 +5,10 @@
 InvestmentConstantCumulativePrincipalPayment
 ============================================
 
+.. meta::
+   :description: The function InvestmentConstantCumulativePrincipalPayment returns the principal paid over an interval for a loan with constant payments and rate.
+   :keywords: InvestmentConstantCumulativePrincipalPayment, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantCumulativePrincipalPayment` returns
 the cumulative principal payment for the specified interval for an
 investment based on periodic, constant payments and a constant interest

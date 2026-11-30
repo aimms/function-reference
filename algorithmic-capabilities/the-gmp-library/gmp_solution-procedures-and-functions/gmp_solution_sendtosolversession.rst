@@ -5,6 +5,10 @@
 GMP::Solution::SendToSolverSession
 ==================================
 
+.. meta::
+   :description: The procedure GMP::Solution::SendToSolverSession initializes a solver session with a solution from the solution repository of a generated program.
+   :keywords: GMP::Solution::SendToSolverSession, GMP::Solution, SendToSolverSession, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SendToSolverSession` initializes a
 solver session with the values in the solution from the solution
 repository of a generated mathematical program.

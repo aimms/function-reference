@@ -5,6 +5,10 @@
 CaseDialogSelectForSave
 =======================
 
+.. meta::
+   :description: The procedure CaseDialogSelectForSave shows the case file selection dialog box. See its syntax, arguments, return value and an example.
+   :keywords: CaseDialogSelectForSave, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseDialogSelectForSave` shows the case file selection
 dialog box. This dialog box allows the user to select an existing or a
 new case file. If the selected file already exists, an overwrite

@@ -5,6 +5,10 @@
 GMP::Coefficient::GetQuadratic
 ==============================
 
+.. meta::
+   :description: The function GMP::Coefficient::GetQuadratic retrieves the value of a quadratic product between two columns in a generated mathematical program.
+   :keywords: GMP::Coefficient::GetQuadratic, GMP::Coefficient, GetQuadratic, aimms function, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Coefficient::GetQuadratic` retrieves the value of a
 quadratic product between two columns in a generated mathematical
 program.

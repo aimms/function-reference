@@ -5,6 +5,10 @@
 AimmsRevisionString
 ===================
 
+.. meta::
+   :description: The procedure AimmsRevisionString returns the revision number of the current aimms executable. See its syntax, arguments, return value and an example.
+   :keywords: AimmsRevisionString, aimms procedure, Environment Functions, System Interaction, function reference
+
 The procedure :aimms:func:`AimmsRevisionString` returns the revision number of the
 current AIMMS executable.
 

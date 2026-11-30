@@ -5,6 +5,10 @@
 GMP::Column::UnfreezeMulti
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Column::UnfreezeMulti removes the frozen status of a group of columns, belonging to a variable, in a generated mathematical program.
+   :keywords: GMP::Column::UnfreezeMulti, GMP::Column, UnfreezeMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::UnfreezeMulti` removes the frozen status
 of a group of columns, belonging to a variable, in a generated mathematical program.
 

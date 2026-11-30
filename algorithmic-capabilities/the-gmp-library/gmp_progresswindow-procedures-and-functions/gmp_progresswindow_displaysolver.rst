@@ -5,6 +5,10 @@
 GMP::ProgressWindow::DisplaySolver
 ==================================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::DisplaySolver writes the solver name to the Progress Window. See its syntax, arguments, return value and an example.
+   :keywords: GMP::ProgressWindow::DisplaySolver, GMP::ProgressWindow, DisplaySolver, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::DisplaySolver` writes the solver
 name to the Progress Window.
 

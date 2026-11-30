@@ -3,6 +3,10 @@
 .SolverCalls
 ============
 
+.. meta::
+   :description: The mathematical program suffix .SolverCalls contains the number of times the mathematical program has been solved. Part of the aimms Function Reference.
+   :keywords: SolverCalls, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

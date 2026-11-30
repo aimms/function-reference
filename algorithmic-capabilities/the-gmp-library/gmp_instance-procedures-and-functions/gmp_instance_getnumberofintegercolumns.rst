@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfIntegerColumns
 ========================================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfIntegerColumns returns the number of integer columns of a generated mathematical program.
+   :keywords: GMP::Instance::GetNumberOfIntegerColumns, GMP::Instance, GetNumberOfIntegerColumns, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfIntegerColumns` returns the
 number of integer columns of a generated mathematical program.
 

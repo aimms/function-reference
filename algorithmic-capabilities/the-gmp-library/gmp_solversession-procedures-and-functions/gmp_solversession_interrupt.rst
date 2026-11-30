@@ -5,6 +5,10 @@
 GMP::SolverSession::Interrupt
 =============================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::Interrupt interrupts a solver session that is (asynchronous) executing. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::Interrupt, GMP::SolverSession, Interrupt, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::Interrupt` interrupts a solver
 session that is (asynchronous) executing.
 

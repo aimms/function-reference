@@ -12,6 +12,10 @@
 Spreadsheet::AssignParameter
 ============================
 
+.. meta::
+   :description: The procedure Spreadsheet::AssignParameter writes data from the given parameter into the range of the Excel or OpenOffice Calc workbook.
+   :keywords: Spreadsheet::AssignParameter, Spreadsheet, AssignParameter, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::AssignParameter` writes data from the
 given parameter into the range of the Excel or OpenOffice Calc workbook.
 

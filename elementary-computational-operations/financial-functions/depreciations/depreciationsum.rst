@@ -5,6 +5,10 @@
 DepreciationSum
 ===============
 
+.. meta::
+   :description: The function DepreciationSum returns the depreciation of an asset for the specified interval, using factor-declining depreciation.
+   :keywords: DepreciationSum, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationSum` returns the depreciation of an asset
 for the specified interval, using factor-declining depreciation. The
 accounting periods have a length of one year, but they don't necessary

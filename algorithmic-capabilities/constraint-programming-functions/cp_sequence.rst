@@ -5,6 +5,10 @@
 cp::Sequence
 ============
 
+.. meta::
+   :description: The function cp::Sequence is used to limit the number of occurrences of a group of values in each contiguous sequence of a row of variables.
+   :keywords: cp::Sequence, cp, Sequence, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::Sequence` is used to limit the number of occurrences
 of a group of values in each contiguous sequence of a row of variables.
 It is used to model that some values may occur only a limited number of

@@ -5,6 +5,10 @@
 DataFileGetOwner
 ================
 
+.. meta::
+   :description: With the procedure DataFileGetOwner you can obtain the name of the user that currently owns a specific case or dataset. Part of the aimms Function Reference.
+   :keywords: DataFileGetOwner, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataFileGetOwner` you can obtain the name of the
 user that currently owns a specific case or dataset.
 

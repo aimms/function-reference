@@ -5,6 +5,10 @@
 Log10
 =====
 
+.. meta::
+   :description: The function Log10 returns the base 10 logarithm of a positive scalar numerical expression in aimms. See its syntax, arguments and return value.
+   :keywords: Log10, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Log10(

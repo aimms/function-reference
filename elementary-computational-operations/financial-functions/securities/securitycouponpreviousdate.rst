@@ -5,6 +5,10 @@
 SecurityCouponPreviousDate
 ==========================
 
+.. meta::
+   :description: The function SecurityCouponPreviousDate returns the last coupon date before the settlement date of a security that pays interest each coupon period.
+   :keywords: SecurityCouponPreviousDate, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityCouponPreviousDate` returns the last coupon-date
 previous to settlement date of a security that pays interest at the end
 of each coupon period.

@@ -5,6 +5,10 @@
 AllParameters
 =============
 
+.. meta::
+   :description: The predefined set AllParameters contains the names of all parameters within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllParameters, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllParameters` contains the names of all
 parameters within an AIMMS model.
 

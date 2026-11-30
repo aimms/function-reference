@@ -5,6 +5,10 @@
 GMP::Solver::FreeEnvironment
 ============================
 
+.. meta::
+   :description: The procedure GMP::Solver::FreeEnvironment frees a solver environment, which aimms normally frees when it closes, so you control when it happens.
+   :keywords: GMP::Solver::FreeEnvironment, GMP::Solver, FreeEnvironment, aimms procedure, GMP::Solver Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Solver::FreeEnvironment` can be used to free a
   solver environment. By using the procedure
   :aimms:func:`GMP::Solver::InitializeEnvironment` you can initialize a solver

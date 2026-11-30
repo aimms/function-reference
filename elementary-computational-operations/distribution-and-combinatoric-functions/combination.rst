@@ -5,6 +5,10 @@
 Combination
 ===========
 
+.. meta::
+   :description: The function Combination computes the number of combinations of length m in n items. See its syntax, arguments, return value and an example.
+   :keywords: Combination, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Combination` computes the number of combinations of
 length *m* in *n* items.
 

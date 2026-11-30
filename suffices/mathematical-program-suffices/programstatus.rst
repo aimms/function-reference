@@ -3,6 +3,10 @@
 .ProgramStatus
 ==============
 
+.. meta::
+   :description: The mathematical program suffix .ProgramStatus contains the status of the mathematical program at the end of the solve. Part of the aimms Function Reference.
+   :keywords: ProgramStatus, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

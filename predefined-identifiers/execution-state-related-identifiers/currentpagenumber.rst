@@ -5,6 +5,10 @@
 CurrentPageNumber
 =================
 
+.. meta::
+   :description: The predefined parameter CurrentPageNumber contains current page number used by aimms when printing print pages. Part of the aimms Function Reference.
+   :keywords: CurrentPageNumber, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined parameter :aimms:set:`CurrentPageNumber` contains current page
 number used by AIMMS when printing print pages.
 

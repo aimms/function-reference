@@ -1,6 +1,10 @@
 Horizon Suffices
 ----------------
 
+.. meta::
+   :description: The suffixes of an aimms horizon, .Past, .Planning and .Beyond, which split it into periods, with a link to the reference page of each suffix.
+   :keywords: Horizon Suffices, overview, Suffices, aimms, function reference
+
 The collection of suffices available to a horizon are.
 
 .. toctree::

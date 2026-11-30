@@ -5,6 +5,10 @@
 PivotTableSaveState
 ===================
 
+.. meta::
+   :description: With the procedure PivotTableSaveState you can save the state of a specific pivot table to either the developer or user state file.
+   :keywords: PivotTableSaveState, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PivotTableSaveState` you can save the state of a
 specific pivot table to either the developer or user state file.
 

@@ -5,6 +5,10 @@
 FilePrint
 =========
 
+.. meta::
+   :description: The procedure FilePrint prints a specific text file using the currently selected printer. See its syntax, arguments, return value and an example.
+   :keywords: FilePrint, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FilePrint` prints a specific text file using the
 currently selected printer.
 

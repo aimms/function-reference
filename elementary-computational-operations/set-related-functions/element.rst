@@ -5,6 +5,10 @@
 Element
 =======
 
+.. meta::
+   :description: With the function Element you can retrieve the n-th element from a set. See its syntax, arguments, return value and an example.
+   :keywords: Element, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`Element` you can retrieve the :math:`n`-th element
 from a set.
 

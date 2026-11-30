@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackIncumbent
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackIncumbent installs a callback that is called every time a new incumbent solution is found during a MIP solve.
+   :keywords: GMP::Instance::SetCallbackIncumbent, GMP::Instance, SetCallbackIncumbent, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackIncumbent` installs a
 callback procedure that is called every time a new incumbent solution is
 found during the solution process of a MIP model.

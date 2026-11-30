@@ -5,6 +5,10 @@
 GMP::SolverSession::GetOptionValue
 ==================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetOptionValue returns the value of a solver specific option for a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::GetOptionValue, GMP::SolverSession, GetOptionValue, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetOptionValue` returns the value of
 a solver specific option for a solver session.
 

@@ -3,6 +3,10 @@
 .Objective
 ==========
 
+.. meta::
+   :description: The mathematical program suffix .Objective contains the value of the objective at the end of the solve. Part of the aimms Function Reference.
+   :keywords: Objective, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

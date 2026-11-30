@@ -5,6 +5,10 @@
 SecurityPeriodicDurationModified
 ================================
 
+.. meta::
+   :description: The function SecurityPeriodicDurationModified returns the modified Macauley duration of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityPeriodicDurationModified, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicDurationModified` returns the modified
 Macauley duration of a security that pays interest at the end of each
 coupon period.

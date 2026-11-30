@@ -5,6 +5,10 @@
 RegexReplace
 ============
 
+.. meta::
+   :description: The function RegexReplace finds all matches with the given regular expression and replaces them with the specified replacement.
+   :keywords: RegexReplace, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`RegexReplace` finds all matches with the given regular expression and replaces them 
 with the specified replacement. The modified string is returned.
 

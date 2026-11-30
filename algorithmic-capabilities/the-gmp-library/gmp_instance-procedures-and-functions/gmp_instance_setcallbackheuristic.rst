@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackHeuristic
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackHeuristic installs a callback that runs during a MIP solve each time a node subproblem is solved to optimality.
+   :keywords: GMP::Instance::SetCallbackHeuristic, GMP::Instance, SetCallbackHeuristic, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackHeuristic` installs a
 callback procedure that is called during the solution process of a MIP
 model every time the subproblem has been solved to optimality.

@@ -5,6 +5,10 @@
 GetAnnotationValues
 =======================
 
+.. meta::
+   :description: The pocedure GetAnnotationValues collects for all identifiers the annotation value for annotation AnnotationKey. Part of the aimms Function Reference.
+   :keywords: GetAnnotationValues, aimms function, Model Query Functions, Model Handling, function reference
+
 The pocedure :aimms:func:`GetAnnotationValues` collects for all identifiers the annotation value for annotation ``AnnotationKey``.
 
 .. code-block:: aimms

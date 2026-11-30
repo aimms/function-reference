@@ -5,6 +5,10 @@
 LoadDatabaseStructure
 =====================
 
+.. meta::
+   :description: The procedure LoadDatabaseStructure reloads the structure of the database tables that aimms reads from and writes to, after that structure has changed.
+   :keywords: LoadDatabaseStructure, aimms procedure, Database Functions, Data Management, function reference
+
 The AIMMS ``Read ...From Table ...`` and ``Write ...To Table ...`` statements
 offer a very flexible way to connect to data tables stored in an ODBC
 compliant database. The AIMMS execution engine queries the structure of

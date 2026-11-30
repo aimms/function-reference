@@ -5,6 +5,10 @@
 GMP::Instance::AddIntegerEliminationRows
 ========================================
 
+.. meta::
+   :description: The procedure GMP::Instance::AddIntegerEliminationRows adds rows to a generated mathematical program that cut off a given integer solution.
+   :keywords: GMP::Instance::AddIntegerEliminationRows, GMP::Instance, AddIntegerEliminationRows, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::AddIntegerEliminationRows` adds integer
 elimination rows to the generated mathematical program which will
 eliminate an integer solution.

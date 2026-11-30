@@ -3,6 +3,10 @@
 .type
 =====
 
+.. meta::
+   :description: The suffix .type returns the type of the identifier at hand. See its datatype, dimension and how to use it in your model.
+   :keywords: type, suffix, Common Suffices, Suffices, function reference
+
 Definition
 ----------
 

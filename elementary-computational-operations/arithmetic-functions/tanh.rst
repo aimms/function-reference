@@ -5,6 +5,10 @@
 Tanh
 ====
 
+.. meta::
+   :description: The function Tanh returns the hyperbolic tangent of a scalar numerical expression in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Tanh, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Tanh(

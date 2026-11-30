@@ -5,6 +5,10 @@
 GMP::Solution::SetMIPStartFlag
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetMIPStartFlag marks a solution in the solution repository so that the solver uses it as a MIP start.
+   :keywords: GMP::Solution::SetMIPStartFlag, GMP::Solution, SetMIPStartFlag, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::SetMIPStartFlag` can be used to mark a
 solution in the solution repository of a generated mathematical program
 such that it should be used as a MIP start during the a MIP solve (or a

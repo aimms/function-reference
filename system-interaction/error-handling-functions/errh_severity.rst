@@ -5,6 +5,10 @@
 errh::Severity
 ==============
 
+.. meta::
+   :description: The function errh::Severity returns the severity of an error, such as warning or severe error. See its syntax, arguments, return value and an example.
+   :keywords: errh::Severity, errh, Severity, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Severity` returns the severity of the error.
 
 .. code-block:: aimms

@@ -5,6 +5,10 @@
 SecurityPeriodicYield
 =====================
 
+.. meta::
+   :description: The function SecurityPeriodicYield returns the yield of a security that pays interest at the end of each coupon period. Part of the aimms Function Reference.
+   :keywords: SecurityPeriodicYield, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicYield` returns the yield of a security
 that pays interest at the end of each coupon period. This function uses
 the procedure ``SecurityPeriodicYieldAll`` to determine all possible

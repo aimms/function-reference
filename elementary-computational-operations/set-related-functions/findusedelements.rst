@@ -5,6 +5,10 @@
 FindUsedElements
 ================
 
+.. meta::
+   :description: The procedure FindUsedElements finds all elements of a particular set that are in use in a given collection of indexed model identifiers.
+   :keywords: FindUsedElements, aimms procedure, Set Related Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:procedure:`FindUsedElements` finds all elements of a particular
 set that are in use in a given collection of indexed model identifiers.
 

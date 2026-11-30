@@ -3,6 +3,10 @@
 .CallbackProcedure
 ==================
 
+.. meta::
+   :description: The suffix .CallbackProcedure contains the name of the aimms procedure to be called for every suffix .CallbackIterations iterations executed.
+   :keywords: CallbackProcedure, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

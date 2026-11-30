@@ -5,6 +5,10 @@
 cp::SizeOfPrevious
 ==================
 
+.. meta::
+   :description: The function cp::SizeOfPrevious refers to the size of the previous activity in a sequence of activities. See its syntax, arguments, return value and an example.
+   :keywords: cp::SizeOfPrevious, cp, SizeOfPrevious, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::SizeOfPrevious` refers to the size of the previous
 activity in a sequence of activities. A size is an integer in the range
 :math:`\{0..card(\texttt{problem schedule domain})-1\}`. For a resource

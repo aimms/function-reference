@@ -5,6 +5,10 @@
 DataChangeMonitorDelete
 =======================
 
+.. meta::
+   :description: With the function DataChangeMonitorDelete, you can delete a data change monitor that was created using the function DataChangeMonitorCreate.
+   :keywords: DataChangeMonitorDelete, aimms function, Data Change Monitor Functions, Data Management, function reference
+
 With the function :aimms:func:`DataChangeMonitorDelete`, you can delete a data
 change monitor that was created using the function
 :aimms:func:`DataChangeMonitorCreate`.

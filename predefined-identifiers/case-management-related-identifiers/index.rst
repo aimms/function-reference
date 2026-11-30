@@ -1,6 +1,10 @@
 Case Management Related Identifiers
 -----------------------------------
 
+.. meta::
+   :description: The predefined identifiers of aimms for case management, such as AllCases and CurrentCase, with a link to the reference page of each identifier.
+   :keywords: Case Management Related Identifiers, overview, Predefined Identifiers, aimms, function reference
+
 You can setup the case management of your AIMMS project either to 
 use a single data manager file with cases and datasets, or to use
 separate folders and case files on disk. Both styles of case management have

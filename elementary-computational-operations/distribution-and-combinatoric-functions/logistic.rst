@@ -5,6 +5,10 @@
 Logistic
 ========
 
+.. meta::
+   :description: The function Logistic draws a random value from a logistic distribution. See its syntax, arguments, return value and an example.
+   :keywords: Logistic, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Logistic` draws a random value from a logistic
 distribution.
 

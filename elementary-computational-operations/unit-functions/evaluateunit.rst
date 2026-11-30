@@ -5,6 +5,10 @@
 EvaluateUnit
 ============
 
+.. meta::
+   :description: With the function EvaluateUnit you can compute the numerical value (with associated unit) of a given unit expression. Part of the aimms Function Reference.
+   :keywords: EvaluateUnit, aimms function, Unit Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`EvaluateUnit` you can compute the numerical value
 (with associated unit) of a given unit expression.
 

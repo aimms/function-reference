@@ -5,6 +5,10 @@
 InvestmentVariableInternalRateReturnInPeriodicAll
 =================================================
 
+.. meta::
+   :description: The procedure InvestmentVariableInternalRateReturnInPeriodicAll returns the internal rates of return of an investment with in-periodic cash flows.
+   :keywords: InvestmentVariableInternalRateReturnInPeriodicAll, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`InvestmentVariableInternalRateReturnInPeriodicAll`
 returns the internal rate of return for an investment based on a series
 of in-periodic cash flows. The internal rate of return is the interest

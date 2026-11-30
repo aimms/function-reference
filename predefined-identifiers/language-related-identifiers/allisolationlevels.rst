@@ -5,6 +5,10 @@
 AllIsolationLevels
 ==================
 
+.. meta::
+   :description: The predefined set AllIsolationLevels contains the supported isolation levels for a database transaction, as started through the procedure StartTransaction.
+   :keywords: AllIsolationLevels, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllIsolationLevels` contains the supported
 isolation levels for a database transaction, as started through the
 procedure :aimms:procedure:`StartTransaction`.

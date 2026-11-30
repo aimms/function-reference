@@ -5,6 +5,10 @@
 DirectoryGetCurrent
 ===================
 
+.. meta::
+   :description: The procedure DirectoryGetCurrent retrieves the full path of the current project directory. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryGetCurrent, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryGetCurrent` retrieves the full path of the
 current project directory.
 

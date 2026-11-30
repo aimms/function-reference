@@ -5,6 +5,10 @@
 GMP::Event::Delete
 ==================
 
+.. meta::
+   :description: The procedure GMP::Event::Delete deletes an event that was created with GMP::Event::Create. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Event::Delete, GMP::Event, Delete, aimms procedure, GMP::Event Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Event::Delete` deletes an event.
 
 .. code-block:: aimms

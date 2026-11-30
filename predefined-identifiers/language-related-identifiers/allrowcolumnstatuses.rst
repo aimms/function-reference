@@ -5,6 +5,10 @@
 AllRowColumnStatuses
 ====================
 
+.. meta::
+   :description: The predefined set AllRowColumnStatuses contains the collection of all possible row and column statuses. See its definition and how to use it in your model.
+   :keywords: AllRowColumnStatuses, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllRowColumnStatuses` contains the collection of all
 possible row and column statuses.
 

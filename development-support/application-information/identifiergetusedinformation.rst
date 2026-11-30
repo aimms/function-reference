@@ -5,6 +5,10 @@
 IdentifierGetUsedInformation
 ============================
 
+.. meta::
+   :description: The procedure IdentifierGetUsedInformation tells whether an identifier is still used on a page, in a user menu or in a case type or data category.
+   :keywords: IdentifierGetUsedInformation, aimms procedure, Application Information, Development Support, function reference
+
 With the procedure :aimms:func:`IdentifierGetUsedInformation` you can obtain
 information on whether an identifier in the model is still referenced in
 either a page, a user menu or a case type/data category.

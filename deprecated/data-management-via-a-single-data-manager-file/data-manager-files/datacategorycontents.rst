@@ -5,6 +5,10 @@
 DataCategoryContents
 ====================
 
+.. meta::
+   :description: The procedure DataCategoryContents retrieves the sub-collection of identifiers that is contained in a specific data category.
+   :keywords: DataCategoryContents, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DataCategoryContents` retrieves the sub-collection of
 identifiers that is contained in a specific data category.
 

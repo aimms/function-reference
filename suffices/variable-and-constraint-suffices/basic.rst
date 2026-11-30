@@ -3,6 +3,10 @@
 .Basic
 ======
 
+.. meta::
+   :description: The suffix .Basic holds the basis status of a variable or constraint at the end of a solve, when the Basic property or the store basics option is set.
+   :keywords: Basic, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

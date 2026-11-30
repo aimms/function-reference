@@ -3,6 +3,10 @@
 .PageNumber
 ===========
 
+.. meta::
+   :description: The file suffix .PageNumber contains the number of the current page. See its datatype, dimension and how to use it in your model.
+   :keywords: PageNumber, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

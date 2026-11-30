@@ -3,6 +3,10 @@
 .CallbackIncumbent
 ==================
 
+.. meta::
+   :description: The mathematical program suffix .CallbackIncumbent holds the name of the aimms procedure that is called when the solver finds a new incumbent solution.
+   :keywords: CallbackIncumbent, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

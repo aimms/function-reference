@@ -5,6 +5,10 @@
 GMP::Row::SetIndicatorCondition
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Row::SetIndicatorCondition assigns an indicator column and condition to a row in a generated mathematical program.
+   :keywords: GMP::Row::SetIndicatorCondition, GMP::Row, SetIndicatorCondition, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetIndicatorCondition` assigns an indicator
 column and condition to a row in a generated mathematical program.
 

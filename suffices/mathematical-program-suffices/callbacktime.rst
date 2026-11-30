@@ -3,6 +3,10 @@
 .CallbackTime
 =============
 
+.. meta::
+   :description: The mathematical program suffix .CallbackTime contains the name of the aimms procedure to be called after a certain number of seconds have elapsed.
+   :keywords: CallbackTime, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

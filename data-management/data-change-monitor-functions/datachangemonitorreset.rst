@@ -5,6 +5,10 @@
 DataChangeMonitorReset
 ======================
 
+.. meta::
+   :description: The function DataChangeMonitorReset assigns a new set of identifiers to an existing data change monitor and resets the monitor to the 'unchanged' status.
+   :keywords: DataChangeMonitorReset, aimms function, Data Change Monitor Functions, Data Management, function reference
+
 The function :aimms:func:`DataChangeMonitorReset` assigns a new set of identifiers
 to an existing data change monitor and resets the monitor to the
 'unchanged' status.

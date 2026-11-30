@@ -5,6 +5,10 @@
 GMP::Row::SetPoolTypeMulti
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Row::SetPoolTypeMulti makes a group of rows of a constraint part of a pool of lazy constraints or a pool of cuts in a generated program.
+   :keywords: GMP::Row::SetPoolTypeMulti, GMP::Row, SetPoolTypeMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetPoolTypeMulti` can be used to indicate
 that a group of rows, belonging to a constraint in a generated
 mathematical program, should become part of a pool of lazy constraints or

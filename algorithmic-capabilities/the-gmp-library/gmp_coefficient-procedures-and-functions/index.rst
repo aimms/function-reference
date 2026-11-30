@@ -1,6 +1,10 @@
 GMP::Coefficient Procedures and Functions
 -----------------------------------------
 
+.. meta::
+   :description: The GMP::Coefficient procedures and functions that read and change coefficients of a generated mathematical program, with a link to each reference page.
+   :keywords: GMP::Coefficient Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for modifying the
 coefficient matrix associated with a generated mathematical program
 instance:

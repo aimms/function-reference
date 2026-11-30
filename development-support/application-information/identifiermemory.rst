@@ -5,6 +5,10 @@
 IdentifierMemory
 ================
 
+.. meta::
+   :description: With the function IdentifierMemory you can determine the total amount of memory occupied by the identifier. Part of the aimms Function Reference.
+   :keywords: IdentifierMemory, aimms function, Application Information, Development Support, function reference
+
 With the function :aimms:func:`IdentifierMemory` you can determine the total
 amount of memory occupied by the identifier.
 

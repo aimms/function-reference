@@ -5,6 +5,10 @@
 AllViolationTypes
 =================
 
+.. meta::
+   :description: The predefined set AllViolationTypes contains all violation types for which you can specify violation penalties in a mathematical program.
+   :keywords: AllViolationTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllViolationTypes` contains the collection of all
 violation types for which violation penalties can be specified in a
 mathematical program declaration.

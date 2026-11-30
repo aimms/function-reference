@@ -5,6 +5,10 @@
 GMP::Row::GetConvex
 ===================
 
+.. meta::
+   :description: The function GMP::Row::GetConvex returns 1 for a row in a generated mathematical program if it has been marked as being convex; otherwise it returns 0.
+   :keywords: GMP::Row::GetConvex, GMP::Row, GetConvex, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetConvex` returns 1 for a row in a generated
 mathematical program if it has been marked as being convex; otherwise it
 returns 0.

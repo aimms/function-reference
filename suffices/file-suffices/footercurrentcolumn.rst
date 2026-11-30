@@ -3,6 +3,10 @@
 .FooterCurrentColumn
 ====================
 
+.. meta::
+   :description: The .FooterCurrentColumn contains the current column position in the page footer. See its datatype, dimension and how to use it in your model.
+   :keywords: FooterCurrentColumn, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -3,6 +3,10 @@
 .Level
 ======
 
+.. meta::
+   :description: The suffix .Level contains the current value of a variable. See its datatype, dimension and how to use it in your model.
+   :keywords: Level, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

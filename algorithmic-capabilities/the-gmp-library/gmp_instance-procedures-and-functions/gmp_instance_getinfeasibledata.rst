@@ -5,6 +5,10 @@
 GMP::Instance::GetInfeasibleData
 ================================
 
+.. meta::
+   :description: The procedure GMP::Instance::GetInfeasibleData describes the cause of an infeasibility and sets the .SuspicionLevel suffix of the parameters involved.
+   :keywords: GMP::Instance::GetInfeasibleData, GMP::Instance, GetInfeasibleData, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | Usually, methods for detecting the cause of an infeasibiliy in a mathematical model
   return information about constraints and variables. The procedure
   :aimms:func:`GMP::Instance::GetInfeasibleData` uses a different approach, namely, it

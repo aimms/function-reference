@@ -5,6 +5,10 @@
 DialogGetElementByData
 ======================
 
+.. meta::
+   :description: The procedure DialogGetElementByData is an extension of the procedure DialogGetElementByText. See its syntax, arguments, return value and an example.
+   :keywords: DialogGetElementByData, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetElementByData` is an extension of the
 procedure :aimms:func:`DialogGetElementByText`. Instead of only showing a list box
 with only a single string per element, this procedure allows you to show

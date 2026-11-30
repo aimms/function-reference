@@ -5,6 +5,10 @@
 Uniform
 =======
 
+.. meta::
+   :description: The function Uniform draws a random value from a uniform distribution. See its syntax, arguments, return value and an example.
+   :keywords: Uniform, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Uniform` draws a random value from a uniform
 distribution.
 

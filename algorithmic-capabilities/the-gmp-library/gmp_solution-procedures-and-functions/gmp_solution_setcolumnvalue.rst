@@ -5,6 +5,10 @@
 GMP::Solution::SetColumnValue
 =============================
 
+.. meta::
+   :description: The procedure GMP::Solution::SetColumnValue sets the value of a column in a solution of a generated program, for example to pass a hint to a MIP solver.
+   :keywords: GMP::Solution::SetColumnValue, GMP::Solution, SetColumnValue, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Solution::SetColumnValue` sets the level value,
   reduced cost, hint value or hint priority of a column in a solution in
   the solution repository of a generated mathematical program.

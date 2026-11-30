@@ -3,6 +3,10 @@
 .tf
 ===
 
+.. meta::
+   :description: The suffix .tf controls the text fill mode when putting the text associated with identifiers. See its datatype, dimension and how to use it in your model.
+   :keywords: tf, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

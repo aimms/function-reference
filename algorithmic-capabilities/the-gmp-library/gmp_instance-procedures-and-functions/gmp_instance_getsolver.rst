@@ -5,6 +5,10 @@
 GMP::Instance::GetSolver
 ========================
 
+.. meta::
+   :description: The function GMP::Instance::GetSolver returns for a generated mathematical program the solver that is assigned to it. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::GetSolver, GMP::Instance, GetSolver, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetSolver` returns for a generated
 mathematical program the solver that is assigned to it.
 

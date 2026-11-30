@@ -5,6 +5,10 @@
 ReadGeneratedXML
 ================
 
+.. meta::
+   :description: The procedure ReadGeneratedXML reads the contents of an aimms-generated XML data file. See its syntax, arguments, return value and an example.
+   :keywords: ReadGeneratedXML, aimms procedure, XML Functions, Data Management, function reference
+
 The procedure :aimms:func:`ReadGeneratedXML` reads the contents of an
 AIMMS-generated XML data file.
 

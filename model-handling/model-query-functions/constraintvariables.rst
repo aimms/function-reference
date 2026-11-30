@@ -5,6 +5,10 @@
 ConstraintVariables
 ===================
 
+.. meta::
+   :description: The function ConstraintVariables returns all variables used in a set of constraints, including the variables used in the definitions of those variables.
+   :keywords: ConstraintVariables, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`ConstraintVariables` returns all the symbolic variables
 that are referred in a certain collection of constraints, including the
 variables that are referred in the definitions of these variables.

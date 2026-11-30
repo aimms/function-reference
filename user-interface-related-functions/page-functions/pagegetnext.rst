@@ -5,6 +5,10 @@
 PageGetNext
 ===========
 
+.. meta::
+   :description: The procedure PageGetNext retrieves the name of the next page for a specific page in the Page Manager tree. Part of the aimms Function Reference.
+   :keywords: PageGetNext, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageGetNext` retrieves the name of the next page for a
 specific page in the Page Manager tree. The next page is the page that
 has the same parent page, and is positioned directly below the given

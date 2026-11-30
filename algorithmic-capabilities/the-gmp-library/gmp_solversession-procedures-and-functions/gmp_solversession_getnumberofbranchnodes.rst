@@ -5,6 +5,10 @@
 GMP::SolverSession::GetNumberOfBranchNodes
 ==========================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetNumberOfBranchNodes returns the number of nodes that the solver will create from the current branch.
+   :keywords: GMP::SolverSession::GetNumberOfBranchNodes, GMP::SolverSession, GetNumberOfBranchNodes, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetNumberOfBranchNodes` returns the
 number of nodes that the solver will create from the current branch.
 

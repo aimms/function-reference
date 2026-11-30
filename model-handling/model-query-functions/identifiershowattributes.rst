@@ -5,6 +5,10 @@
 IdentifierShowAttributes
 ========================
 
+.. meta::
+   :description: The function IdentifierShowAttributes allows you to programmatically open the attribute window of a specific identifier in your model.
+   :keywords: IdentifierShowAttributes, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierShowAttributes` allows you to programmatically
 open the attribute window of a specific identifier in your model. The
 function only works in a developer system, in an end-user system the

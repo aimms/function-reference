@@ -5,6 +5,10 @@
 GMP::Benders::AddOptimalityCut
 ==============================
 
+.. meta::
+   :description: The procedure GMP::Benders::AddOptimalityCut generates an optimality cut for a Benders' master problem using the (dual) solution of a Benders' subproblem.
+   :keywords: GMP::Benders::AddOptimalityCut, GMP::Benders, AddOptimalityCut, aimms procedure, GMP::Benders Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Benders::AddOptimalityCut` generates an optimality
 cut for a Benders' master problem using the (dual) solution of a
 Benders' subproblem. This procedure is typically used in a Benders'

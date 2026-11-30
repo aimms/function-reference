@@ -5,6 +5,10 @@
 GMP::Solution::GetProgramStatus
 ===============================
 
+.. meta::
+   :description: The function GMP::Solution::GetProgramStatus retrieves the program status of a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::GetProgramStatus, GMP::Solution, GetProgramStatus, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetProgramStatus` retrieves the program
 status of a solution in the solution repository of a generated
 mathematical program.

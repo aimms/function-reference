@@ -5,6 +5,10 @@
 CallerNode
 ==========
 
+.. meta::
+   :description: The function CallerNode returns the node that is on the current execution stack. See its syntax, arguments, return value and an example.
+   :keywords: CallerNode, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`CallerNode` returns the node that is on the current
 execution stack.
 

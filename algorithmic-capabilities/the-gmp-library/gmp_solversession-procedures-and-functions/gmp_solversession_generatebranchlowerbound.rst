@@ -5,6 +5,10 @@
 GMP::SolverSession::GenerateBranchLowerBound
 ============================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::GenerateBranchLowerBound sets the lower bound change of a column in a branch during MIP branch-and-cut.
+   :keywords: GMP::SolverSession::GenerateBranchLowerBound, GMP::SolverSession, GenerateBranchLowerBound, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::GenerateBranchLowerBound` specifies
 the lower bound change of a column in a branch to be taken from the
 current node during MIP branch-and-cut.

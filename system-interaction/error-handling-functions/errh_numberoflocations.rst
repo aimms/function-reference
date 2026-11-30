@@ -5,6 +5,10 @@
 errh::NumberOfLocations
 =======================
 
+.. meta::
+   :description: The function errh::NumberOfLocations returns the number of locations stored to which this error is relevant. Part of the aimms Function Reference.
+   :keywords: errh::NumberOfLocations, errh, NumberOfLocations, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::NumberOfLocations` returns the number of locations
 stored to which this error is relevant. The relevant locations are file
 (if any) that is being read, and the procedures currently active.

@@ -5,6 +5,10 @@
 EnvironmentSetString
 ====================
 
+.. meta::
+   :description: With the function EnvironmentSetString you can set environment variables. See its syntax, arguments, return value and an example.
+   :keywords: EnvironmentSetString, aimms function, Environment Functions, System Interaction, function reference
+
 With the function :aimms:func:`EnvironmentSetString` you can set environment
 variables.
 

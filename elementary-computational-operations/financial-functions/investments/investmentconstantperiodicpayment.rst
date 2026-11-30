@@ -5,6 +5,10 @@
 InvestmentConstantPeriodicPayment
 =================================
 
+.. meta::
+   :description: The function InvestmentConstantPeriodicPayment returns the periodic payment for an investment based on periodic, constant payments and a constant interest rate.
+   :keywords: InvestmentConstantPeriodicPayment, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantPeriodicPayment` returns the periodic
 payment for an investment based on periodic, constant payments and a
 constant interest rate.

@@ -5,6 +5,10 @@
 GMP::ProgressWindow::Transfer
 =============================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::Transfer transfers a progress category that was created for a solver session to another solver session.
+   :keywords: GMP::ProgressWindow::Transfer, GMP::ProgressWindow, Transfer, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::Transfer` transfers a progress
 category that was created for a solver session to another solver
 session. This procedure allows you to share a progress category among

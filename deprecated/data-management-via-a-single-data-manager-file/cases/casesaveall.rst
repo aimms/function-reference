@@ -5,6 +5,10 @@
 CaseSaveAll
 ===========
 
+.. meta::
+   :description: With the procedure CaseSaveAll you can save (via a single call) the current case and all active datasets that need saving.
+   :keywords: CaseSaveAll, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`CaseSaveAll` you can save (via a single call) the
 current case and all active datasets that need saving.
 

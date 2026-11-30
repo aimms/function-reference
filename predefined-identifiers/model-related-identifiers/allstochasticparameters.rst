@@ -5,6 +5,10 @@
 AllStochasticParameters
 =======================
 
+.. meta::
+   :description: The predefined set AllStochasticParameters contains the names of all parameters within an aimms model with the property Stochastic set.
+   :keywords: AllStochasticParameters, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllStochasticParameters` contains the names of all
 parameters within an AIMMS model with the property ``Stochastic`` set.
 

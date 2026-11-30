@@ -3,6 +3,10 @@
 .BodyCurrentRow
 ===============
 
+.. meta::
+   :description: The .BodyCurrentRow contains the current line number of the current page. See its datatype, dimension and how to use it in your model.
+   :keywords: BodyCurrentRow, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

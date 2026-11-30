@@ -5,6 +5,10 @@
 Degrees
 =======
 
+.. meta::
+   :description: The function Degrees converts an angle in radians to degrees in aimms. See its syntax, arguments, return value and an example of its use.
+   :keywords: Degrees, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Degrees(

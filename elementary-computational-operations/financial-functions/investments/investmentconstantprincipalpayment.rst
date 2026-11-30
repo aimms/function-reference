@@ -5,6 +5,10 @@
 InvestmentConstantPrincipalPayment
 ==================================
 
+.. meta::
+   :description: The function InvestmentConstantPrincipalPayment returns the principal part of the payment in a period for an investment with constant payments and rate.
+   :keywords: InvestmentConstantPrincipalPayment, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantPrincipalPayment` returns the
 principal payment of the specified period for an investment based on
 periodic, constant payments and a constant interest rate. Every periodic

@@ -1,6 +1,10 @@
 Arithmetic Functions
 --------------------
 
+.. meta::
+   :description: The arithmetic functions of aimms, such as Abs, Round, Sqrt and the trigonometric functions, with a link to the reference page of each function.
+   :keywords: Arithmetic Functions, overview, Elementary Computational Operations, aimms, function reference
+
 AIMMS supports the following arithmetic functions:
 
 .. toctree::

@@ -5,6 +5,10 @@
 GMP::Row::GetType
 =================
 
+.. meta::
+   :description: The function GMP::Row::GetType returns the type of a row in the matrix of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::GetType, GMP::Row, GetType, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetType` returns the type of a row in the
 matrix of a generated mathematical program.
 

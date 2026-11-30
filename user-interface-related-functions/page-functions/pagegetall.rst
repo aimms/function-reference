@@ -5,6 +5,10 @@
 PageGetAll
 ==========
 
+.. meta::
+   :description: With the procedure PageGetAll you can retrieve the names of all pages and/or templates in your project See its syntax, arguments, return value and an example.
+   :keywords: PageGetAll, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageGetAll` you can retrieve the names of all
 pages and/or templates in your project
 

@@ -5,6 +5,10 @@
 CurrentInputs
 =============
 
+.. meta::
+   :description: The predefined set CurrentInputs contains the names of the identifiers which can actually be modified from within the graphical end-user interface.
+   :keywords: CurrentInputs, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`CurrentInputs` contains the names of the
 identifiers which can actually be modified from within the graphical
 end-user interface.

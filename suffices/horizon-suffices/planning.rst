@@ -3,6 +3,10 @@
 .planning
 =========
 
+.. meta::
+   :description: The horizon suffix .Planning is the subset of a horizon with the periods of the planning interval. See its datatype and how to use it in your model.
+   :keywords: planning, suffix, Horizon Suffices, Suffices, function reference
+
 Definition
 ----------
 

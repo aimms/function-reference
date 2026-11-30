@@ -5,6 +5,10 @@
 HistogramGetBounds
 ==================
 
+.. meta::
+   :description: Through the function HistogramGetBounds you can obtain the lower and upper bounds of frequency interval in a histogram. Part of the aimms Function Reference.
+   :keywords: HistogramGetBounds, aimms function, Histogram Functions, Elementary Computational Operations, function reference
+
 Through the function :aimms:func:`HistogramGetBounds` you can obtain the lower and
 upper bounds of frequency interval in a histogram.
 

@@ -3,6 +3,10 @@
 .SolverStatus
 =============
 
+.. meta::
+   :description: The mathematical program suffix .SolverStatus contains the solver status at the end of the solve statement. Part of the aimms Function Reference.
+   :keywords: SolverStatus, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

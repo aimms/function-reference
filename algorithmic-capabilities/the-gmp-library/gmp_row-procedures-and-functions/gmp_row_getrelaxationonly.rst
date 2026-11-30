@@ -5,6 +5,10 @@
 GMP::Row::GetRelaxationOnly
 ===========================
 
+.. meta::
+   :description: The function GMP::Row::GetRelaxationOnly returns 1 if a row in a generated mathematical program is marked as relaxation-only, and 0 otherwise.
+   :keywords: GMP::Row::GetRelaxationOnly, GMP::Row, GetRelaxationOnly, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetRelaxationOnly` returns 1 for a row in a
 generated mathematical program if it has been marked as being a
 relaxation-only row; otherwise it returns 0.

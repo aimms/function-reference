@@ -5,6 +5,10 @@
 GMP::SolverSession::AddBendersFeasibilityCut
 ============================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::AddBendersFeasibilityCut adds a Benders' feasibility cut, typically as a lazy constraint in a MIP callback.
+   :keywords: GMP::SolverSession::AddBendersFeasibilityCut, GMP::SolverSession, AddBendersFeasibilityCut, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::SolverSession::AddBendersFeasibilityCut`
   generates a feasibility cut for a Benders' master problem using the
   solution of a Benders' subproblem (or the corresponding feasibility

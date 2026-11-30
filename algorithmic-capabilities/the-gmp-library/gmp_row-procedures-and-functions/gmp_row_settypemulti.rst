@@ -5,6 +5,10 @@
 GMP::Row::SetTypeMulti
 ======================
 
+.. meta::
+   :description: The procedure GMP::Row::SetTypeMulti changes the types of a group of rows, belonging to a constraint, in a generated mathematical program.
+   :keywords: GMP::Row::SetTypeMulti, GMP::Row, SetTypeMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetTypeMulti` changes the types of a group of rows,
 belonging to a constraint, in a generated mathematical program.
 

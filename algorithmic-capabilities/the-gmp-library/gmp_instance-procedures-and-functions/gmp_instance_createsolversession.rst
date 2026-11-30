@@ -5,6 +5,10 @@
 GMP::Instance::CreateSolverSession
 ==================================
 
+.. meta::
+   :description: The function GMP::Instance::CreateSolverSession creates a new solver session for a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::CreateSolverSession, GMP::Instance, CreateSolverSession, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::CreateSolverSession` creates a new solver
 session for a generated mathematical program.
 

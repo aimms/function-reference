@@ -5,6 +5,10 @@
 me::ImportLibrary
 =================
 
+.. meta::
+   :description: The function me::ImportLibrary reads a runtime library from an .ams file. See its syntax, arguments, return value and an example.
+   :keywords: me::ImportLibrary, me, ImportLibrary, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::ImportLibrary` reads a runtime library from an
 ``.ams`` file.
 

@@ -12,6 +12,10 @@
 Spreadsheet::DeleteSheet
 ========================
 
+.. meta::
+   :description: The procedure Spreadsheet::DeleteSheet deletes the given sheet from the specified Excel or OpenOffice Calc workbook. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::DeleteSheet, Spreadsheet, DeleteSheet, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::DeleteSheet` deletes the given sheet from
 the specified Excel or OpenOffice Calc workbook.
 

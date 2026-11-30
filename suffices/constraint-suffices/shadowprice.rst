@@ -3,6 +3,10 @@
 .ShadowPrice
 ============
 
+.. meta::
+   :description: The constraint suffix .ShadowPrice holds the shadow price of a constraint as computed by the solver, when the ShadowPrice property or option is set.
+   :keywords: ShadowPrice, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

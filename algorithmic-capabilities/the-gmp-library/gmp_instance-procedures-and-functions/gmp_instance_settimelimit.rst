@@ -5,6 +5,10 @@
 GMP::Instance::SetTimeLimit
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetTimeLimit limits the elapsed time to solve a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::SetTimeLimit, GMP::Instance, SetTimeLimit, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetTimeLimit` limits the elapsed time to
 solve a generated mathematical program.
 

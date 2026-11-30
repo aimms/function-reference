@@ -3,6 +3,10 @@
 .Relax
 ======
 
+.. meta::
+   :description: The variable suffix .Relax controls whether the integer variable at hand is relaxed to a continuous range or not. Part of the aimms Function Reference.
+   :keywords: Relax, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

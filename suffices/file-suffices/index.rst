@@ -1,6 +1,10 @@
 File Suffices
 =============
 
+.. meta::
+   :description: The suffixes of aimms files, such as .BodySize, .HeaderSize and .LeftMargin, in three groups, with a link to the reference page of each suffix.
+   :keywords: File Suffices, overview, Suffices, aimms, function reference
+
 AIMMS files support the following three collections of suffices. File
 suffix group 1: the suffixes that apply to the entire file.
 

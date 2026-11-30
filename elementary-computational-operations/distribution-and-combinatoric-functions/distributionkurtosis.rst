@@ -5,6 +5,10 @@
 DistributionKurtosis
 ====================
 
+.. meta::
+   :description: The function DistributionKurtosis computes the kurtosis of a given distribution. See its syntax, arguments, return value and an example.
+   :keywords: DistributionKurtosis, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionKurtosis` computes the kurtosis of a given
 distribution.
 

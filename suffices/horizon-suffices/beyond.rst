@@ -3,6 +3,10 @@
 .beyond
 =======
 
+.. meta::
+   :description: The horizon suffix .Beyond is the subset of a horizon with the periods that come after the planning periods. See its datatype and how to use it in your model.
+   :keywords: beyond, suffix, Horizon Suffices, Suffices, function reference
+
 Definition
 ----------
 

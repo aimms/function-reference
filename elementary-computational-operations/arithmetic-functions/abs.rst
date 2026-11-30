@@ -5,6 +5,10 @@
 Abs
 =====
 
+.. meta::
+   :description: The function Abs returns the absolute value of a scalar numerical expression in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Abs, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Abs(

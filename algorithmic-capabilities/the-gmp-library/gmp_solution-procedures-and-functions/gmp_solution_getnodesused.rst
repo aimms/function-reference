@@ -5,6 +5,10 @@
 GMP::Solution::GetNodesUsed
 ===========================
 
+.. meta::
+   :description: The function GMP::Solution::GetNodesUsed returns the number of nodes used to create a solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::GetNodesUsed, GMP::Solution, GetNodesUsed, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetNodesUsed` returns the number of nodes
 used to create a solution in the solution repository of a generated
 mathematical program.

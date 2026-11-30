@@ -12,6 +12,10 @@
 Spreadsheet::AssignTable
 ========================
 
+.. meta::
+   :description: The procedure Spreadsheet::AssignTable writes tabular data to the specified Excel or OpenOffice Calc workbook. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::AssignTable, Spreadsheet, AssignTable, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::AssignTable` writes tabular data to the
 specified Excel or OpenOffice Calc workbook.
 

@@ -5,6 +5,10 @@
 me::Create
 ==========
 
+.. meta::
+   :description: The function me::Create creates a runtime identifier in a runtime library from within your model. See its syntax, arguments, return value and an example.
+   :keywords: me::Create, me, Create, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::Create` creates a runtime identifier.
 
 .. code-block:: aimms

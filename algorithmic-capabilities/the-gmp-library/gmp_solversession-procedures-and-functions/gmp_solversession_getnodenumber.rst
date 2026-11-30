@@ -5,6 +5,10 @@
 GMP::SolverSession::GetNodeNumber
 =================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetNodeNumber returns the number of the current node during MIP optimization from within a node callback.
+   :keywords: GMP::SolverSession::GetNodeNumber, GMP::SolverSession, GetNodeNumber, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetNodeNumber` returns the number of
 the current node during MIP optimization from within a node callback.
 

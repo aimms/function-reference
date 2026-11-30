@@ -5,6 +5,10 @@
 GMP::Instance::FindApproximatelyFeasibleSolution
 ================================================
 
+.. meta::
+   :description: The procedure GMP::Instance::FindApproximatelyFeasibleSolution finds an approximately feasible solution with the constraint consensus method.
+   :keywords: GMP::Instance::FindApproximatelyFeasibleSolution, GMP::Instance, FindApproximatelyFeasibleSolution, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Instance::FindApproximatelyFeasibleSolution`
   tries to find an approximately feasible solution of a generated
   mathematical program. It uses the column level values of the first

@@ -5,6 +5,10 @@
 GMP::Row::ActivateMulti
 =======================
 
+.. meta::
+   :description: The procedure GMP::Row::ActivateMulti activates a group of deactivated rows, belonging to a constraint, in a generated mathematical program.
+   :keywords: GMP::Row::ActivateMulti, GMP::Row, ActivateMulti, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::ActivateMulti` activates a group of deactivated rows,
 belonging to a constraint, in a generated mathematical program.
 

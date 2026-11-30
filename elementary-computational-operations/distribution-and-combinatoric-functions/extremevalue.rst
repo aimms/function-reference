@@ -5,6 +5,10 @@
 ExtremeValue
 ============
 
+.. meta::
+   :description: The function ExtremeValue draws a random value from an extreme value distribution. See its syntax, arguments, return value and an example.
+   :keywords: ExtremeValue, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`ExtremeValue` draws a random value from an extreme value
 distribution.
 

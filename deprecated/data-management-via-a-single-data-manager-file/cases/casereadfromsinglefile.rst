@@ -5,6 +5,10 @@
 CaseReadFromSingleFile
 ======================
 
+.. meta::
+   :description: The procedure CaseReadFromSingleFile reads the data from a single case file on disk. See its syntax, arguments, return value and an example.
+   :keywords: CaseReadFromSingleFile, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseReadFromSingleFile` reads the data from a single
 case file on disk.
 

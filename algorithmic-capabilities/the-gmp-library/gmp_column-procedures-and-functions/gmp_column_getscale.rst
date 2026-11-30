@@ -5,6 +5,10 @@
 GMP::Column::GetScale
 =====================
 
+.. meta::
+   :description: The function GMP::Column::GetScale returns the scaling factor of a column in the generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::GetScale, GMP::Column, GetScale, aimms function, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Column::GetScale` returns the scaling factor of a
 column in the generated mathematical program.
 

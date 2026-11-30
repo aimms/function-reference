@@ -5,6 +5,10 @@
 Sin
 ===
 
+.. meta::
+   :description: The function Sin returns the sine of a scalar numerical expression given in radians. See its syntax, arguments, return value and an example.
+   :keywords: Sin, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Sin(

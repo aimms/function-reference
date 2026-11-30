@@ -5,6 +5,10 @@
 CurrentErrorMessage
 ===================
 
+.. meta::
+   :description: The predefined string parameter CurrentErrorMessage contains a description of the last runtime error that occurred during the execution of an aimms model.
+   :keywords: CurrentErrorMessage, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`CurrentErrorMessage` contains a
 description of the last runtime error that occurred during the execution
 of an AIMMS model.

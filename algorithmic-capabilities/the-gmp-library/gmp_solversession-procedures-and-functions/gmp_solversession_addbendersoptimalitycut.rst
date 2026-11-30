@@ -5,6 +5,10 @@
 GMP::SolverSession::AddBendersOptimalityCut
 ===========================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::AddBendersOptimalityCut generates an optimality cut for a Benders' master problem using the solution of a Benders' subproblem.
+   :keywords: GMP::SolverSession::AddBendersOptimalityCut, GMP::SolverSession, AddBendersOptimalityCut, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::AddBendersOptimalityCut` generates
 an optimality cut for a Benders' master problem using the (dual)
 solution of a Benders' subproblem. The Benders' master problem must be a

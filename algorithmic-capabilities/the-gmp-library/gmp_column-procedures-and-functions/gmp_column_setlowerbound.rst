@@ -5,6 +5,10 @@
 GMP::Column::SetLowerBound
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Column::SetLowerBound changes the lower bound of a column in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::SetLowerBound, GMP::Column, SetLowerBound, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetLowerBound` changes the lower bound of
 a column in a generated mathematical program.
 

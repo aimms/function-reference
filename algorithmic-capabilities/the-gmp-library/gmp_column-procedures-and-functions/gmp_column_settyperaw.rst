@@ -5,6 +5,10 @@
 GMP::Column::SetTypeRaw
 =======================
 
+.. meta::
+   :description: The procedure GMP::Column::SetTypeRaw changes the types of a group of columns in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::SetTypeRaw, GMP::Column, SetTypeRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetTypeRaw` changes the types of a
 group of columns in a generated mathematical program.
 

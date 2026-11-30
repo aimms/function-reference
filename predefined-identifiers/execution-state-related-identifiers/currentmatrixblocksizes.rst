@@ -5,6 +5,10 @@
 CurrentMatrixBlockSizes
 =======================
 
+.. meta::
+   :description: The predefined parameter CurrentMatrixBlockSizes contains the number of non-zeros for the last mathematical program generated.
+   :keywords: CurrentMatrixBlockSizes, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined parameter :aimms:set:`CurrentMatrixBlockSizes` contains the number
 of non-zeros for the last mathematical program generated.
 

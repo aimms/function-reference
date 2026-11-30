@@ -5,6 +5,10 @@
 AllDataColumnCharacteristics
 ============================
 
+.. meta::
+   :description: The predefined set AllDataColumnCharacteristics contains all possible column properties, which can be queried using the function SQLColumnData.
+   :keywords: AllDataColumnCharacteristics, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDataColumnCharacteristics` contains all
 possible column properties, which can be queried using the function
 :aimms:func:`SQLColumnData`.

@@ -5,6 +5,10 @@
 AllColors
 =========
 
+.. meta::
+   :description: The predefined set AllColors contains the names of all users colors associated with an aimms project. See its definition and how to use it in your model.
+   :keywords: AllColors, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllColors` contains the names of all users colors
 associated with an AIMMS project.
 

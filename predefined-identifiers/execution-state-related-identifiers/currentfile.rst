@@ -5,6 +5,10 @@
 CurrentFile
 ===========
 
+.. meta::
+   :description: The predefined element parameter CurrentFile contains the name of the file identifier to which output is currently directed.
+   :keywords: CurrentFile, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`CurrentFile` contains the name of
 the file identifier to which output is currently directed.
 

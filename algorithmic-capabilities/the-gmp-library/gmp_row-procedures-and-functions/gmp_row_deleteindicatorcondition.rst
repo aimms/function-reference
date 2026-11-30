@@ -5,6 +5,10 @@
 GMP::Row::DeleteIndicatorCondition
 ==================================
 
+.. meta::
+   :description: The procedure GMP::Row::DeleteIndicatorCondition deletes an indicator column and condition from a row in a generated mathematical program.
+   :keywords: GMP::Row::DeleteIndicatorCondition, GMP::Row, DeleteIndicatorCondition, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::DeleteIndicatorCondition` deletes an
 indicator column and condition from a row in a generated mathematical
 program.

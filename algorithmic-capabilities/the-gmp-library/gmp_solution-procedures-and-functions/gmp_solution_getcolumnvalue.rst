@@ -5,6 +5,10 @@
 GMP::Solution::GetColumnValue
 =============================
 
+.. meta::
+   :description: The function GMP::Solution::GetColumnValue returns the level value or reduced cost of a column in a solution of a generated mathematical program.
+   :keywords: GMP::Solution::GetColumnValue, GMP::Solution, GetColumnValue, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetColumnValue` returns the level value
 or reduced cost of a column in a solution in the solution repository of
 a generated mathematical program.

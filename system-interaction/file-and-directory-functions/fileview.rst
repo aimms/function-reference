@@ -5,6 +5,10 @@
 FileView
 ========
 
+.. meta::
+   :description: The procedure FileView opens a specific file in the internal aimms text file viewer. See its syntax, arguments, return value and an example.
+   :keywords: FileView, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileView` opens a specific file in the internal AIMMS
 text file viewer. Optionally, you can highlight a specific piece of text
 within the file.

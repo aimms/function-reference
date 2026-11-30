@@ -3,6 +3,10 @@
 .nw
 ===
 
+.. meta::
+   :description: The file suffix .nw controls the field width of numbers when you write them to a file. See its datatype, dimension and how to use it in your model.
+   :keywords: nw, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

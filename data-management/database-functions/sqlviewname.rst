@@ -5,6 +5,10 @@
 SQLViewName
 ===========
 
+.. meta::
+   :description: With the function SQLViewName you can determine the name of a certain view in a datasource. See its syntax, arguments, return value and an example.
+   :keywords: SQLViewName, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLViewName` you can determine the name of a
 certain view in a datasource. This function is designed to be used in
 conjunction with the :aimms:func:`SQLNumberOfViews` function.

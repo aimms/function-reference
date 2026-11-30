@@ -5,6 +5,10 @@
 Cube
 ====
 
+.. meta::
+   :description: The function Cube returns the third power of a scalar numerical expression in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Cube, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Cube(

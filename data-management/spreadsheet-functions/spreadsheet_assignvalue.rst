@@ -12,6 +12,10 @@
 Spreadsheet::AssignValue
 ========================
 
+.. meta::
+   :description: The procedure Spreadsheet::AssignValue writes a value or formula from aimms to an Excel or OpenOffice Calc cell or range of cells.
+   :keywords: Spreadsheet::AssignValue, Spreadsheet, AssignValue, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::AssignValue` writes a value or formula
 from AIMMS to an Excel or OpenOffice Calc cell or range of cells.
 

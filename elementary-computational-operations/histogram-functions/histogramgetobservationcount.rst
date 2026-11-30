@@ -5,6 +5,10 @@
 HistogramGetObservationCount
 ============================
 
+.. meta::
+   :description: The function HistogramGetObservationCount returns the total number of observations in a histogram. See its syntax, arguments, return value and an example.
+   :keywords: HistogramGetObservationCount, aimms function, Histogram Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`HistogramGetObservationCount` returns the total number
 of observations in a histogram.
 

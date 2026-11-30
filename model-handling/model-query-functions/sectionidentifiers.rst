@@ -5,6 +5,10 @@
 SectionIdentifiers
 ==================
 
+.. meta::
+   :description: The function SectionIdentifiers determines which identifiers are declared within a specific section in the model tree. Part of the aimms Function Reference.
+   :keywords: SectionIdentifiers, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`SectionIdentifiers` determines which identifiers are
 declared within a specific section in the model tree.
 

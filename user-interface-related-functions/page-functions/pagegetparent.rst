@@ -5,6 +5,10 @@
 PageGetParent
 =============
 
+.. meta::
+   :description: The procedure PageGetParent retrieves the name of the parent page for a specific page in the Page Manager tree. Part of the aimms Function Reference.
+   :keywords: PageGetParent, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageGetParent` retrieves the name of the parent page
 for a specific page in the Page Manager tree.
 

@@ -1,6 +1,10 @@
 GMP::SolverSession Procedures and Functions
 -------------------------------------------
 
+.. meta::
+   :description: The GMP::SolverSession procedures and functions that create, run and manage solver sessions of generated programs, with a link to each reference page.
+   :keywords: GMP::SolverSession Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for creating and
 managing solver sessions associated with a generated mathematical program
 instance:

@@ -5,6 +5,10 @@
 GMP::Instance::GetObjective
 ===========================
 
+.. meta::
+   :description: The function GMP::Instance::GetObjective returns the current objective function value of a generated mathematical program.
+   :keywords: GMP::Instance::GetObjective, GMP::Instance, GetObjective, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetObjective` returns the current
 objective function value of a generated mathematical program.
 

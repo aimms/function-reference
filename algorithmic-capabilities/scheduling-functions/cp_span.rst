@@ -5,6 +5,10 @@
 cp::Span
 ========
 
+.. meta::
+   :description: The function cp::Span returns 1 if activity g spans the present activities a_i: it begins with the first of them and ends with the last one.
+   :keywords: cp::Span, cp, Span, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::Span(g,i,a_i)`` returns 1 if activity :math:`g` and
 activities :math:`a_i` are all not present, or if the begin of present
 activity :math:`g` is equal to the first present activity :math:`a_i`

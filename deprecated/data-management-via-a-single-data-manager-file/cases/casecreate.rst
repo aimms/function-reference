@@ -5,6 +5,10 @@
 CaseCreate
 ==========
 
+.. meta::
+   :description: The procedure CaseCreate creates a new case node in the Data Management tree. See its syntax, arguments, return value and an example.
+   :keywords: CaseCreate, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseCreate` creates a new case node in the Data
 Management tree. The name of the case and the folder in which it is
 created is given as an argument to the function.

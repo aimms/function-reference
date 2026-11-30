@@ -5,6 +5,10 @@
 ArcTan
 ======
 
+.. meta::
+   :description: The function ArcTan returns the arc tangent of a scalar numerical expression, in radians. See its syntax, arguments, return value and an example.
+   :keywords: ArcTan, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ArcTan(

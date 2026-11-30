@@ -5,6 +5,10 @@
 PrintPage
 =========
 
+.. meta::
+   :description: The procedure PrintPage prints a single print page of your aimms application, to a printer or a file. See its syntax, arguments, return value and an example.
+   :keywords: PrintPage, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PrintPage` you can print a single print page. If
 the page contains a data object for which the available data does not
 fit onto a single printed sheet, AIMMS will print as many sheets as

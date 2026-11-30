@@ -3,6 +3,10 @@
 .dim
 ====
 
+.. meta::
+   :description: The suffix .dim returns the dimension of the identifier at hand. See its datatype, dimension and how to use it in your model.
+   :keywords: dim, suffix, Common Suffices, Suffices, function reference
+
 Definition
 ----------
 

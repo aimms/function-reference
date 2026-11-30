@@ -5,6 +5,10 @@
 GMP::SolverSession::GenerateBinaryEliminationRow
 ================================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::GenerateBinaryEliminationRow adds a binary row to a solver session which will eliminate a binary solution.
+   :keywords: GMP::SolverSession::GenerateBinaryEliminationRow, GMP::SolverSession, GenerateBinaryEliminationRow, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::GenerateBinaryEliminationRow` adds
 a binary row to a solver session which will eliminate a binary solution.
 

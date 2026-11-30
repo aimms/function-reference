@@ -5,6 +5,10 @@
 DistributionCumulative
 ======================
 
+.. meta::
+   :description: The function DistributionCumulative computes the cumulative probability value of a given distribution. See its syntax, arguments, return value and an example.
+   :keywords: DistributionCumulative, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionCumulative` computes the cumulative
 probability value of a given distribution.
 

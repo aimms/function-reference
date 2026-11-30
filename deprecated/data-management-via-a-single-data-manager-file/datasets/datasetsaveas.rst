@@ -5,6 +5,10 @@
 DatasetSaveAs
 =============
 
+.. meta::
+   :description: The procedure DatasetSaveAs shows a dialog box in which the user can specify a (new) dataset to which the data is saved.
+   :keywords: DatasetSaveAs, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSaveAs` shows a dialog box in which the user can
 specify a (new) dataset to which the data is saved.
 

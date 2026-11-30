@@ -5,6 +5,10 @@
 me::ExportNode
 ==============
 
+.. meta::
+   :description: The procedure me::ExportNode writes a section of your model to a file, so you can import it elsewhere. See its syntax, arguments, return value and an example.
+   :keywords: me::ExportNode, me, ExportNode, aimms procedure, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::ExportNode` writes a section to file.
 
 .. code-block:: aimms

@@ -3,6 +3,10 @@
 .CallbackStatusChange
 =====================
 
+.. meta::
+   :description: The mathematical program suffix .CallbackStatusChange holds the name of the procedure that is called when the status of a solve changes.
+   :keywords: CallbackStatusChange, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

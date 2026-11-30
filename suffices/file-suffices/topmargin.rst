@@ -3,6 +3,10 @@
 .TopMargin
 ==========
 
+.. meta::
+   :description: The file suffix .TopMargin controls the top margin in number of lines. See its datatype, dimension and how to use it in your model.
+   :keywords: TopMargin, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

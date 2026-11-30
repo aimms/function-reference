@@ -5,6 +5,10 @@
 GMP::Solution::ConstraintListing
 ================================
 
+.. meta::
+   :description: The procedure GMP::Solution::ConstraintListing outputs a detailed description of a generated mathematical program to file.
+   :keywords: GMP::Solution::ConstraintListing, GMP::Solution, ConstraintListing, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::ConstraintListing` outputs a detailed
 description of a generated mathematical program to file. It uses the
 solution to provide feasibility, left hand side and derivative

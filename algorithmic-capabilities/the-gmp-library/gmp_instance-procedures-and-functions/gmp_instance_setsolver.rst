@@ -5,6 +5,10 @@
 GMP::Instance::SetSolver
 ========================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetSolver selects the solver that later calls to GMP::Instance::Solve use for a generated mathematical program.
+   :keywords: GMP::Instance::SetSolver, GMP::Instance, SetSolver, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetSolver` can be used to select for a
 generated mathematical program the solver to be called in subsequent
 calls to :aimms:func:`GMP::Instance::Solve`.

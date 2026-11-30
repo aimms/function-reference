@@ -5,6 +5,10 @@
 LocaleShortDateFormat
 =====================
 
+.. meta::
+   :description: The predefined string parameter LocaleShortDateFormat holds the aimms date-time format that matches the short date format of the system locale.
+   :keywords: LocaleShortDateFormat, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`LocaleShortDateFormat` contains the
 AIMMS date-time format equivalent with the short date format as
 specified in the current system locale.

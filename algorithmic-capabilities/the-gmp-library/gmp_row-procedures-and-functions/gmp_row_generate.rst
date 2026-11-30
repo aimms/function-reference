@@ -5,6 +5,10 @@
 GMP::Row::Generate
 ==================
 
+.. meta::
+   :description: The procedure GMP::Row::Generate generates a row and adds it to the matrix of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::Generate, GMP::Row, Generate, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::Generate` generates a row and adds it to the
 matrix of a generated mathematical program. The row is generated
 according to the definition of its associated symbolic constraint, or to

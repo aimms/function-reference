@@ -5,6 +5,10 @@
 AllConstraintProgrammingRowTypes
 ================================
 
+.. meta::
+   :description: The predefined set AllConstraintProgrammingRowTypes contains the row types available in the constraint programming global constraint cp::Count.
+   :keywords: AllConstraintProgrammingRowTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllConstraintProgrammingRowTypes` contains the
 collection of all possible row types available to be used by the
 Constraint Programming global constraint :aimms:func:`cp::Count`.

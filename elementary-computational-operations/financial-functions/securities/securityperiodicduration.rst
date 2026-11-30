@@ -5,6 +5,10 @@
 SecurityPeriodicDuration
 ========================
 
+.. meta::
+   :description: The function SecurityPeriodicDuration returns the Macauley duration of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityPeriodicDuration, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicDuration` returns the Macauley duration
 of a security that pays interest at the end of each coupon period.
 Duration is defined as the weighted average of time it takes to receive

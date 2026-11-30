@@ -5,6 +5,10 @@
 cp::Synchronize
 ===============
 
+.. meta::
+   :description: The function cp::Synchronize(g,i,a_i) returns 1 if activity g is not present, or if all present activities a_i match activity g.
+   :keywords: cp::Synchronize, cp, Synchronize, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::Synchronize(g,i,a_i)`` returns 1 if activity
 :math:`g` is not present, or if all present activities :math:`a_i` match
 activity :math:`g`. The function ``cp::Synchronize(g,i,a_i)`` is

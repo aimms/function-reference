@@ -5,6 +5,10 @@
 PageSetFocus
 ============
 
+.. meta::
+   :description: With the procedure PageSetFocus you can set the keyboard input focus to a specific object within a specific page. Part of the aimms Function Reference.
+   :keywords: PageSetFocus, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageSetFocus` you can set the keyboard input focus
 to a specific object within a specific page. If the page is not open,
 then the procedure will first try to open the page.

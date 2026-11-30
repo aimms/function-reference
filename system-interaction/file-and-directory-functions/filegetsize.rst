@@ -5,6 +5,10 @@
 FileGetSize
 ===========
 
+.. meta::
+   :description: The procedure FileGetSize retrieves the size on disk of an existing file. See its syntax, arguments, return value and an example.
+   :keywords: FileGetSize, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileGetSize` retrieves the size on disk of an existing
 file.
 

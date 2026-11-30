@@ -3,6 +3,10 @@
 .DefinitionViolation
 ====================
 
+.. meta::
+   :description: The variable suffix .DefinitionViolation holds by how much the defining constraint of a variable is violated, found in an infeasibility analysis.
+   :keywords: DefinitionViolation, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

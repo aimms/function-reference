@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfColumns
 =================================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfColumns returns the number of columns of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::GetNumberOfColumns, GMP::Instance, GetNumberOfColumns, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfColumns` returns the number of
 columns of a generated mathematical program.
 

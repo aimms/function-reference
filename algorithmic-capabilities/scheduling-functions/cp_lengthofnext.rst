@@ -5,6 +5,10 @@
 cp::LengthOfNext
 ================
 
+.. meta::
+   :description: The function cp::LengthOfNext refers to the length of the next activity in a sequence of activities. See its syntax, arguments, return value and an example.
+   :keywords: cp::LengthOfNext, cp, LengthOfNext, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::LengthOfNext` refers to the length of the next
 activity in a sequence of activities. A length is an integer in the
 range :math:`\{0..card(\texttt{problem schedule domain})-1\}`. For a

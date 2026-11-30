@@ -5,6 +5,10 @@
 DepreciationLinearLife
 ======================
 
+.. meta::
+   :description: The function DepreciationLinearLife returns the depreciation of an asset for the specified period, using straight-line depreciation.
+   :keywords: DepreciationLinearLife, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationLinearLife` returns the depreciation of an
 asset for the specified period, using straight-line depreciation. The
 accounting periods have a length of one year, but they don't necessary

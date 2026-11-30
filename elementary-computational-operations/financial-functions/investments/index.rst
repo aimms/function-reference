@@ -5,6 +5,10 @@
 Investments
 ===========
 
+.. meta::
+   :description: The aimms financial functions for investments and loans with scheduled cash flows, such as present value and payments, with a link to each reference page.
+   :keywords: Investments, overview, Financial Functions, Elementary Computational Operations, aimms, function reference
+
 Investments and Loans
 ^^^^^^^^^^^^^^^^^^^^^
 

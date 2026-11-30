@@ -5,6 +5,10 @@
 GMP::Instance::GetObjectiveColumnNumber
 =======================================
 
+.. meta::
+   :description: The function GMP::Instance::GetObjectiveColumnNumber returns the column number corresponding to the objective variable of a generated mathematical program.
+   :keywords: GMP::Instance::GetObjectiveColumnNumber, GMP::Instance, GetObjectiveColumnNumber, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetObjectiveColumnNumber` returns the
 column number corresponding to the objective variable of a generated
 mathematical program.

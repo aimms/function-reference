@@ -5,6 +5,10 @@
 GMP::Solver::GetAsynchronousSessionsLimit
 =========================================
 
+.. meta::
+   :description: The function GMP::Solver::GetAsynchronousSessionsLimit returns how many asynchronous solver sessions can run at the same time for a solver.
+   :keywords: GMP::Solver::GetAsynchronousSessionsLimit, GMP::Solver, GetAsynchronousSessionsLimit, aimms function, GMP::Solver Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solver::GetAsynchronousSessionsLimit` returns the
 maximum number of asynchronous solver sessions that can run simultaneous
 for a certain solver. This number depends on the AIMMS license.

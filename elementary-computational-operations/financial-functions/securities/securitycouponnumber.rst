@@ -5,6 +5,10 @@
 SecurityCouponNumber
 ====================
 
+.. meta::
+   :description: The function SecurityCouponNumber returns the number of coupons between the settlement date and the maturity date of a coupon-paying security.
+   :keywords: SecurityCouponNumber, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityCouponNumber` returns the number of coupons from
 settlement date and maturity date of a security that pays interest at
 the end of each coupon period.

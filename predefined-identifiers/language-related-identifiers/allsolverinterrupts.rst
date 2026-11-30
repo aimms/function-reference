@@ -5,6 +5,10 @@
 AllSolverInterrupts
 ===================
 
+.. meta::
+   :description: The predefined set AllSolverInterrupts contains the names of all causes for a callback. See its definition and how to use it in your model.
+   :keywords: AllSolverInterrupts, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSolverInterrupts` contains the names of all
 causes for a callback.
 

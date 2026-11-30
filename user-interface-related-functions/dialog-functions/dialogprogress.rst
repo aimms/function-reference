@@ -5,6 +5,10 @@
 DialogProgress
 ==============
 
+.. meta::
+   :description: The procedure DialogProgress shows a small dialog box with a message and a progress bar that shows how much of a task has been done.
+   :keywords: DialogProgress, aimms function, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogProgress` displays a small dialog box containing
 a specified message and a progress bar that can indicate how much of a
 specific task has already been processed. This dialog box will not halt

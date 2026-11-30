@@ -5,6 +5,10 @@
 DatasetMerge
 ============
 
+.. meta::
+   :description: The procedure DatasetMerge merges the data of an existing dataset with the current data. See its syntax, arguments, return value and an example.
+   :keywords: DatasetMerge, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetMerge` merges the data of an existing dataset
 with the current data. You can use it to merge either a dataset that is
 passed as argument to the procedure, or a dataset that the user can

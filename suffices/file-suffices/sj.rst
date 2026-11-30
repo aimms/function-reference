@@ -3,6 +3,10 @@
 .sj
 ===
 
+.. meta::
+   :description: The suffix .sj controls the justification of the texts associated with elements in a GAMS model. See its datatype, dimension and how to use it in your model.
+   :keywords: sj, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

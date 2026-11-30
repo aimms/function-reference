@@ -5,6 +5,10 @@
 GMP::Linearization::SetWeight
 =============================
 
+.. meta::
+   :description: The procedure GMP::Linearization::SetWeight sets the weight of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::SetWeight, GMP::Linearization, SetWeight, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::SetWeight` sets the weight of a
 linearization of a row in a generated mathematical program. The weight
 of a linearization is defined as the objective coefficient of the column

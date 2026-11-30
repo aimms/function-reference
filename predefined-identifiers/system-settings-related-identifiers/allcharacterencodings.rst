@@ -5,6 +5,10 @@
 AllCharacterEncodings
 =====================
 
+.. meta::
+   :description: The predefined set AllCharacterEncodings contains the names of all character encodings known to aimms. See its definition and how to use it in your model.
+   :keywords: AllCharacterEncodings, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllCharacterEncodings` contains the names of all
 character encodings known to AIMMS.
 

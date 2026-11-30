@@ -5,6 +5,10 @@
 SecurityDiscountedPrice
 =======================
 
+.. meta::
+   :description: The function SecurityDiscountedPrice returns the price of a discounted security at settlement date. See its syntax, arguments, return value and an example.
+   :keywords: SecurityDiscountedPrice, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityDiscountedPrice` returns the price of a
 discounted security at settlement date.
 

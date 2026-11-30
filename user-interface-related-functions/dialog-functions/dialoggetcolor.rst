@@ -5,6 +5,10 @@
 DialogGetColor
 ==============
 
+.. meta::
+   :description: The procedure DialogGetColor displays a standard Windows color selection dialog box. See its syntax, arguments, return value and an example.
+   :keywords: DialogGetColor, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetColor` displays a standard Windows color
 selection dialog box. The procedure returns the color (RGB values)
 selected by the user.

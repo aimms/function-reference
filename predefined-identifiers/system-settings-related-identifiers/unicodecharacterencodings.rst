@@ -5,6 +5,10 @@
 UnicodeCharacterEncodings
 =========================
 
+.. meta::
+   :description: The predefined set UnicodeCharacterEncodings contains the names of Unicode character encodings. See its definition and how to use it in your model.
+   :keywords: UnicodeCharacterEncodings, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`UnicodeCharacterEncodings` contains the names of
 Unicode character encodings.
 

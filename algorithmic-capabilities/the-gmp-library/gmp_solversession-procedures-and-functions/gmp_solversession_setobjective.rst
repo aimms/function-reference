@@ -5,6 +5,10 @@
 GMP::SolverSession::SetObjective
 ================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::SetObjective sets the objective value for the solution belonging to a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::SetObjective, GMP::SolverSession, SetObjective, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::SetObjective` sets the objective
 value for the solution belonging to a solver session.
 

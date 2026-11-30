@@ -5,6 +5,10 @@
 PageGetPrevious
 ===============
 
+.. meta::
+   :description: The procedure PageGetPrevious retrieves the name of the previous page for a specific page in the Page Manager tree. Part of the aimms Function Reference.
+   :keywords: PageGetPrevious, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`PageGetPrevious` retrieves the name of the previous
 page for a specific page in the Page Manager tree. The previous page is
 the page that has the same parent page, and is positioned directly above

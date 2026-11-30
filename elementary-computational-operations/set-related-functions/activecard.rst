@@ -5,6 +5,10 @@
 ActiveCard
 ==========
 
+.. meta::
+   :description: The function ActiveCard returns the number of active elements in an identifier, or in a suffix of that identifier. See its syntax, arguments and an example.
+   :keywords: ActiveCard, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`ActiveCard` returns the cardinality of active elements
 in its identifier argument, or the cardinality of active elements of a
 suffix of that identifier.

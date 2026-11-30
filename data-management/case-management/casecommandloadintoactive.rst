@@ -5,6 +5,10 @@
 CaseCommandLoadIntoActive
 =========================
 
+.. meta::
+   :description: The procedure CaseCommandLoadIntoActive executes the same code that is behind the menu command Data-Load Case-Into Active in the IDE by default.
+   :keywords: CaseCommandLoadIntoActive, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseCommandLoadIntoActive` executes the same code that
 is behind the menu command **Data-Load Case-Into Active** in the IDE by
 default (please note that you can override items in the **Data** menu

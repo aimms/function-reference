@@ -5,6 +5,10 @@
 NegativeBinomial
 ================
 
+.. meta::
+   :description: The function NegativeBinomial draws a random value from a negative binomial distribution. See its syntax, arguments, return value and an example.
+   :keywords: NegativeBinomial, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`NegativeBinomial` draws a random value from a negative
 binomial distribution.
 

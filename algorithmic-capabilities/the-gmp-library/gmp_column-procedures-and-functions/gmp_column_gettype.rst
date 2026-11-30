@@ -5,6 +5,10 @@
 GMP::Column::GetType
 ====================
 
+.. meta::
+   :description: The function GMP::Column::GetType returns the type of a column in the matrix of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::GetType, GMP::Column, GetType, aimms function, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Column::GetType` returns the type of a column in
 the matrix of a generated mathematical program.
 

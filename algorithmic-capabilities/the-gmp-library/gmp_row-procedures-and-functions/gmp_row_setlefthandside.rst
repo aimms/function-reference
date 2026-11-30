@@ -5,6 +5,10 @@
 GMP::Row::SetLeftHandSide
 =========================
 
+.. meta::
+   :description: The procedure GMP::Row::SetLeftHandSide changes the left-hand-side of a row in a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::SetLeftHandSide, GMP::Row, SetLeftHandSide, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetLeftHandSide` changes the left-hand-side
 of a row in a generated mathematical program.
 

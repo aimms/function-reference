@@ -5,6 +5,10 @@
 GMP::Row::SetRelaxationOnly
 ===========================
 
+.. meta::
+   :description: The procedure GMP::Row::SetRelaxationOnly can be used to indicate that a row in a generated mathematical is a relaxation-only row.
+   :keywords: GMP::Row::SetRelaxationOnly, GMP::Row, SetRelaxationOnly, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetRelaxationOnly` can be used to indicate
 that a row in a generated mathematical is a relaxation-only row. Some
 solvers (like BARON) can make use of this information.

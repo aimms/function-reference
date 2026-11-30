@@ -3,6 +3,10 @@
 .FooterCurrentRow
 =================
 
+.. meta::
+   :description: The .FooterCurrentRow contains the current line number of the footer of the current page. See its datatype, dimension and how to use it in your model.
+   :keywords: FooterCurrentRow, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

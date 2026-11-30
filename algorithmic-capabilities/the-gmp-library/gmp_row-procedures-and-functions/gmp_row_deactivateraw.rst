@@ -5,6 +5,10 @@
 GMP::Row::DeactivateRaw
 =======================
 
+.. meta::
+   :description: The procedure GMP::Row::DeactivateRaw deactivates a group of rows in a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Row::DeactivateRaw, GMP::Row, DeactivateRaw, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::DeactivateRaw` deactivates a group of rows
 in a generated mathematical program.
 

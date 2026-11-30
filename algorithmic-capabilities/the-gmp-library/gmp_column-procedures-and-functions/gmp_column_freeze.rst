@@ -5,6 +5,10 @@
 GMP::Column::Freeze
 ===================
 
+.. meta::
+   :description: The procedure GMP::Column::Freeze freezes a column in a generated mathematical program at the given value. Part of the aimms Function Reference.
+   :keywords: GMP::Column::Freeze, GMP::Column, Freeze, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::Freeze` freezes a column in
 a generated mathematical program at the given value.
 

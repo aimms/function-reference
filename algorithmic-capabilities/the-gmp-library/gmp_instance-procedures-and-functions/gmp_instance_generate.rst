@@ -5,6 +5,10 @@
 GMP::Instance::Generate
 =======================
 
+.. meta::
+   :description: The function GMP::Instance::Generate generates a mathematical program instance from a symbolic mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::Generate, GMP::Instance, Generate, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::Generate` generates a mathematical
 program instance from a symbolic mathematical program.
 

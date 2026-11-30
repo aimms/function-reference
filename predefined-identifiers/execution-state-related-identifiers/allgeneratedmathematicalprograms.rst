@@ -5,6 +5,10 @@
 AllGeneratedMathematicalPrograms
 ================================
 
+.. meta::
+   :description: The predefined set AllGeneratedMathematicalPrograms contains the names of all generated mathematical programs of the mathematical programs in a model.
+   :keywords: AllGeneratedMathematicalPrograms, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllGeneratedMathematicalPrograms` contains the
 names of all generated mathematical programs associated with the
 symbolic mathematical programs in an AIMMS model.

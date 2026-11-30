@@ -3,6 +3,10 @@
 .SumOfInfeasibilities
 =====================
 
+.. meta::
+   :description: The .SumOfInfeasibilities contains the sum of the infeasibilities at the end of a solve. See its datatype, dimension and how to use it in your model.
+   :keywords: SumOfInfeasibilities, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

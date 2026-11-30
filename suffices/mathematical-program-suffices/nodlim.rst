@@ -3,6 +3,10 @@
 .nodlim
 =======
 
+.. meta::
+   :description: The .nodlim controls the maximum number of nodes created during the Branch and Bound process. See its datatype, dimension and how to use it in your model.
+   :keywords: nodlim, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

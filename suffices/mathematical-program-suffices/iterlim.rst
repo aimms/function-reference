@@ -3,6 +3,10 @@
 .iterlim
 ========
 
+.. meta::
+   :description: The suffix .iterlim limits the number of iterations that can be used to solve the mathematical program. Part of the aimms Function Reference.
+   :keywords: iterlim, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

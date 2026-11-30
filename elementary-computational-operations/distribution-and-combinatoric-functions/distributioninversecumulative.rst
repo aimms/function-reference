@@ -5,6 +5,10 @@
 DistributionInverseCumulative
 =============================
 
+.. meta::
+   :description: The function DistributionInverseCumulative computes the inverse cumulative probability value of a given distribution. Part of the aimms Function Reference.
+   :keywords: DistributionInverseCumulative, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionInverseCumulative` computes the inverse
 cumulative probability value of a given distribution.
 

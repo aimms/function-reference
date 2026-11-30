@@ -1,6 +1,10 @@
 Language Related Identifiers
 ----------------------------
 
+.. meta::
+   :description: The predefined sets of aimms with language elements, such as AllIdentifierTypes, AllBasicValues and AllGMPExtensions, with links to each reference page.
+   :keywords: Language Related Identifiers, overview, Predefined Identifiers, aimms, function reference
+
 The following collection of predefined identifiers define various sets
 containing similar keywords from the AIMMS language. These sets are mostly
 used for the specification of accurate prototypes of intrinsic AIMMS functions.

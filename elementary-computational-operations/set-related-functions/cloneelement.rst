@@ -5,6 +5,10 @@
 CloneElement
 ============
 
+.. meta::
+   :description: The procedure CloneElement copies the data associated with a particular element to another element. See its syntax, arguments, return value and an example.
+   :keywords: CloneElement, aimms procedure, Set Related Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`CloneElement` copies the data associated with a
 particular element to another element.
 

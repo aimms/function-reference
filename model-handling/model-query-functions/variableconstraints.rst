@@ -5,6 +5,10 @@
 VariableConstraints
 ===================
 
+.. meta::
+   :description: The function VariableConstraints returns all the symbolic constraints that refer to one or more variables in a given set of variables.
+   :keywords: VariableConstraints, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`VariableConstraints` returns all the symbolic
 constraints that refer to one or more variables in a given set of
 variables.

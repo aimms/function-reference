@@ -5,6 +5,10 @@
 GMP::Linearization::Delete
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Linearization::Delete deletes a set of rows and columns corresponding to a linearization in a generated mathematical program.
+   :keywords: GMP::Linearization::Delete, GMP::Linearization, Delete, aimms procedure, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Linearization::Delete` deletes a set of rows and
 columns corresponding to a linearization in a generated mathematical
 program.

@@ -5,6 +5,10 @@
 GMP::SolverSession::GenerateBranchUpperBound
 ============================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::GenerateBranchUpperBound sets the upper bound change of a column in a branch during MIP branch-and-cut.
+   :keywords: GMP::SolverSession::GenerateBranchUpperBound, GMP::SolverSession, GenerateBranchUpperBound, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::GenerateBranchUpperBound` specifies
 the upper bound change of a column in a branch to be taken from the
 current node during MIP branch-and-cut.

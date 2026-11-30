@@ -5,6 +5,10 @@
 cp::EndAtEnd
 ============
 
+.. meta::
+   :description: The function cp::EndAtEnd returns 1 if activity a or b is absent, or if the end of a plus a nonnegative delay d equals the end of b; otherwise 0.
+   :keywords: cp::EndAtEnd, cp, EndAtEnd, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::EndAtEnd(a,b,d)`` returns 1 if one of the activities
 :math:`a` and :math:`b` is absent, or if the end of activity :math:`a`
 plus a nonnegative time period :math:`d` is equal to the end of activity

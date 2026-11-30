@@ -5,6 +5,10 @@
 GMP::Instance::SetMemoryLimit
 =============================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetMemoryLimit limits the amount of memory available to solve a generated mathematical program.
+   :keywords: GMP::Instance::SetMemoryLimit, GMP::Instance, SetMemoryLimit, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetMemoryLimit` limits the amount of
 memory available to solve a generated mathematical program.
 

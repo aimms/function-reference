@@ -5,6 +5,10 @@
 CurrentToTimeSlot
 =================
 
+.. meta::
+   :description: The function CurrentToTimeSlot determines the time slot in a calendar that corresponds with the current time. Part of the aimms Function Reference.
+   :keywords: CurrentToTimeSlot, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`CurrentToTimeSlot` determines the time slot in a
 calendar that corresponds with the current time.
 

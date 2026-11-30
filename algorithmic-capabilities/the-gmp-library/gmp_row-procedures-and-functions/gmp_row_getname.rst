@@ -5,6 +5,10 @@
 GMP::Row::GetName
 =================
 
+.. meta::
+   :description: The function GMP::Row::GetName returns the name of a row in the matrix of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Row::GetName, GMP::Row, GetName, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetName` returns the name of a row in the
 matrix of a generated mathematical program.
 

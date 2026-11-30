@@ -5,6 +5,10 @@
 GMP::SolverSession::GetNodeObjective
 ====================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetNodeObjective returns the objective of the subproblem at the current MIP node, from within a node callback.
+   :keywords: GMP::SolverSession::GetNodeObjective, GMP::SolverSession, GetNodeObjective, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetNodeObjective` returns the
 objective value for the subproblem at the current node during MIP
 optimization from within a node callback.

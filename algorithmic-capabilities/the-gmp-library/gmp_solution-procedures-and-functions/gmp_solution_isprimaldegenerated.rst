@@ -5,6 +5,10 @@
 GMP::Solution::IsPrimalDegenerated
 ==================================
 
+.. meta::
+   :description: The function GMP::Solution::IsPrimalDegenerated checks whether a solution of a generated LP, RMIP or QP program is primal degenerate.
+   :keywords: GMP::Solution::IsPrimalDegenerated, GMP::Solution, IsPrimalDegenerated, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::IsPrimalDegenerated` checks whether the
 solution for a generated mathematical program, with model type LP, RMIP
 or QP, is primal degenerated.

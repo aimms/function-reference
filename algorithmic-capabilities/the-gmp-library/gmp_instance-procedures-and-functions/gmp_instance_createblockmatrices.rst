@@ -5,6 +5,10 @@
 GMP::Instance::CreateBlockMatrices
 ==================================
 
+.. meta::
+   :description: The function GMP::Instance::CreateBlockMatrices splits a generated mathematical program into independent blocks that you can solve one by one.
+   :keywords: GMP::Instance::CreateBlockMatrices, GMP::Instance, CreateBlockMatrices, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The function :aimms:func:`GMP::Instance::CreateBlockMatrices` generates a set
   of generated mathematical programs that are independent block representations
   of the specified generated mathematical program. In other words, the original

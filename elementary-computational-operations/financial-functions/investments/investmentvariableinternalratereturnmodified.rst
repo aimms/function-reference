@@ -5,6 +5,10 @@
 InvestmentVariableInternalRateReturnModified
 ============================================
 
+.. meta::
+   :description: The function InvestmentVariableInternalRateReturnModified returns the modified internal rate of return of an investment with periodic cash flows.
+   :keywords: InvestmentVariableInternalRateReturnModified, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentVariableInternalRateReturnModified` returns
 the modified internal rate of return for an investment based on a series
 of periodic cash flows. It considers both the cost made for the

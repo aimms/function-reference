@@ -1,6 +1,10 @@
 Cases
 -----
 
+.. meta::
+   :description: Deprecated functions for the cases stored in a single data manager file, such as loading, saving and selecting cases, with links to each reference page.
+   :keywords: Cases, overview, Data Management via a Single Data Manager File, Deprecated, aimms, function reference
+
 .. toctree::
    :maxdepth: 1
 

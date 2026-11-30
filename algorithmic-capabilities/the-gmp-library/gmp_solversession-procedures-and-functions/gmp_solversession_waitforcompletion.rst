@@ -5,6 +5,10 @@
 GMP::SolverSession::WaitForCompletion
 =====================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::WaitForCompletion has a set of objects as its input. See its syntax, arguments, return value and an example.
+   :keywords: GMP::SolverSession::WaitForCompletion, GMP::SolverSession, WaitForCompletion, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::WaitForCompletion` has a set of
 objects as its input. The set of objects may contain solver sessions
 that are asynchronous executing and events. This procedure lets AIMMS

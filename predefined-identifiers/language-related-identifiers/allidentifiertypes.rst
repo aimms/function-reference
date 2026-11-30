@@ -5,6 +5,10 @@
 AllIdentifierTypes
 ==================
 
+.. meta::
+   :description: The predefined set AllIdentifierTypes contains the names of all possible identifier types. See its definition and how to use it in your model.
+   :keywords: AllIdentifierTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllIdentifierTypes` contains the names of all
 possible identifier types.
 

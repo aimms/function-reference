@@ -5,6 +5,10 @@
 GMP::Instance::SetCutoff
 ========================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCutoff specifies a cutoff value that is used during the solution process of the generated mathematical program.
+   :keywords: GMP::Instance::SetCutoff, GMP::Instance, SetCutoff, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCutoff` specifies a cutoff value that
 is used during the solution process of the generated mathematical
 program.

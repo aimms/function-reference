@@ -5,6 +5,10 @@
 AllDifferencingModes
 ====================
 
+.. meta::
+   :description: The predefined set AllDifferencingModes contains the collection of all possible differencing modes supported by the CaseCreateDifferenceFile function.
+   :keywords: AllDifferencingModes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDifferencingModes` contains the collection of
 all possible differencing modes supported by the :aimms:func:`CaseCreateDifferenceFile` function.
 

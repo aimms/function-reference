@@ -3,6 +3,10 @@
 .Complement
 ===========
 
+.. meta::
+   :description: The variable suffix .Complement contains the level value of the complementarity constraint after solving a complementarity problem.
+   :keywords: Complement, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

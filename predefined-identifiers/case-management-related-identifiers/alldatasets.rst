@@ -5,6 +5,10 @@
 AllDataSets
 ===========
 
+.. meta::
+   :description: The predefined set AllDataSets contains the references to all datasets stored in the data manager file currently loaded within an aimms project.
+   :keywords: AllDataSets, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDataSets` contains the references to all
 datasets stored in the data manager file currently loaded within an
 AIMMS project.

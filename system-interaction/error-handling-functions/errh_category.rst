@@ -5,6 +5,10 @@
 errh::Category
 ==============
 
+.. meta::
+   :description: The function errh::Category returns the error category to which the error belongs. See its syntax, arguments, return value and an example.
+   :keywords: errh::Category, errh, Category, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Category` returns the error category to which the
 error belongs.
 

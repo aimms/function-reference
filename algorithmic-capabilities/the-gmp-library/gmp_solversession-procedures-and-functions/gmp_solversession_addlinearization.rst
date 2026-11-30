@@ -5,6 +5,10 @@
 GMP::SolverSession::AddLinearization
 ====================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::AddLinearization adds linearization rows for a set of nonlinear constraints to a solver session, at a given solution.
+   :keywords: GMP::SolverSession::AddLinearization, GMP::SolverSession, AddLinearization, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::AddLinearization` adds a
 linearization row to a solver session with respect to a solution (column
 level values and row marginals) of a generated mathematical program for

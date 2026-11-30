@@ -5,6 +5,10 @@
 InvestmentConstantCumulativeInterestPayment
 ===========================================
 
+.. meta::
+   :description: The function InvestmentConstantCumulativeInterestPayment returns the interest paid over an interval for a loan with constant payments and rate.
+   :keywords: InvestmentConstantCumulativeInterestPayment, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantCumulativeInterestPayment` returns the
 cumulative interest payment for the specified interval for an investment
 based on periodic, constant payments and a constant interest rate. Every

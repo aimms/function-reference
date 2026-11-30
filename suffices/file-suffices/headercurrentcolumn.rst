@@ -3,6 +3,10 @@
 .HeaderCurrentColumn
 ====================
 
+.. meta::
+   :description: The .HeaderCurrentColumn contains the current column position in the header of the page. See its datatype, dimension and how to use it in your model.
+   :keywords: HeaderCurrentColumn, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 GMP::Column::GetUpperBoundRaw
 =============================
 
+.. meta::
+   :description: The procedure GMP::Column::GetUpperBoundRaw returns the upper bounds of a given set of columns in a generated mathematical program in one call.
+   :keywords: GMP::Column::GetUpperBoundRaw, GMP::Column, GetUpperBoundRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:procedure:`GMP::Column::GetUpperBoundRaw` retrieves 
 a collection of upper bound values corresponding to a given set of columns 
 in the generated mathematical program.

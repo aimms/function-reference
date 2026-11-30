@@ -5,6 +5,10 @@
 CurrentCaseFileContentType
 ==========================
 
+.. meta::
+   :description: The predefined element parameter CurrentCaseFileContentType holds the case file content type of the case file that was last loaded or saved.
+   :keywords: CurrentCaseFileContentType, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`CurrentCaseFileContentType` contains
 the references to a case file content, corresponding to the most
 recently loaded or saved case file.

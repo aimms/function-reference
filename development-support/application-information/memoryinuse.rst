@@ -5,6 +5,10 @@
 MemoryInUse
 ===========
 
+.. meta::
+   :description: With the function MemoryInUse you can obtain the current amount of memory in use as it is reported by the operating system.
+   :keywords: MemoryInUse, aimms function, Application Information, Development Support, function reference
+
 With the function :aimms:func:`MemoryInUse` you can obtain the current amount of
 memory in use as it is reported by the operating system.
 

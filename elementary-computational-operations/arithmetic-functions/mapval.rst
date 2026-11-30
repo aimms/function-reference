@@ -5,6 +5,10 @@
 MapVal
 ======
 
+.. meta::
+   :description: The function MapVal returns the number that matches the special value of an expression, such as INF, NA or UNDF, so you can test for it. See its arguments.
+   :keywords: MapVal, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     MapVal(

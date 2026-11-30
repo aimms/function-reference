@@ -5,6 +5,10 @@
 InvestmentConstantRateAll
 =========================
 
+.. meta::
+   :description: The procedure InvestmentConstantRateAll returns the interest rate(s) for an investment based on periodic, constant payments and a constant interest rate.
+   :keywords: InvestmentConstantRateAll, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`InvestmentConstantRateAll` returns the interest rate(s)
 for an investment based on periodic, constant payments and a constant
 interest rate.

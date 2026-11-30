@@ -5,6 +5,10 @@
 GMP::SolverSession::Execute
 ===========================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::Execute invokes the solution algorithm to solve the mathematical program for which it had been generated.
+   :keywords: GMP::SolverSession::Execute, GMP::SolverSession, Execute, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::Execute` invokes the solution
 algorithm to solve the mathematical program for which it had been
 generated.

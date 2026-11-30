@@ -5,6 +5,10 @@
 Permutation
 ===========
 
+.. meta::
+   :description: The function Permutation computes the number of permutations of length m in n items. See its syntax, arguments, return value and an example.
+   :keywords: Permutation, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Permutation` computes the number of permutations of
 length :math:`m` in :math:`n` items.
 

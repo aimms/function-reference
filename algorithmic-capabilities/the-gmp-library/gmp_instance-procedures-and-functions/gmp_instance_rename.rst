@@ -5,6 +5,10 @@
 GMP::Instance::Rename
 =====================
 
+.. meta::
+   :description: The procedure GMP::Instance::Rename can be used to rename a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Instance::Rename, GMP::Instance, Rename, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::Rename` can be used to rename a
 generated mathematical program.
 

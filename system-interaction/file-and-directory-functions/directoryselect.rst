@@ -5,6 +5,10 @@
 DirectorySelect
 ===============
 
+.. meta::
+   :description: With the procedure DirectorySelect you can let the user select an existing directory using Windows' standard directory selection dialog box.
+   :keywords: DirectorySelect, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`DirectorySelect` you can let the user select an
 existing directory using Windows' standard directory selection dialog
 box.

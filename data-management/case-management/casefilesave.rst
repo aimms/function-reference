@@ -5,6 +5,10 @@
 CaseFileSave
 ============
 
+.. meta::
+   :description: The function CaseFileSave saves a specific subset of identifiers to a case file. See its syntax, arguments, return value and an example.
+   :keywords: CaseFileSave, aimms procedure, Case Management, Data Management, function reference
+
 The function :aimms:func:`CaseFileSave` saves a specific subset of identifiers to
 a case file. If the file already exists, it is completely overwritten.
 

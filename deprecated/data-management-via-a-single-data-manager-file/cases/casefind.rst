@@ -5,6 +5,10 @@
 CaseFind
 ========
 
+.. meta::
+   :description: The procedure CaseFind searches the Data Management tree for a case with a specific name. See its syntax, arguments, return value and an example.
+   :keywords: CaseFind, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseFind` searches the Data Management tree for a case
 with a specific name.
 

@@ -5,6 +5,10 @@
 HistogramAddObservation
 =======================
 
+.. meta::
+   :description: The procedure HistogramAddObservation adds a new observation to a histogram that was previously created through the procedure HistogramCreate.
+   :keywords: HistogramAddObservation, aimms procedure, Histogram Functions, Elementary Computational Operations, function reference
+
 The procedure :aimms:func:`HistogramAddObservation` adds a new observation to a
 histogram that was previously created through the procedure
 :aimms:func:`HistogramCreate`.

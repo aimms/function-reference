@@ -5,6 +5,10 @@
 PageGetFocus
 ============
 
+.. meta::
+   :description: With the procedure PageGetFocus you can retrieve the name of the currently active page. See its syntax, arguments, return value and an example.
+   :keywords: PageGetFocus, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageGetFocus` you can retrieve the name of the
 currently active page.
 

@@ -5,6 +5,10 @@
 DirectoryGetSubdirectories
 ==========================
 
+.. meta::
+   :description: The procedure DirectoryGetSubdirectories creates a list of subdirectory names present in a directory. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryGetSubdirectories, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryGetSubdirectories` creates a list of
 subdirectory names present in a directory.
 

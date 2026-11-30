@@ -5,6 +5,10 @@
 InvestmentVariablePresentValue
 ==============================
 
+.. meta::
+   :description: The function InvestmentVariablePresentValue returns the net present value of an investment with periodic cash flows and a constant interest rate.
+   :keywords: InvestmentVariablePresentValue, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentVariablePresentValue` returns the net present
 value for an investment based on a series of periodic cash flows at the
 end of the periods and a constant interest rate.

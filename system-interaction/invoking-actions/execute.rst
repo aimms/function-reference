@@ -5,6 +5,10 @@
 Execute
 =======
 
+.. meta::
+   :description: The procedure Execute starts another application or command from your aimms model, and can wait for it to finish. See its syntax, arguments and return value.
+   :keywords: Execute, aimms function, Invoking Actions, System Interaction, function reference
+
 With the :aimms:func:`Execute` procedure you can start another application.
 
 .. code-block:: aimms

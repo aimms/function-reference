@@ -5,6 +5,10 @@
 CaseFileURL
 ===========
 
+.. meta::
+   :description: The string parameter CaseFileURL holds the URL, the full path name, of the case file that belongs to each element of the predefined set AllCases.
+   :keywords: CaseFileURL, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The string parameter :aimms:set:`CaseFileURL` holds the url (i.e. the full path
 name) of the file that corresponds to each element in :aimms:set:`AllCases`.
 

@@ -5,6 +5,10 @@
 ScheduleAt
 ==========
 
+.. meta::
+   :description: With the procedure ScheduleAt you schedule a specific procedure to be run at a specified moment in time. See its syntax, arguments, return value and an example.
+   :keywords: ScheduleAt, aimms procedure, Invoking Actions, System Interaction, function reference
+
 With the procedure :aimms:func:`ScheduleAt` you schedule a specific procedure to
 be run at a specified moment in time.
 

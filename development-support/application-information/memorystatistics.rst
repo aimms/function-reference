@@ -5,6 +5,10 @@
 MemoryStatistics
 ================
 
+.. meta::
+   :description: With the procedure MemoryStatistics you can obtain a report containing the statistics collected by aimms' memory manager.
+   :keywords: MemoryStatistics, aimms procedure, Application Information, Development Support, function reference
+
 With the procedure :aimms:func:`MemoryStatistics` you can obtain a report
 containing the statistics collected by AIMMS' memory manager.
 

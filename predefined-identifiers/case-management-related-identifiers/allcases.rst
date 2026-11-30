@@ -5,6 +5,10 @@
 AllCases
 ========
 
+.. meta::
+   :description: The predefined set AllCases contains the references to all cases that are currently available in the aimms project. Part of the aimms Function Reference.
+   :keywords: AllCases, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllCases` contains the references to all cases
 that are currently available in the AIMMS project.
 

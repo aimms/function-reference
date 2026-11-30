@@ -5,6 +5,10 @@
 ContinueAbort
 =============
 
+.. meta::
+   :description: The predefined set ContinueAbort defines the set of possible return statuses of solver callback procedures. See its definition and how to use it in your model.
+   :keywords: ContinueAbort, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`ContinueAbort` defines the set of possible return
 statuses of solver callback procedures.
 

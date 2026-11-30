@@ -5,6 +5,10 @@
 GMP::Column::SetDecomposition
 =============================
 
+.. meta::
+   :description: The procedure GMP::Column::SetDecomposition can be used to specify a decomposition to be used by a solver. Part of the aimms Function Reference.
+   :keywords: GMP::Column::SetDecomposition, GMP::Column, SetDecomposition, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetDecomposition` can be used to specify
 a decomposition to be used by a solver. It changes the decomposition
 value of a single column in the generated mathematical program.

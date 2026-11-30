@@ -5,6 +5,10 @@
 DialogGetElement
 ================
 
+.. meta::
+   :description: The procedure DialogGetElement displays a dialog box in which the user can select an element from a list of set elements.
+   :keywords: DialogGetElement, aimms procedure, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogGetElement` displays a dialog box in which the
 user can select an element from a list of set elements.
 

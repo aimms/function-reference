@@ -5,6 +5,10 @@
 Tan
 ===
 
+.. meta::
+   :description: The function Tan returns the tangent of a scalar numerical expression given in radians. See its syntax, arguments, return value and an example.
+   :keywords: Tan, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Tan(

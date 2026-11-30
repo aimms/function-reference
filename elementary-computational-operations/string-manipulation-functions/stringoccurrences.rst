@@ -5,6 +5,10 @@
 StringOccurrences
 =================
 
+.. meta::
+   :description: The function StringOccurrences counts the number of occurrences of a particular substring in a string. See its syntax, arguments, return value and an example.
+   :keywords: StringOccurrences, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`StringOccurrences` counts the number of occurrences of a
 particular substring in a string.
 

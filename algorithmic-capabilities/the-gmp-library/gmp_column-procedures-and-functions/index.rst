@@ -1,6 +1,10 @@
 GMP::Column Procedures and Functions
 ------------------------------------
 
+.. meta::
+   :description: The GMP::Column procedures and functions that create and manage the columns of a generated mathematical program, with a link to each reference page.
+   :keywords: GMP::Column Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for creating and
 managing matrix columns associated with a generated mathematical program
 instance:

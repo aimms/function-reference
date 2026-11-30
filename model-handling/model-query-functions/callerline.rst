@@ -5,6 +5,10 @@
 CallerLine
 ==========
 
+.. meta::
+   :description: The function CallerLine returns the line of a node that is on the current execution stack. See its syntax, arguments, return value and an example.
+   :keywords: CallerLine, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`CallerLine` returns the line of a node that is on the
 current execution stack.
 

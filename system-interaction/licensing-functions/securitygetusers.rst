@@ -5,6 +5,10 @@
 SecurityGetUsers
 ================
 
+.. meta::
+   :description: With the procedure SecurityGetUsers you can fill a set with user names from the user database that is linked to the project.
+   :keywords: SecurityGetUsers, aimms procedure, Licensing Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`SecurityGetUsers` you can fill a set with user
 names from the user database that is linked to the project. You can
 filter which users are included in the set based upon their group or

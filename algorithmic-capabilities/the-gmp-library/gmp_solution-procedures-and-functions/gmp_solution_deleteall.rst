@@ -5,6 +5,10 @@
 GMP::Solution::DeleteAll
 ========================
 
+.. meta::
+   :description: The procedure GMP::Solution::DeleteAll empties the solution repository of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Solution::DeleteAll, GMP::Solution, DeleteAll, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::DeleteAll` empties the solution
 repository of a generated mathematical program.
 

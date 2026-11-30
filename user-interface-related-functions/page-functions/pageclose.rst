@@ -5,6 +5,10 @@
 PageClose
 =========
 
+.. meta::
+   :description: With the procedure PageClose you can close a page that is currently open. See its syntax, arguments, return value and an example.
+   :keywords: PageClose, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageClose` you can close a page that is currently
 open.
 

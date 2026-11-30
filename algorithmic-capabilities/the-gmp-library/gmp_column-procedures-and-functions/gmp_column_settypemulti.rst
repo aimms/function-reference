@@ -5,6 +5,10 @@
 GMP::Column::SetTypeMulti
 =========================
 
+.. meta::
+   :description: The procedure GMP::Column::SetTypeMulti changes the types of a group of columns, belonging to a variable, in a generated mathematical program.
+   :keywords: GMP::Column::SetTypeMulti, GMP::Column, SetTypeMulti, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetTypeMulti` changes the types of a
 group of columns, belonging to a variable, in a generated mathematical program.
 

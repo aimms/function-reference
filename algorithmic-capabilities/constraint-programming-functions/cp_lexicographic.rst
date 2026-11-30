@@ -5,6 +5,10 @@
 cp::Lexicographic
 =================
 
+.. meta::
+   :description: The function cp::Lexicographic ensures that the data of one expression comes lexicographically, in set order, before that of another expression.
+   :keywords: cp::Lexicographic, cp, Lexicographic, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::Lexicographic` ensures that the data of one
 expression comes lexicographically (i.e. according to the set order)
 before another expression. This function is often used to reduce

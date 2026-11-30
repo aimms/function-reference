@@ -1,6 +1,10 @@
 Mathematical Program Suffices
 =============================
 
+.. meta::
+   :description: The suffixes of aimms mathematical programs, such as .Iterations, .BestBound and the callback suffixes, with a link to the reference page of each one.
+   :keywords: Mathematical Program Suffices, overview, Suffices, aimms, function reference
+
 AIMMS mathematical programs support the following four collections of
 suffices. The first group of suffices steers the solution process. These
 suffices are specified in the model before the solve statement and are

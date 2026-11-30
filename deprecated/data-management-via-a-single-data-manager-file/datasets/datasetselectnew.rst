@@ -5,6 +5,10 @@
 DatasetSelectNew
 ================
 
+.. meta::
+   :description: The procedure DatasetSelectNew shows a dialog box in which the user can select a new dataset for a given data category. Part of the aimms Function Reference.
+   :keywords: DatasetSelectNew, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSelectNew` shows a dialog box in which the user
 can select a new dataset for a given data category.
 

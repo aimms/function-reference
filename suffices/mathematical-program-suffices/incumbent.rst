@@ -3,6 +3,10 @@
 .Incumbent
 ==========
 
+.. meta::
+   :description: The suffix .Incumbent contains the current best solution during the solution process of MIP, MIQP and MIQCP problems. Part of the aimms Function Reference.
+   :keywords: Incumbent, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

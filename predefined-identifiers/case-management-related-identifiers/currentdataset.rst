@@ -5,6 +5,10 @@
 CurrentDataSet
 ==============
 
+.. meta::
+   :description: The predefined element parameter CurrentDataSet contains a reference to the current actively loaded dataset(s) within an aimms project.
+   :keywords: CurrentDataSet, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`CurrentDataSet` contains a reference
 to the current actively loaded dataset(s) within an AIMMS project.
 

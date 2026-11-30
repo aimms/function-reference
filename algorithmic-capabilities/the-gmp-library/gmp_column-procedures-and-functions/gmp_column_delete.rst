@@ -5,6 +5,10 @@
 GMP::Column::Delete
 ===================
 
+.. meta::
+   :description: The procedure GMP::Column::Delete marks a column in a generated mathematical program as deleted. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Column::Delete, GMP::Column, Delete, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::Delete` marks a column in a
 generated mathematical program as deleted.
 

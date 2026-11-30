@@ -5,6 +5,10 @@
 TestDataSource
 ==============
 
+.. meta::
+   :description: With the procedure TestDataSource you can test for the presence of a data source on a host computer, before reading or writing to it.
+   :keywords: TestDataSource, aimms procedure, Database Functions, Data Management, function reference
+
 With the procedure :aimms:func:`TestDataSource` you can test for the presence of a
 data source on a host computer, before reading or writing to it. If you
 try to read or write to a non-existing data source, AIMMS will generate

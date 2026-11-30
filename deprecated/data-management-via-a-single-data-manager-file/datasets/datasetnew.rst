@@ -5,6 +5,10 @@
 DatasetNew
 ==========
 
+.. meta::
+   :description: The procedure DatasetNew starts a new unnamed dataset for a specific data category. See its syntax, arguments, return value and an example.
+   :keywords: DatasetNew, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetNew` starts a new unnamed dataset for a specific
 data category. The procedure is similar to the command **Dataset New**
 from the **Data** menu. The procedure does not change any of the current

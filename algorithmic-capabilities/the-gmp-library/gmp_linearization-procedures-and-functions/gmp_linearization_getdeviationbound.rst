@@ -5,6 +5,10 @@
 GMP::Linearization::GetDeviationBound
 =====================================
 
+.. meta::
+   :description: The function GMP::Linearization::GetDeviationBound returns the deviation bound of a linearization of a row in a generated mathematical program.
+   :keywords: GMP::Linearization::GetDeviationBound, GMP::Linearization, GetDeviationBound, aimms function, GMP::Linearization Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Linearization::GetDeviationBound` returns the
 deviation bound of a linearization of a row in a generated mathematical
 program. The lower bound of the extra column generated for the

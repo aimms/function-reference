@@ -5,6 +5,10 @@
 Binomial
 ========
 
+.. meta::
+   :description: The function Binomial draws a random value from a binomial distribution. See its syntax, arguments, return value and an example.
+   :keywords: Binomial, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Binomial` draws a random value from a binomial
 distribution.
 

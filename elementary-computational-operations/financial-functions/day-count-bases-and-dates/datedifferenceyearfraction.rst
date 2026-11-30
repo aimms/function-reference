@@ -5,6 +5,10 @@
 DateDifferenceYearFraction
 ==========================
 
+.. meta::
+   :description: The function DateDifferenceYearFraction calculates the year fraction between two dates based on the specified day count basis.
+   :keywords: DateDifferenceYearFraction, aimms function, Day Count Bases and Dates, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DateDifferenceYearFraction` calculates the year fraction
 between two dates based on the specified day count basis.
 

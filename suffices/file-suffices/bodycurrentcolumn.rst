@@ -3,6 +3,10 @@
 .BodyCurrentColumn
 ==================
 
+.. meta::
+   :description: The .BodyCurrentColumn contains the current column position in the file. See its datatype, dimension and how to use it in your model.
+   :keywords: BodyCurrentColumn, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

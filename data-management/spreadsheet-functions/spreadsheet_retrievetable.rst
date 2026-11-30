@@ -12,6 +12,10 @@
 Spreadsheet::RetrieveTable
 ==========================
 
+.. meta::
+   :description: The procedure Spreadsheet::RetrieveTable reads tabular data from the specified Excel or OpenOffice Calc workbook. Part of the aimms Function Reference.
+   :keywords: Spreadsheet::RetrieveTable, Spreadsheet, RetrieveTable, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::RetrieveTable` reads tabular data from the
 specified Excel or OpenOffice Calc workbook.
 

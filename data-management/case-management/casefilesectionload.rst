@@ -5,6 +5,10 @@
 CaseFileSectionLoad
 ===================
 
+.. meta::
+   :description: With the function CaseFileSectionLoad, you can load the data of a user section in an existing case file into memory. Part of the aimms Function Reference.
+   :keywords: CaseFileSectionLoad, aimms procedure, Case Management, Data Management, function reference
+
 With the function :aimms:func:`CaseFileSectionLoad`, you can load the data of a
 user section in an existing case file into memory. All identifiers
 stored in the case file section will replace the corresponding data of

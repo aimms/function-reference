@@ -5,6 +5,10 @@
 GeoFindCoordinates
 ==================
 
+.. meta::
+   :description: The procedure GeoFindCoordinates can be used to find the latitude/longitude coordinates for a given address. Part of the aimms Function Reference.
+   :keywords: GeoFindCoordinates, aimms procedure, Environment Functions, System Interaction, function reference
+
 The procedure :aimms:func:`GeoFindCoordinates` can be used to find the
 latitude/longitude coordinates for a given address. The procedure uses
 the free `OpenStreetMap <http://www.openstreetmap.org>`__ (OSM)

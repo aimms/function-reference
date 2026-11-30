@@ -5,6 +5,10 @@
 CurrentAuthorizationLevel
 =========================
 
+.. meta::
+   :description: The predefined element parameter CurrentAuthorizationLevel refers to the authorization level assigned to the user currently logged on to an aimms project.
+   :keywords: CurrentAuthorizationLevel, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined element parameter :aimms:set:`CurrentAuthorizationLevel` refers to
 the authorization level assigned to the user currently logged on to an
 AIMMS project.

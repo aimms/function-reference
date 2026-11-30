@@ -5,6 +5,10 @@
 ElementRange
 ============
 
+.. meta::
+   :description: The function ElementRange creates a set of elements built from a prefix, a postfix and a sequential number, such as p01 to p12. See its arguments.
+   :keywords: ElementRange, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`ElementRange` you can create a set with elements in
 which each element can be constructed using a prefix string, a postfix
 string, and a a sequential number.

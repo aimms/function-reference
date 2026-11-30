@@ -5,6 +5,10 @@
 AllCaseTypes
 ============
 
+.. meta::
+   :description: The predefined set AllCaseTypes contains the names of all case types declared within an aimms project. See its definition and how to use it in your model.
+   :keywords: AllCaseTypes, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllCaseTypes` contains the names of all case types
 declared within an AIMMS project.
 

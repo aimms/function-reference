@@ -5,6 +5,10 @@
 ShowHelpTopic
 =============
 
+.. meta::
+   :description: With the procedure ShowHelpTopic you can jump to a specific help topic in a help file. See its syntax, arguments, return value and an example.
+   :keywords: ShowHelpTopic, aimms function, Application Information, Development Support, function reference
+
 With the procedure :aimms:func:`ShowHelpTopic` you can jump to a specific help
 topic in a help file.
 

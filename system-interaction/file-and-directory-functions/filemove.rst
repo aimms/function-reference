@@ -5,6 +5,10 @@
 FileMove
 ========
 
+.. meta::
+   :description: The procedure FileMove moves one or more files to either a new name (a rename) or to another directory. See its syntax, arguments, return value and an example.
+   :keywords: FileMove, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileMove` moves one or more files to either a new name
 (a rename) or to another directory.
 

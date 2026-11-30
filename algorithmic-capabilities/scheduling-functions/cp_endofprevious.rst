@@ -5,6 +5,10 @@
 cp::EndOfPrevious
 =================
 
+.. meta::
+   :description: The function cp::EndOfPrevious refers to the end of the previous activity in a sequence of activities. See its syntax, arguments, return value and an example.
+   :keywords: cp::EndOfPrevious, cp, EndOfPrevious, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::EndOfPrevious` refers to the end of the previous
 activity in a sequence of activities. For a resource :math:`r`, an
 activity :math:`a`, timeslots :math:`f` and :math:`d`, the function

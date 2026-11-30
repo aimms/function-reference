@@ -5,6 +5,10 @@
 GMP::SolverSession::GetSolver
 =============================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetSolver returns the solver belonging to a solver session. See its syntax, arguments, return value and an example.
+   :keywords: GMP::SolverSession::GetSolver, GMP::SolverSession, GetSolver, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetSolver` returns the solver
 belonging to a solver session.
 

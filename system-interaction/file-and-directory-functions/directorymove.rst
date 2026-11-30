@@ -5,6 +5,10 @@
 DirectoryMove
 =============
 
+.. meta::
+   :description: The procedure DirectoryMove moves one or more directories to either a new name (a rename) or to another directory. Part of the aimms Function Reference.
+   :keywords: DirectoryMove, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryMove` moves one or more directories to either
 a new name (a rename) or to another directory.
 

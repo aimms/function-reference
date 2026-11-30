@@ -5,6 +5,10 @@
 GMP::Instance::GetOptionValue
 =============================
 
+.. meta::
+   :description: The function GMP::Instance::GetOptionValue returns the current value of a solver option for a generated mathematical program, including some general options.
+   :keywords: GMP::Instance::GetOptionValue, GMP::Instance, GetOptionValue, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The function :aimms:func:`GMP::Instance::GetOptionValue` returns the value of a
   solver specific option corresponding to a generated mathematical
   program as set with the procedure :aimms:func:`GMP::Instance::SetOptionValue`.

@@ -5,6 +5,10 @@
 GMP::Solution::GetPenalizedObjective
 ====================================
 
+.. meta::
+   :description: The function GMP::Solution::GetPenalizedObjective computes the penalized objective from the column levels of one solution and shadow prices of another.
+   :keywords: GMP::Solution::GetPenalizedObjective, GMP::Solution, GetPenalizedObjective, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetPenalizedObjective` calculates the
 penalized objective for a generated mathematical program by using the
 level values of the columns in a first solution and the shadow prices in

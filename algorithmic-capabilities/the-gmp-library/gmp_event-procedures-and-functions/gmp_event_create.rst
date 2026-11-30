@@ -5,6 +5,10 @@
 GMP::Event::Create
 ==================
 
+.. meta::
+   :description: The function GMP::Event::Create creates a new event, which you can use to wait for asynchronous solver sessions. See its syntax, arguments and return value.
+   :keywords: GMP::Event::Create, GMP::Event, Create, aimms function, GMP::Event Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Event::Create` creates a new event.
 
 .. code-block:: aimms

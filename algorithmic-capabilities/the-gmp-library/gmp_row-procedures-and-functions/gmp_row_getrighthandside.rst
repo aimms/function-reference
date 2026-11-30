@@ -5,6 +5,10 @@
 GMP::Row::GetRightHandSide
 ==========================
 
+.. meta::
+   :description: The function GMP::Row::GetRightHandSide returns the right-hand-side value of a row as present in the generated mathematical program.
+   :keywords: GMP::Row::GetRightHandSide, GMP::Row, GetRightHandSide, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetRightHandSide` returns the right-hand-side
 value of a row as present in the generated mathematical program.
 

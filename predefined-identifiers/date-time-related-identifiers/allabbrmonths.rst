@@ -5,6 +5,10 @@
 AllAbbrMonths
 =============
 
+.. meta::
+   :description: The predefined set AllAbbrMonths contains the abbreviated English names of all months. See its definition and how to use it in your model.
+   :keywords: AllAbbrMonths, predefined identifier, Date-Time Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllAbbrMonths` contains the abbreviated English
 names of all months.
 

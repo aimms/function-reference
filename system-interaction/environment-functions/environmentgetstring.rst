@@ -5,6 +5,10 @@
 EnvironmentGetString
 ====================
 
+.. meta::
+   :description: The procedure EnvironmentGetString returns the value of an environment setting as a string, set by the process that started aimms or by aimms itself.
+   :keywords: EnvironmentGetString, aimms procedure, Environment Functions, System Interaction, function reference
+
 With the procedure :aimms:func:`EnvironmentGetString` you can obtain the string
 representation of an environment setting, either set by the process
 calling AIMMS or by AIMMS itself.

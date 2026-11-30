@@ -5,6 +5,10 @@
 AllGMPExtensions
 ================
 
+.. meta::
+   :description: The predefined set AllGMPExtensions contains the collection of all possible extensions in the GMP library of aimms. Part of the aimms Function Reference.
+   :keywords: AllGMPExtensions, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllGMPExtensions` contains the collection of all
 possible extensions in the GMP library of AIMMS.
 

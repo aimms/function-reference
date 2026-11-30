@@ -5,6 +5,10 @@
 Cosh
 ====
 
+.. meta::
+   :description: The function Cosh returns the hyperbolic cosine of a scalar numerical expression in aimms. See its syntax, arguments, return value and an example.
+   :keywords: Cosh, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Cosh(

@@ -5,6 +5,10 @@
 SQLNumberOfTables
 =================
 
+.. meta::
+   :description: With the function SQLNumberOfTables you can determine the number of tables in a datasource. See its syntax, arguments, return value and an example.
+   :keywords: SQLNumberOfTables, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLNumberOfTables` you can determine the number of
 tables in a datasource.
 

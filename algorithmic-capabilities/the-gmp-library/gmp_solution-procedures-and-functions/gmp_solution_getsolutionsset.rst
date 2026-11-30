@@ -5,6 +5,10 @@
 GMP::Solution::GetSolutionsSet
 ==============================
 
+.. meta::
+   :description: The function GMP::Solution::GetSolutionsSet returns the set of non-empty solutions in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::GetSolutionsSet, GMP::Solution, GetSolutionsSet, aimms function, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Solution::GetSolutionsSet` returns the set of
 non-empty solutions in the solution repository of a generated
 mathematical program.

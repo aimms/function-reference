@@ -5,6 +5,10 @@
 FindReplaceStrings
 ==================
 
+.. meta::
+   :description: The function FindReplaceStrings returns a string in which every occurrence of a substring is replaced by another string. See its syntax and arguments.
+   :keywords: FindReplaceStrings, aimms function, String Manipulation Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`FindReplaceStrings` constructs a string by searching for
 every occurrence of a substring (a key) within a search string and
 replaces it with another string. It returns the constructed string.

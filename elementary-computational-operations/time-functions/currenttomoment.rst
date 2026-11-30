@@ -5,6 +5,10 @@
 CurrentToMoment
 ===============
 
+.. meta::
+   :description: The function CurrentToMoment converts the current time to the elapsed time with respect to a specific reference date. Part of the aimms Function Reference.
+   :keywords: CurrentToMoment, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`CurrentToMoment` converts the current time to the
 elapsed time with respect to a specific reference date.
 

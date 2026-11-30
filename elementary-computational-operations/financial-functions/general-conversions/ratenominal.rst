@@ -5,6 +5,10 @@
 RateNominal
 ===========
 
+.. meta::
+   :description: The function RateNominal returns the nominal annual interest rate from an effective annual rate and the number of compounding periods per year.
+   :keywords: RateNominal, aimms function, General Conversions, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`RateNominal` returns the nominal annual interest rate,
 expressed as a fraction, on the basis of an effective annual interest
 rate plus the number of compounding periods per year.

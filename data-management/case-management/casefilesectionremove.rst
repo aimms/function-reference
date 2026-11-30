@@ -5,6 +5,10 @@
 CaseFileSectionRemove
 =====================
 
+.. meta::
+   :description: The function CaseFileSectionRemove can remove a user section from a specified existing case file. See its syntax, arguments, return value and an example.
+   :keywords: CaseFileSectionRemove, aimms function, Case Management, Data Management, function reference
+
 The function :aimms:func:`CaseFileSectionRemove` can remove a user section from a
 specified existing case file.
 

@@ -3,6 +3,10 @@
 .Iterations
 ===========
 
+.. meta::
+   :description: The mathematical program suffix .Iterations contains the number of iterations executed by the solver. Part of the aimms Function Reference.
+   :keywords: Iterations, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

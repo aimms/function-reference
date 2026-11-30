@@ -5,6 +5,10 @@
 GMP::Row::GetIndicatorCondition
 ===============================
 
+.. meta::
+   :description: The function GMP::Row::GetIndicatorCondition returns the indicator condition of a row in a generated mathematical program.
+   :keywords: GMP::Row::GetIndicatorCondition, GMP::Row, GetIndicatorCondition, aimms function, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Row::GetIndicatorCondition` returns the indicator
 condition of a row in a generated mathematical program.
 

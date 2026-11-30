@@ -5,6 +5,10 @@
 GMP::Instance::Copy
 ===================
 
+.. meta::
+   :description: The function GMP::Instance::Copy creates a copy of a generated mathematical program and an associated new element in the set AllGeneratedMathematicalPrograms.
+   :keywords: GMP::Instance::Copy, GMP::Instance, Copy, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::Copy` creates a copy of a generated
 mathematical program and an associated new element in the set :aimms:set:`AllGeneratedMathematicalPrograms`.
 

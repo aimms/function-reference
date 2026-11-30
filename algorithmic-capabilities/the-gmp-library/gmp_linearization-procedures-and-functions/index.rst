@@ -1,6 +1,10 @@
 GMP::Linearization Procedures and Functions
 -------------------------------------------
 
+.. meta::
+   :description: The GMP::Linearization procedures and functions that create and manage linearizations of nonlinear constraints, with a link to each reference page.
+   :keywords: GMP::Linearization Procedures and Functions, overview, The GMP Library, Algorithmic Capabilities, aimms, function reference
+
 AIMMS supports the following procedures and functions for creating and
 managing linearizations associated with a generated mathematical program
 instance:

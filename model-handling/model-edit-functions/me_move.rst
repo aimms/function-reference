@@ -5,6 +5,10 @@
 me::Move
 ========
 
+.. meta::
+   :description: The procedure me::Move moves a runtime identifier to another place in the model tree of a runtime library. See its syntax, arguments and return value.
+   :keywords: me::Move, me, Move, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::Move` renames a runtime identifier. In addition,
 when the move changes the namespace of the runtime identifier all text
 within the runtime library referencing that runtime identifier will be

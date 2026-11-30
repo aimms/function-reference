@@ -5,6 +5,10 @@
 GMP::Instance::Delete
 =====================
 
+.. meta::
+   :description: The procedure GMP::Instance::Delete deletes a generated mathematical program from the set AllGeneratedMathematicalPrograms.
+   :keywords: GMP::Instance::Delete, GMP::Instance, Delete, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::Delete` deletes a generated mathematical
 program from the set :aimms:set:`AllGeneratedMathematicalPrograms`.
 

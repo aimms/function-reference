@@ -5,6 +5,10 @@
 Poisson
 =======
 
+.. meta::
+   :description: The function Poisson draws a random value from a Poisson distribution. See its syntax, arguments, return value and an example.
+   :keywords: Poisson, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Poisson` draws a random value from a Poisson
 distribution.
 

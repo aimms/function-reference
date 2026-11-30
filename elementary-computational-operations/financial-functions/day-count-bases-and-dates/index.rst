@@ -3,6 +3,10 @@
 Day Count Bases and Dates
 =========================
 
+.. meta::
+   :description: How aimms financial functions count days between dates: the day count bases and the date arguments that many financial functions require.
+   :keywords: Day Count Bases and Dates, overview, Financial Functions, Elementary Computational Operations, aimms, function reference
+
 .. _FF.date:
 
 Many financial functions require date arguments, and depend on

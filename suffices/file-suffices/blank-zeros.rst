@@ -3,6 +3,10 @@
 .blank_zeros
 ============
 
+.. meta::
+   :description: The suffix .blank_zeros controls whether or not numbers (almost) equal to 0.0 should be printed as blanks or as 0.0's according to the current format.
+   :keywords: blank_zeros, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

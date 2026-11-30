@@ -5,6 +5,10 @@
 me::AllowedAttribute
 ====================
 
+.. meta::
+   :description: The function me::AllowedAttribute returns 1 if the attribute is allowed for the runtime id. See its syntax, arguments, return value and an example.
+   :keywords: me::AllowedAttribute, me, AllowedAttribute, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::AllowedAttribute` returns 1 if the attribute is
 allowed for the runtime id.
 

@@ -5,6 +5,10 @@
 errh::Multiplicity
 ==================
 
+.. meta::
+   :description: The function errh::Multiplicity returns the number of occurrences of this error. See its syntax, arguments, return value and an example.
+   :keywords: errh::Multiplicity, errh, Multiplicity, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::Multiplicity` returns the number of occurrences of
 this error.
 

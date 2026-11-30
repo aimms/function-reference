@@ -12,6 +12,10 @@
 Spreadsheet::CopyRange
 ======================
 
+.. meta::
+   :description: The procedure Spreadsheet::CopyRange copies the contents of a complete Excel or OpenOffice Calc range to another Excel/Calc range.
+   :keywords: Spreadsheet::CopyRange, Spreadsheet, CopyRange, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 .. warning::
 
   :doc:`index` are :doc:`deprecated <deprecation-table>`. One may use the :doc:`Articles/85/85-using-axll-library` or the :doc:`dataexchange/index`.

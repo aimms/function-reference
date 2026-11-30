@@ -5,6 +5,10 @@
 TreasuryBillBondEquivalent
 ==========================
 
+.. meta::
+   :description: The function TreasuryBillBondEquivalent returns the bond equivalent yield of a treasury bill. See its syntax, arguments, return value and an example.
+   :keywords: TreasuryBillBondEquivalent, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TreasuryBillBondEquivalent` returns the bond equivalent
 yield of a treasury bill. A Treasury bill is a discounted security with
 less than one year from settlement until maturity, the number of days in

@@ -5,6 +5,10 @@
 CaseMerge
 =========
 
+.. meta::
+   :description: The procedure CaseMerge merges the data of an existing case with the current data. See its syntax, arguments, return value and an example.
+   :keywords: CaseMerge, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseMerge` merges the data of an existing case with the
 current data. You can use it to merge either a case that is passed as
 argument to the procedure, or a case that the user can select via a

@@ -5,6 +5,10 @@
 SQLNumberOfDrivers
 ==================
 
+.. meta::
+   :description: With the function SQLNumberOfDrivers you can determine the number of installed ODBC drivers on your system. Part of the aimms Function Reference.
+   :keywords: SQLNumberOfDrivers, aimms function, Database Functions, Data Management, function reference
+
 With the function :aimms:func:`SQLNumberOfDrivers` you can determine the number of
 installed ODBC drivers on your system.
 

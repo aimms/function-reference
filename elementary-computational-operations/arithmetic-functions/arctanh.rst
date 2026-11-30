@@ -5,6 +5,10 @@
 ArcTanh
 =======
 
+.. meta::
+   :description: The function ArcTanh returns the inverse hyperbolic tangent of a scalar numerical expression in the range (-1,1). See its syntax, arguments and return value.
+   :keywords: ArcTanh, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     ArcTanh(

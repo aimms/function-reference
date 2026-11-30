@@ -5,6 +5,10 @@
 IdentifierDimension
 ===================
 
+.. meta::
+   :description: The function IdentifierDimension returns the data dimension of identifierName. See its syntax, arguments, return value and an example.
+   :keywords: IdentifierDimension, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierDimension` returns the data dimension of
 ``identifierName``.
 

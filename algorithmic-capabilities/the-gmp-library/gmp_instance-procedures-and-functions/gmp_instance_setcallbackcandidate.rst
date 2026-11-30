@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackCandidate
 ===================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackCandidate installs a callback that is called every time the MIP solver finds a candidate incumbent solution.
+   :keywords: GMP::Instance::SetCallbackCandidate, GMP::Instance, SetCallbackCandidate, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackCandidate` installs a
 callback procedure that is called every time an incumbent solution is
 found during the solution process of a MIP model. By using the procedure

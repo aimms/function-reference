@@ -5,6 +5,10 @@
 cp::AllDifferent
 ================
 
+.. meta::
+   :description: The function cp::AllDifferent forces a slice of an indexed variable or expression to take all different values, or checks whether its values are all different.
+   :keywords: cp::AllDifferent, cp, AllDifferent, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 This function enforces (a slice of) an indexed variable or expression to
 be *assigned* all different values, or to *determine* whether (a slice
 of) an indexed identifier or expression contains all different values.

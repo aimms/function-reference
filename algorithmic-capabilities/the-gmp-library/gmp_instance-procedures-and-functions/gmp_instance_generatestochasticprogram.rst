@@ -5,6 +5,10 @@
 GMP::Instance::GenerateStochasticProgram
 ========================================
 
+.. meta::
+   :description: The function GMP::Instance::GenerateStochasticProgram generates the deterministic equivalent of a stochastic mathematical program.
+   :keywords: GMP::Instance::GenerateStochasticProgram, GMP::Instance, GenerateStochasticProgram, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GenerateStochasticProgram` generates the
 deterministic equivalent of a stochastic mathematical program.
 

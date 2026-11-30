@@ -3,6 +3,10 @@
 .PageWidth
 ==========
 
+.. meta::
+   :description: The file suffix .PageWidth controls the maximum number of characters per line. See its datatype, dimension and how to use it in your model.
+   :keywords: PageWidth, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

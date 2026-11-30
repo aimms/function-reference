@@ -5,6 +5,10 @@
 GMP::Instance::GetAttributeValue
 ================================
 
+.. meta::
+   :description: The function GMP::Instance::GetAttributeValue can be used to get the value of certain solver attributes, related to solving a generated mathematical program.
+   :keywords: GMP::Instance::GetAttributeValue, GMP::Instance, GetAttributeValue, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetAttributeValue` can be used to get the value
 of certain solver attributes, related to solving a generated mathematical program.
 

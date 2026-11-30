@@ -5,6 +5,10 @@
 errh::CreationTime
 ==================
 
+.. meta::
+   :description: The function errh::CreationTime returns the creation time of the error. See its syntax, arguments, return value and an example.
+   :keywords: errh::CreationTime, errh, CreationTime, aimms function, Error Handling Functions, System Interaction, function reference
+
 The function :aimms:func:`errh::CreationTime` returns the creation time of the
 error.
 

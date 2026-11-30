@@ -5,6 +5,10 @@
 GMP::Column::SetAsMultiObjective
 ================================
 
+.. meta::
+   :description: The procedure GMP::Column::SetAsMultiObjective marks a column as one of the objectives for lexicographic (hierarchical) multi-objective optimization.
+   :keywords: GMP::Column::SetAsMultiObjective, GMP::Column, SetAsMultiObjective, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Column::SetAsMultiObjective` sets a column as one
   of the multi-objectives of a generated mathematical program, thereby
   creating a multi-objective optimization problem.

@@ -3,6 +3,10 @@
 .GenTime
 ========
 
+.. meta::
+   :description: The mathematical program suffix .GenTime contains the time required to generate the mathematical program. Part of the aimms Function Reference.
+   :keywords: GenTime, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

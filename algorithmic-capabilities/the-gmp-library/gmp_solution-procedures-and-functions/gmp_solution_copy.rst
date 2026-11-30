@@ -5,6 +5,10 @@
 GMP::Solution::Copy
 ===================
 
+.. meta::
+   :description: The procedure GMP::Solution::Copy copies one solution to another solution in the solution repository of a generated mathematical program.
+   :keywords: GMP::Solution::Copy, GMP::Solution, Copy, aimms procedure, GMP::Solution Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Solution::Copy` copies one solution to another
 solution in the solution repository of a generated mathematical program.
 

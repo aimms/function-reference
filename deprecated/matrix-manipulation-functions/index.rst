@@ -3,6 +3,10 @@
 Matrix Manipulation Procedures
 ==============================
 
+.. meta::
+   :description: The matrix manipulation procedures, deprecated since aimms 3.5 and replaced by the GMP library, with a link to the reference page of each procedure.
+   :keywords: Matrix Manipulation Procedures, overview, Deprecated, aimms, function reference
+
 The matrix manipulation procedures have been deprecated since AIMMS version 3.5,
 and have been removed in AIMMS version 4.96.
 New projects should use the GMP library instead. Please

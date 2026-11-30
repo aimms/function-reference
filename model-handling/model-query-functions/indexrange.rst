@@ -5,6 +5,10 @@
 IndexRange
 ==========
 
+.. meta::
+   :description: The function IndexRange returns the range of an index as an element in AllIdentifiers. See its syntax, arguments, return value and an example.
+   :keywords: IndexRange, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IndexRange` returns the range of an index as an element
 in :aimms:set:`AllIdentifiers`.
 

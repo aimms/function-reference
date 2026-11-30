@@ -5,6 +5,10 @@
 InvestmentSingleFutureValue
 ===========================
 
+.. meta::
+   :description: The function InvestmentSingleFutureValue returns the future value of a single payment made today, given periodic interest rates over the periods.
+   :keywords: InvestmentSingleFutureValue, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentSingleFutureValue` returns the future value,
 the cash balance, of a payment made at this moment, present value, with
 periodic interest rates.

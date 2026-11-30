@@ -5,6 +5,10 @@
 GMP::Instance::DeleteLimitBinaryDeviationRow
 ============================================
 
+.. meta::
+   :description: The procedure GMP::Instance::DeleteLimitBinaryDeviationRow deletes the row added by GMP::Instance::AddLimitBinaryDeviationRow from a generated program.
+   :keywords: GMP::Instance::DeleteLimitBinaryDeviationRow, GMP::Instance, DeleteLimitBinaryDeviationRow, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::DeleteIntegerEliminationRows` deletes a
 row from a GMP that was added using the procedure
 :aimms:func:`GMP::Instance::AddLimitBinaryDeviationRow`.

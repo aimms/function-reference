@@ -5,6 +5,10 @@
 SecurityDiscountedRedemption
 ============================
 
+.. meta::
+   :description: The function SecurityDiscountedRedemption returns the repayment at maturity date of a discounted security. Part of the aimms Function Reference.
+   :keywords: SecurityDiscountedRedemption, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityDiscountedRedemption` returns the repayment at
 maturity date of a discounted security.
 

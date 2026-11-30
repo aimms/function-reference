@@ -5,6 +5,10 @@
 GMP::Column::GetLowerBound
 ==========================
 
+.. meta::
+   :description: The function GMP::Column::GetLowerBound returns the lower bound of a column in the generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Column::GetLowerBound, GMP::Column, GetLowerBound, aimms function, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Column::GetLowerBound` returns the lower bound of a
 column in the generated mathematical program.
 

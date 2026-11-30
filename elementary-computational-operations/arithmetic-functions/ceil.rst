@@ -5,6 +5,10 @@
 Ceil
 ====
 
+.. meta::
+   :description: The function Ceil rounds a scalar numerical expression up to the nearest integer, its ceiling. See its syntax, arguments, return value and an example.
+   :keywords: Ceil, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Ceil(

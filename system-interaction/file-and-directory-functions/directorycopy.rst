@@ -5,6 +5,10 @@
 DirectoryCopy
 =============
 
+.. meta::
+   :description: The procedure DirectoryCopy copies one or more directories to a new or other directory. See its syntax, arguments, return value and an example.
+   :keywords: DirectoryCopy, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`DirectoryCopy` copies one or more directories to a new
 or other directory.
 

@@ -5,6 +5,10 @@
 GMP::ProgressWindow::DisplayProgramStatus
 =========================================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::DisplayProgramStatus writes the program status (or model status) to the Progress Window.
+   :keywords: GMP::ProgressWindow::DisplayProgramStatus, GMP::ProgressWindow, DisplayProgramStatus, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::DisplayProgramStatus` writes the
 program status (or model status) to the Progress Window.
 

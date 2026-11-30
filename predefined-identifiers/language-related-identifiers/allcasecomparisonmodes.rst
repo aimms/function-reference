@@ -5,6 +5,10 @@
 AllCaseComparisonModes
 ======================
 
+.. meta::
+   :description: The predefined set AllCaseComparisonModes contains the collection of all possible modes supported by the CaseCompareIdentifier function.
+   :keywords: AllCaseComparisonModes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllCaseComparisonModes` contains the collection of
 all possible modes supported by the :aimms:func:`CaseCompareIdentifier` function.
 

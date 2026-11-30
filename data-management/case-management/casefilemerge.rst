@@ -5,6 +5,10 @@
 CaseFileMerge
 =============
 
+.. meta::
+   :description: With the function CaseFileMerge, you can merge the data of an existing case file with the current data in memory. Part of the aimms Function Reference.
+   :keywords: CaseFileMerge, aimms procedure, Case Management, Data Management, function reference
+
 With the function :aimms:func:`CaseFileMerge`, you can merge the data of an
 existing case file with the current data in memory. When merging, the
 current data in memory will only be overwritten by the non-defaults of

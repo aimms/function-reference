@@ -5,6 +5,10 @@
 AllDataFiles
 ============
 
+.. meta::
+   :description: The predefined set AllDataFiles contains the references to all data files stored in the data manager file currently loaded within an aimms project.
+   :keywords: AllDataFiles, predefined identifier, Case Management Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllDataFiles` contains the references to all data
 files stored in the data manager file currently loaded within an AIMMS
 project.

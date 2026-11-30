@@ -5,6 +5,10 @@
 AllMathematicalProgrammingRowTypes
 ==================================
 
+.. meta::
+   :description: The predefined set AllMathematicalProgrammingRowTypes contains the collection of all possible row types available in the GMP library of aimms.
+   :keywords: AllMathematicalProgrammingRowTypes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllMathematicalProgrammingRowTypes` contains the
 collection of all possible row types available in the GMP library of AIMMS.
 

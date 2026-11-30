@@ -3,6 +3,10 @@
 .RelaxationOnly
 ===============
 
+.. meta::
+   :description: The constraint suffix .RelaxationOnly tells the BARON solver to use a constraint only in the relaxation of branch-and-bound, not in the local search.
+   :keywords: RelaxationOnly, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

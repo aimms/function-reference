@@ -5,6 +5,10 @@
 AttributeContainsString
 ========================
 
+.. meta::
+   :description: The function AttributeContainsString returns 1 if a given attribute of an identifier contains a given text. See its syntax, arguments and an example.
+   :keywords: AttributeContainsString, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`AttributeContainsString` returns 1 if the string representation of a specified attribute for a
 given identifier contains the specified text (case sensitive).
 

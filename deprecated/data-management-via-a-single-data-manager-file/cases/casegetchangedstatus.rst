@@ -5,6 +5,10 @@
 CaseGetChangedStatus
 ====================
 
+.. meta::
+   :description: The function CaseGetChangedStatus returns whether the data of the currently active case has changed and thus needs to be saved.
+   :keywords: CaseGetChangedStatus, aimms function, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The function :aimms:func:`CaseGetChangedStatus` returns whether the data of the
 currently active case has changed and thus needs to be saved.
 

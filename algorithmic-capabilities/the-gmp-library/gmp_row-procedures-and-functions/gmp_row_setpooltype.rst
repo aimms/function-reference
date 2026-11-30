@@ -5,6 +5,10 @@
 GMP::Row::SetPoolType
 =====================
 
+.. meta::
+   :description: The procedure GMP::Row::SetPoolType makes a row in a generated mathematical program part of a pool of lazy constraints or a pool of cuts.
+   :keywords: GMP::Row::SetPoolType, GMP::Row, SetPoolType, aimms procedure, GMP::Row Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Row::SetPoolType` can be used to indicate that a
 row in a generated mathematical program should become part of a pool of
 lazy constraints or a pool of (user) cuts. The solvers CPLEX, Gurobi and

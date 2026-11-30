@@ -5,6 +5,10 @@
 TreasuryBillPrice
 =================
 
+.. meta::
+   :description: The function TreasuryBillPrice returns the price of a Treasury bill at settlement date. See its syntax, arguments, return value and an example.
+   :keywords: TreasuryBillPrice, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TreasuryBillPrice` returns the price of a Treasury bill
 at settlement date. A Treasury bill is a discounted security with less
 than one year from settlement until maturity, the number of days in one

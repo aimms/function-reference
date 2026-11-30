@@ -5,6 +5,10 @@
 AllSets
 =======
 
+.. meta::
+   :description: The predefined set AllSets contains the names of all sets within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllSets, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSets` contains the names of all sets within an
 AIMMS model.
 

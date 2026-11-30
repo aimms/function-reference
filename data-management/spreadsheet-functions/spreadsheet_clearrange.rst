@@ -12,6 +12,10 @@
 Spreadsheet::ClearRange
 =======================
 
+.. meta::
+   :description: The procedure Spreadsheet::ClearRange empties the specified range in the specified sheet. See its syntax, arguments, return value and an example.
+   :keywords: Spreadsheet::ClearRange, Spreadsheet, ClearRange, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::ClearRange` empties the specified range in
 the specified sheet.
 

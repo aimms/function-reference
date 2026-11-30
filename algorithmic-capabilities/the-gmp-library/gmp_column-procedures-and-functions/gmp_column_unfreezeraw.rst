@@ -5,6 +5,10 @@
 GMP::Column::UnfreezeRaw
 ========================
 
+.. meta::
+   :description: The procedure GMP::Column::UnfreezeRaw removes the frozen status of a group of columns in a generated mathematical program.
+   :keywords: GMP::Column::UnfreezeRaw, GMP::Column, UnfreezeRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::UnfreezeRaw` removes the frozen status
 of a group of columns in a generated mathematical program.
 

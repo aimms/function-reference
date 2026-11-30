@@ -5,6 +5,10 @@
 GMP::Column::Add
 ================
 
+.. meta::
+   :description: The procedure GMP::Column::Add adds a column to a generated mathematical program. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Column::Add, GMP::Column, Add, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::Add` adds a column to a
 generated mathematical program.
 

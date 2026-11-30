@@ -5,6 +5,10 @@
 GMP::Coefficient::SetMulti
 ==========================
 
+.. meta::
+   :description: The procedure GMP::Coefficient::SetMulti sets the linear coefficients for a group of columns and rows, of a variable and a constraint, in a generated program.
+   :keywords: GMP::Coefficient::SetMulti, GMP::Coefficient, SetMulti, aimms procedure, GMP::Coefficient Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Coefficient::SetMulti` sets the value of a range
 of (linear) coefficients for a group of columns and rows, belonging to a
 variable and constraint, in a generated mathematical program.

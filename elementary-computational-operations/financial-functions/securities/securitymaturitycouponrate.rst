@@ -5,6 +5,10 @@
 SecurityMaturityCouponRate
 ==========================
 
+.. meta::
+   :description: The function SecurityMaturityCouponRate returns the coupon rate of a security that pays interest at maturity. Part of the aimms Function Reference.
+   :keywords: SecurityMaturityCouponRate, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityMaturityCouponRate` returns the coupon rate of a
 security that pays interest at maturity.
 

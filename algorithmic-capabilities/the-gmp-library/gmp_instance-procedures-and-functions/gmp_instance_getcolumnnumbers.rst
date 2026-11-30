@@ -5,6 +5,10 @@
 GMP::Instance::GetColumnNumbers
 ===============================
 
+.. meta::
+   :description: The function GMP::Instance::GetColumnNumbers returns a subset of the column numbers of a generated mathematical program.
+   :keywords: GMP::Instance::GetColumnNumbers, GMP::Instance, GetColumnNumbers, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetColumnNumbers` returns a subset of the
 column numbers of a generated mathematical program. It returns the
 column numbers that are generated for a set of variables.

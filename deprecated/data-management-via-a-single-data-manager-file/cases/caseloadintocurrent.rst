@@ -5,6 +5,10 @@
 CaseLoadIntoCurrent
 ===================
 
+.. meta::
+   :description: The procedure CaseLoadIntoCurrent loads the data of an existing case into the current case. See its syntax, arguments, return value and an example.
+   :keywords: CaseLoadIntoCurrent, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseLoadIntoCurrent` loads the data of an existing case
 into the current case. You can use it to load either a case that is
 passed as argument to the procedure, or a case that the user can select

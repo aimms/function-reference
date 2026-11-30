@@ -5,6 +5,10 @@
 AllSolverSessions
 =================
 
+.. meta::
+   :description: The predefined set AllSolverSessions contains the names of all solver sessions associated with generated mathematical programs in your model.
+   :keywords: AllSolverSessions, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSolverSessions` contains the names of all
 solver sessions associated with generated mathematical programs in your
 model.

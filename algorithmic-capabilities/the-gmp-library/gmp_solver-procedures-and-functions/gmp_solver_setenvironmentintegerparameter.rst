@@ -5,6 +5,10 @@
 GMP::Solver::SetEnvironmentIntegerParameter
 ===========================================
 
+.. meta::
+   :description: The procedure GMP::Solver::SetEnvironmentIntegerParameter sets an integer-valued parameter that is used when a solver environment starts.
+   :keywords: GMP::Solver::SetEnvironmentIntegerParameter, GMP::Solver, SetEnvironmentIntegerParameter, aimms procedure, GMP::Solver Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Solver::SetEnvironmentIntegerParameter` can be used to
   set a integer-valued parameter to be used for starting a solver environment. This
   procedure is typically used for solvers running on a remote server or a cloud system.

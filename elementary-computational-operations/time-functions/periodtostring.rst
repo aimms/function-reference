@@ -5,6 +5,10 @@
 PeriodToString
 ==============
 
+.. meta::
+   :description: With the function PeriodToString you can obtain a description of a period in a timetable that consists of multiple calendar slots.
+   :keywords: PeriodToString, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`PeriodToString` you can obtain a description of a
 period in a timetable that consists of multiple calendar slots.
 

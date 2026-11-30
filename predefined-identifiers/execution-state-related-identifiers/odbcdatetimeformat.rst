@@ -5,6 +5,10 @@
 ODBCDateTimeFormat
 ==================
 
+.. meta::
+   :description: The predefined string parameter ODBCDateTimeFormat defines, for each identifier within an aimms model, the date-time conversion string.
+   :keywords: ODBCDateTimeFormat, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:stringparameter:`ODBCDateTimeFormat` defines, for each
 identifier within an AIMMS model, the date-time conversion string.
 

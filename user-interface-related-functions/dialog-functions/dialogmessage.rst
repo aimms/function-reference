@@ -5,6 +5,10 @@
 DialogMessage
 =============
 
+.. meta::
+   :description: The procedure DialogMessage displays a small dialog box containing a specified informational message and an OK button. Part of the aimms Function Reference.
+   :keywords: DialogMessage, aimms function, Dialog Functions, User Interface Related Functions, function reference
+
 The procedure :aimms:func:`DialogMessage` displays a small dialog box containing a
 specified informational message and an **OK** button. The execution will
 be halted until the user presses the **OK** button.

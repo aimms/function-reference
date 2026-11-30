@@ -5,6 +5,10 @@
 DataImport220
 =============
 
+.. meta::
+   :description: With the procedure DataImport220 you can load a separate aimms case file, such as the case files that were created with aimms 2.20.
+   :keywords: DataImport220, aimms procedure, Data Manager Files, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the procedure :aimms:func:`DataImport220` you can load a separate AIMMS case
 file, such as the case files that were created with AIMMS ``2.20``.
 After importing a case file using this procedure you can save the data

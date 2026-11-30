@@ -5,6 +5,10 @@
 GMP::SolverSession::GetBestBound
 ================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetBestBound returns the best known bound for a solver session. See its syntax, arguments, return value and an example.
+   :keywords: GMP::SolverSession::GetBestBound, GMP::SolverSession, GetBestBound, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetBestBound` returns the best known
 bound for a solver session.
 

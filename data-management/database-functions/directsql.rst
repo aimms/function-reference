@@ -5,6 +5,10 @@
 DirectSQL
 =========
 
+.. meta::
+   :description: With the procedure DirectSQL you can directly execute SQL statements within a data source. See its syntax, arguments, return value and an example.
+   :keywords: DirectSQL, aimms procedure, Database Functions, Data Management, function reference
+
 With the procedure :aimms:procedure:`DirectSQL` you can directly execute SQL statements
 within a data source.
 

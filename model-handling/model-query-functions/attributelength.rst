@@ -5,6 +5,10 @@
 AttributeLength
 =================
 
+.. meta::
+   :description: The function AttributeLength returns the length of a string representation of a specified attribute for a given identifier.
+   :keywords: AttributeLength, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`AttributeLength` returns the length of a string representation 
 of a specified attribute for a given identifier.
 

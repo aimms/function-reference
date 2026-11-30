@@ -5,6 +5,10 @@
 Sqrt
 ====
 
+.. meta::
+   :description: The function Sqrt returns the square root of a non-negative scalar numerical expression in aimms. See its syntax, arguments and return value.
+   :keywords: Sqrt, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Sqrt(

@@ -5,6 +5,10 @@
 AllStochasticVariables
 ======================
 
+.. meta::
+   :description: The predefined set AllStochasticVariables contains the names of all variables within an aimms model with the property Stochastic set.
+   :keywords: AllStochasticVariables, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllStochasticVariables` contains the names of all
 variables within an AIMMS model with the property ``Stochastic`` set.
 

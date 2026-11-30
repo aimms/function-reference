@@ -5,6 +5,10 @@
 FileTouch
 =========
 
+.. meta::
+   :description: The procedure FileTouch changes the modification time of a file. See its syntax, arguments, return value and an example.
+   :keywords: FileTouch, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileTouch` changes the modification time of a file.
 
 .. code-block:: aimms

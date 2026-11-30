@@ -5,6 +5,10 @@
 GMP::Column::DeleteRaw
 ======================
 
+.. meta::
+   :description: The procedure GMP::Column::DeleteRaw marks a group of columns in a generated mathematical program as deleted. Part of the aimms Function Reference.
+   :keywords: GMP::Column::DeleteRaw, GMP::Column, DeleteRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::DeleteRaw` marks a group of columns in
 a generated mathematical program as deleted.
 

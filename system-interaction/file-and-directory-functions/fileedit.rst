@@ -5,6 +5,10 @@
 FileEdit
 ========
 
+.. meta::
+   :description: The procedure FileEdit opens a specific file in the internal aimms text file editor. See its syntax, arguments, return value and an example.
+   :keywords: FileEdit, aimms procedure, File and Directory Functions, System Interaction, function reference
+
 The procedure :aimms:func:`FileEdit` opens a specific file in the internal AIMMS
 text file editor. Optionally, you can set the cursor on a specific piece
 of text within the file.

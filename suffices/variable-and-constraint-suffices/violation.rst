@@ -3,6 +3,10 @@
 .Violation
 ==========
 
+.. meta::
+   :description: The suffix .Violation of a variable contains the amount by which one of the bounds of that variable is violated. Part of the aimms Function Reference.
+   :keywords: Violation, suffix, Variable and Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

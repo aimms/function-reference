@@ -5,6 +5,10 @@
 GMP::Event::Reset
 =================
 
+.. meta::
+   :description: The procedure GMP::Event::Reset resets an event, so that it can be set again by a solver session. See its syntax, arguments, return value and an example.
+   :keywords: GMP::Event::Reset, GMP::Event, Reset, aimms procedure, GMP::Event Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Event::Reset` resets an event.
 
 .. code-block:: aimms

@@ -5,6 +5,10 @@
 cp::EndOfNext
 =============
 
+.. meta::
+   :description: The function cp::EndOfNext refers to the end of the next activity in a sequence of activities. See its syntax, arguments, return value and an example.
+   :keywords: cp::EndOfNext, cp, EndOfNext, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::EndOfNext` refers to the end of the next activity in
 a sequence of activities. For a resource :math:`r`, an activity
 :math:`a`, timeslots :math:`l` and :math:`d`, the function

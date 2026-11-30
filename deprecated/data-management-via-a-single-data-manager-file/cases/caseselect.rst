@@ -5,6 +5,10 @@
 CaseSelect
 ==========
 
+.. meta::
+   :description: The procedure CaseSelect shows a dialog box in which the user can select an existing case. See its syntax, arguments, return value and an example.
+   :keywords: CaseSelect, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSelect` shows a dialog box in which the user can
 select an existing case.
 

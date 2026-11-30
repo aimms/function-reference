@@ -5,6 +5,10 @@
 DistributionDeviation
 =====================
 
+.. meta::
+   :description: The function DistributionDeviation computes the expected deviation of the given distribution . See its syntax, arguments, return value and an example.
+   :keywords: DistributionDeviation, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionDeviation` computes the expected deviation
 of the given distribution .
 

@@ -5,6 +5,10 @@
 Triangular
 ==========
 
+.. meta::
+   :description: The function Triangular draws a random value from a triangular distribution. See its syntax, arguments, return value and an example.
+   :keywords: Triangular, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Triangular` draws a random value from a triangular
 distribution.
 

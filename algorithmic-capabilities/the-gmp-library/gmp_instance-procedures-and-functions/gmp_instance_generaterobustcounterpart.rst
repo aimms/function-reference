@@ -5,6 +5,10 @@
 GMP::Instance::GenerateRobustCounterpart
 ========================================
 
+.. meta::
+   :description: The function GMP::Instance::GenerateRobustCounterpart generates the robust counterpart of a mathematical program with uncertain data, for robust optimization.
+   :keywords: GMP::Instance::GenerateRobustCounterpart, GMP::Instance, GenerateRobustCounterpart, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The function :aimms:func:`GMP::Instance::GenerateRobustCounterpart` generates
   the robust counterpart of a (linear) mathematical program.
 | 

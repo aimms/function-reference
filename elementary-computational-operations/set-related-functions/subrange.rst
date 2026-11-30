@@ -5,6 +5,10 @@
 SubRange
 ========
 
+.. meta::
+   :description: The function SubRange extracts a subrange of consecutive elements from an existing set. See its syntax, arguments, return value and an example.
+   :keywords: SubRange, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SubRange` extracts a subrange of consecutive elements
 from an existing set.
 

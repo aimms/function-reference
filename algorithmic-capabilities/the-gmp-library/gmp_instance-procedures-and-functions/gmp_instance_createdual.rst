@@ -5,6 +5,10 @@
 GMP::Instance::CreateDual
 =========================
 
+.. meta::
+   :description: The function GMP::Instance::CreateDual generates a mathematical program that is the dual representation of the specified generated mathematical program.
+   :keywords: GMP::Instance::CreateDual, GMP::Instance, CreateDual, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::CreateDual` generates a mathematical
 program that is the dual representation of the specified generated
 mathematical program. The generated mathematical program should have

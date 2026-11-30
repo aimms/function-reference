@@ -5,6 +5,10 @@
 cp::LengthOfPrevious
 ====================
 
+.. meta::
+   :description: The function cp::LengthOfPrevious refers to the length of the previous activity in a sequence of activities. Part of the aimms Function Reference.
+   :keywords: cp::LengthOfPrevious, cp, LengthOfPrevious, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::LengthOfPrevious` refers to the length of the
 previous activity in a sequence of activities. A size is an integer in
 the range :math:`\{0..card(\texttt{problem schedule domain})-1\}`. For a

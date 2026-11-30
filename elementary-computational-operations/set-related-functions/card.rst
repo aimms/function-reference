@@ -5,6 +5,10 @@
 Card
 ====
 
+.. meta::
+   :description: The function Card returns the cardinality of an identifier, or the cardinality of a suffix of that identifier. Part of the aimms Function Reference.
+   :keywords: Card, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`Card` returns the cardinality of an identifier, or the
 cardinality of a suffix of that identifier. To support the various
 usages there are three different flavors of :aimms:func:`Card`:

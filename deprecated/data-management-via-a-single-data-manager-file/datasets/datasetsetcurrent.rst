@@ -5,6 +5,10 @@
 DatasetSetCurrent
 =================
 
+.. meta::
+   :description: The procedure DatasetSetCurrent sets the dataset that is regarded as the current dataset for a given data category. Part of the aimms Function Reference.
+   :keywords: DatasetSetCurrent, aimms procedure, Datasets, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`DatasetSetCurrent` sets the dataset that is regarded as
 the current dataset for a given data category. It does not load or save
 any data or checks whether data needs to be saved. You can, for example,

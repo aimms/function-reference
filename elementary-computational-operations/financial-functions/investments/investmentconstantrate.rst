@@ -5,6 +5,10 @@
 InvestmentConstantRate
 ======================
 
+.. meta::
+   :description: The function InvestmentConstantRate returns the interest rate for an investment based on periodic, constant payments and a constant interest rate.
+   :keywords: InvestmentConstantRate, aimms function, Investments, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`InvestmentConstantRate` returns the interest rate for an
 investment based on periodic, constant payments and a constant interest
 rate. This function uses the procedure ``InvestmentConstantRateAll`` to

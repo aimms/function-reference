@@ -5,6 +5,10 @@
 GMP::SolverSession::GetSolverStatus
 ===================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetSolverStatus returns the solver status of the last execution of a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::GetSolverStatus, GMP::SolverSession, GetSolverStatus, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetSolverStatus` returns the solver
 status of the last execution of a solver session.
 

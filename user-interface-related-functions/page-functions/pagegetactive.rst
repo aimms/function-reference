@@ -5,6 +5,10 @@
 PageGetActive
 =============
 
+.. meta::
+   :description: With the procedure PageGetActive you can retrieve the name of the currently active page. See its syntax, arguments, return value and an example.
+   :keywords: PageGetActive, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PageGetActive` you can retrieve the name of the
 currently active page.
 

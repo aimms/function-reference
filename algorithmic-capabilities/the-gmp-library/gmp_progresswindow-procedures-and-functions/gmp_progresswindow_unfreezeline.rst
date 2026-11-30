@@ -5,6 +5,10 @@
 GMP::ProgressWindow::UnfreezeLine
 =================================
 
+.. meta::
+   :description: The procedure GMP::ProgressWindow::UnfreezeLine unlocks a frozen line in the Progress Window. See its syntax, arguments, return value and an example.
+   :keywords: GMP::ProgressWindow::UnfreezeLine, GMP::ProgressWindow, UnfreezeLine, aimms procedure, GMP::ProgressWindow Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::ProgressWindow::UnfreezeLine` unlocks a frozen
 line in the Progress Window.
 

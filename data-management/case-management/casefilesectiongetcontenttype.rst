@@ -5,6 +5,10 @@
 CaseFileSectionGetContentType
 =============================
 
+.. meta::
+   :description: The procedure CaseFileSectionGetContentType retrieves the subset reference that was used when saving a user section in a case file.
+   :keywords: CaseFileSectionGetContentType, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseFileSectionGetContentType` retrieves the subset
 reference that was used when saving a user section in a case file.
 

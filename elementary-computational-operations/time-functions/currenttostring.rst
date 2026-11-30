@@ -5,6 +5,10 @@
 CurrentToString
 ===============
 
+.. meta::
+   :description: The function CurrentToString creates a string representation of the current time in the a specified format. Part of the aimms Function Reference.
+   :keywords: CurrentToString, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`CurrentToString` creates a string representation of the
 current time in the a specified format.
 

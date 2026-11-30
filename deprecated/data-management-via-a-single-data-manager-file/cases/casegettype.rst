@@ -5,6 +5,10 @@
 CaseGetType
 ===========
 
+.. meta::
+   :description: The procedure CaseGetType retrieves the case type for a specific case. See its syntax, arguments, return value and an example.
+   :keywords: CaseGetType, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseGetType` retrieves the case type for a specific
 case.
 

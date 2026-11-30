@@ -5,6 +5,10 @@
 CaseSelectNew
 =============
 
+.. meta::
+   :description: The procedure CaseSelectNew shows a dialog box in which the user can select a new case. See its syntax, arguments, return value and an example.
+   :keywords: CaseSelectNew, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSelectNew` shows a dialog box in which the user can
 select a new case.
 

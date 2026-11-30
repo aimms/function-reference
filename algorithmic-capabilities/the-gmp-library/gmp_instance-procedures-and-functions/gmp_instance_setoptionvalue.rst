@@ -5,6 +5,10 @@
 GMP::Instance::SetOptionValue
 =============================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetOptionValue sets a solver option for a generated mathematical program, including some Solvers General options.
+   :keywords: GMP::Instance::SetOptionValue, GMP::Instance, SetOptionValue, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 | The procedure :aimms:func:`GMP::Instance::SetOptionValue` sets the value of a
   solver specific option corresponding to a generated mathematical
   program.

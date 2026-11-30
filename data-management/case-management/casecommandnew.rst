@@ -5,6 +5,10 @@
 CaseCommandNew
 ==============
 
+.. meta::
+   :description: The procedure CaseCommandNew executes the same code that is behind the menu command Data-New Case in the IDE by default.
+   :keywords: CaseCommandNew, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseCommandNew` executes the same code that is behind
 the menu command **Data-New Case** in the IDE by default (please note
 that you can override items in the **Data** menu using the options

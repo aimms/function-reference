@@ -3,6 +3,10 @@
 .nj
 ===
 
+.. meta::
+   :description: The file suffix .nj controls the justification of numbers when you write them to a file. See its datatype, dimension and how to use it in your model.
+   :keywords: nj, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

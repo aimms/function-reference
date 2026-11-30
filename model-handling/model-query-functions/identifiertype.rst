@@ -5,6 +5,10 @@
 IdentifierType
 ==============
 
+.. meta::
+   :description: The function IdentifierType returns the type of identifierName as an element in AllIdentifierTypes. See its syntax, arguments, return value and an example.
+   :keywords: IdentifierType, aimms function, Model Query Functions, Model Handling, function reference
+
 The function :aimms:func:`IdentifierType` returns the type of ``identifierName``
 as an element in :aimms:set:`AllIdentifierTypes`.
 

@@ -5,6 +5,10 @@
 CurrentGroup
 ============
 
+.. meta::
+   :description: The predefined string parameter CurrentGroup contains the name of the user group associated with the user currently logged on to an aimms project.
+   :keywords: CurrentGroup, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined string parameter :aimms:set:`CurrentGroup` contains the name of
 the user group associated with the user currently logged on to an AIMMS
 project.

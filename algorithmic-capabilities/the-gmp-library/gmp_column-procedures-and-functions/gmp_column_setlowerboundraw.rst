@@ -5,6 +5,10 @@
 GMP::Column::SetLowerBoundRaw
 =============================
 
+.. meta::
+   :description: The procedure GMP::Column::SetLowerBoundRaw changes the lower bounds of a group of columns in a generated mathematical program.
+   :keywords: GMP::Column::SetLowerBoundRaw, GMP::Column, SetLowerBoundRaw, aimms procedure, GMP::Column Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Column::SetLowerBoundRaw` changes the lower
 bounds of a group of columns in a generated mathematical program.
 

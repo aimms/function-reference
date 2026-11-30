@@ -5,6 +5,10 @@
 GMP::Instance::GetNumberOfRows
 ==============================
 
+.. meta::
+   :description: The function GMP::Instance::GetNumberOfRows returns the number of rows of a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::GetNumberOfRows, GMP::Instance, GetNumberOfRows, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetNumberOfRows` returns the number of
 rows of a generated mathematical program.
 

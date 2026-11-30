@@ -5,6 +5,10 @@
 SetLoggerLevel
 ======================
 
+.. meta::
+   :description: The procedure SetLoggerLevel modifies the logging threshold for a specific logger during model execution. Part of the aimms Function Reference.
+   :keywords: SetLoggerLevel, aimms procedure, Environment Functions, System Interaction, function reference
+
 The procedure :aimms:func:`SetLoggerLevel` modifies the logging threshold for a specific logger during model execution.
 
 .. code-block:: aimms

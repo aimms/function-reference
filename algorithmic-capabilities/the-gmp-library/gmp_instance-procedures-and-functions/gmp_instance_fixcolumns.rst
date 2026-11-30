@@ -5,6 +5,10 @@
 GMP::Instance::FixColumns
 =========================
 
+.. meta::
+   :description: The procedure GMP::Instance::FixColumns fixes columns of a generated program at their level values in a solution of a second generated program.
+   :keywords: GMP::Instance::FixColumns, GMP::Instance, FixColumns, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::FixColumns` sets the lower and upper
 bounds of a set of columns in a generated mathematical program (*GMP1*)
 equal to the level values of the corresponding columns in a solution of

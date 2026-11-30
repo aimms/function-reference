@@ -5,6 +5,10 @@
 DistributionDensity
 ===================
 
+.. meta::
+   :description: The function DistributionDensity computes the density of a given distribution. See its syntax, arguments, return value and an example.
+   :keywords: DistributionDensity, aimms function, Distribution and Combinatoric Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DistributionDensity` computes the density of a given
 distribution.
 

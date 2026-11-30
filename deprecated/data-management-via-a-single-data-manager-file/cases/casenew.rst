@@ -5,6 +5,10 @@
 CaseNew
 =======
 
+.. meta::
+   :description: The procedure CaseNew starts a new case in the deprecated single data manager file. See its syntax, arguments, return value and an example.
+   :keywords: CaseNew, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseNew` starts a new case. The procedure is similar to
 the command **New Case** from the **Data** menu. The procedure does not
 change any of the current data, it only assures that there is no longer

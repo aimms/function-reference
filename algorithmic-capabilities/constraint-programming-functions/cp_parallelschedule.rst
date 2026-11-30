@@ -5,6 +5,10 @@
 cp::ParallelSchedule
 ====================
 
+.. meta::
+   :description: The function cp::ParallelSchedule(c,j,s_j,d_j,e_j,w_j) models a resource that can handle multiple jobs j at the same time.
+   :keywords: cp::ParallelSchedule, cp, ParallelSchedule, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function ``cp::ParallelSchedule(c,j,s_j,d_j,e_j,w_j)`` models a
 resource that can handle multiple jobs :math:`j` at the same time. The
 capacity of the resource is :math:`c` units. The job :math:`j` starts at

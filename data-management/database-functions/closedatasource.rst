@@ -5,6 +5,10 @@
 CloseDataSource
 ===============
 
+.. meta::
+   :description: With the procedure CloseDataSource you can temporarily close the connection to a data source. See its syntax, arguments, return value and an example.
+   :keywords: CloseDataSource, aimms function, Database Functions, Data Management, function reference
+
 With the procedure :aimms:func:`CloseDataSource` you can temporarily close the
 connection to a data source. AIMMS automatically opens the connection to
 a data source if needed, and closes the connection when the project is

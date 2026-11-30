@@ -5,6 +5,10 @@
 GMP::Instance::MemoryStatistics
 ===============================
 
+.. meta::
+   :description: The procedure GMP::Instance::MemoryStatistics writes a report with the memory manager statistics of one or more generated mathematical programs.
+   :keywords: GMP::Instance::MemoryStatistics, GMP::Instance, MemoryStatistics, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 With the procedure :aimms:func:`GMP::Instance::MemoryStatistics` you can obtain a
 report containing the statistics collected by AIMMS' memory manager for
 a single or multiple generated mathemetical programs.

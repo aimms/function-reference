@@ -5,6 +5,10 @@
 cp::GroupOfPrevious
 ===================
 
+.. meta::
+   :description: The function cp::GroupOfPrevious refers to the group of the previous activity in a sequence of activities. Part of the aimms Function Reference.
+   :keywords: cp::GroupOfPrevious, cp, GroupOfPrevious, aimms function, Scheduling Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::GroupOfPrevious` refers to the group of the previous
 activity in a sequence of activities. The group of an activity is
 specified in the ``group definition`` attribute of the sequential

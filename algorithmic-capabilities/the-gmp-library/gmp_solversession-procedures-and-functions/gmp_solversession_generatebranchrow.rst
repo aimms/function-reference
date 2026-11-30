@@ -5,6 +5,10 @@
 GMP::SolverSession::GenerateBranchRow
 =====================================
 
+.. meta::
+   :description: The procedure GMP::SolverSession::GenerateBranchRow adds a row to a branch to be taken from the current node during MIP branch-and-cut.
+   :keywords: GMP::SolverSession::GenerateBranchRow, GMP::SolverSession, GenerateBranchRow, aimms procedure, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::SolverSession::GenerateBranchRow` adds a row to a
 branch to be taken from the current node during MIP branch-and-cut.
 

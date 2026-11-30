@@ -5,6 +5,10 @@
 DepreciationNonLinearSumOfYear
 ==============================
 
+.. meta::
+   :description: The function DepreciationNonLinearSumOfYear returns the depreciation of an asset for the specified period, using sum of years' digits depreciation.
+   :keywords: DepreciationNonLinearSumOfYear, aimms function, Depreciations, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DepreciationNonLinearSumOfYear` returns the depreciation
 of an asset for the specified period, using sum of years' digits
 depreciation. The accounting periods have a length of one year, but they

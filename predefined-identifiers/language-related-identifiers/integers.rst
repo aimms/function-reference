@@ -5,6 +5,10 @@
 Integers
 ========
 
+.. meta::
+   :description: The predefined set Integers defines the range of allowed integer set elements in aimms. See its definition and how to use it in your model.
+   :keywords: Integers, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`Integers` defines the range of allowed integer set
 elements in AIMMS.
 

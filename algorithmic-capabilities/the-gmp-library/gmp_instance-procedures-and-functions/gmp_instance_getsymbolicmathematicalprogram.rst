@@ -5,6 +5,10 @@
 GMP::Instance::GetSymbolicMathematicalProgram
 =============================================
 
+.. meta::
+   :description: The function GMP::Instance::GetSymbolicMathematicalProgram returns for a generated mathematical program the originating symbolic mathematical program.
+   :keywords: GMP::Instance::GetSymbolicMathematicalProgram, GMP::Instance, GetSymbolicMathematicalProgram, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetSymbolicMathematicalProgram` returns
 for a generated mathematical program the originating symbolic
 mathematical program.

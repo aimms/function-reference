@@ -3,6 +3,10 @@
 .LargestRightHandSide
 =====================
 
+.. meta::
+   :description: The constraint suffix .LargestRightHandSide holds the largest right hand side for which the optimal basis stays the same, from a sensitivity analysis.
+   :keywords: LargestRightHandSide, suffix, Constraint Suffices, Suffices, function reference
+
 Definition
 ----------
 

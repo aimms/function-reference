@@ -3,6 +3,10 @@
 .CallbackReturnStatus
 =====================
 
+.. meta::
+   :description: The mathematical program suffix .CallbackReturnStatus controls the continuation of the solution process. Part of the aimms Function Reference.
+   :keywords: CallbackReturnStatus, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

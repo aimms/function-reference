@@ -5,6 +5,10 @@
 ConvertUnit
 ===========
 
+.. meta::
+   :description: With the function ConvertUnit you can compute the associated unit value of a unit expression with respect to a given convention.
+   :keywords: ConvertUnit, aimms function, Unit Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`ConvertUnit` you can compute the associated unit
 value of a unit expression with respect to a given convention.
 

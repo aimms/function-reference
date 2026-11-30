@@ -5,6 +5,10 @@
 PrintStartReport
 ================
 
+.. meta::
+   :description: With the procedure PrintStartReport you start printing a report that consists of the printing of multiple pages (using the procedure PrintPage).
+   :keywords: PrintStartReport, aimms procedure, Page Functions, User Interface Related Functions, function reference
+
 With the procedure :aimms:func:`PrintStartReport` you start printing a report that
 consists of the printing of multiple pages (using the procedure
 :aimms:func:`PrintPage`). The advantage of printing in the form of a report is

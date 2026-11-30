@@ -5,6 +5,10 @@
 Min
 ===
 
+.. meta::
+   :description: The function Min returns the smallest of its arguments, which can be numerical, string or element expressions. See its syntax, arguments and an example.
+   :keywords: Min, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Min(

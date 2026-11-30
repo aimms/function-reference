@@ -5,6 +5,10 @@
 TimeSlotToMoment
 ================
 
+.. meta::
+   :description: The function TimeSlotToMoment calculates the elapsed time since a specific reference date for a given time slot in a calendar.
+   :keywords: TimeSlotToMoment, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TimeSlotToMoment` calculates the elapsed time since a
 specific reference date for a given time slot in a calendar.
 

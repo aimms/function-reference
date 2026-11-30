@@ -8,6 +8,10 @@
 Spreadsheet Functions
 ---------------------
 
+.. meta::
+   :description: The Spreadsheet functions of aimms that read from and write to Excel and OpenOffice Calc workbooks, with a link to the reference page of each one.
+   :keywords: Spreadsheet Functions, overview, Data Management, aimms, function reference
+
 AIMMS supports the following functions for reading from and
 writing to Excel and OpenOffice Calc workbooks:
 

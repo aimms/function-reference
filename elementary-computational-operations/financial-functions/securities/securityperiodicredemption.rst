@@ -5,6 +5,10 @@
 SecurityPeriodicRedemption
 ==========================
 
+.. meta::
+   :description: The function SecurityPeriodicRedemption returns the repayment at maturity date of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityPeriodicRedemption, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicRedemption` returns the repayment at
 maturity date of a security that pays interest at the end of each coupon
 period.

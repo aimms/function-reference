@@ -5,6 +5,10 @@
 AllQuantities
 =============
 
+.. meta::
+   :description: The predefined set AllQuantities contains the names of all quantities defined within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllQuantities, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllQuantities` contains the names of all
 quantities defined within an AIMMS model.
 

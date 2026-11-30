@@ -5,6 +5,10 @@
 GMP::Robust::EvaluateAdjustableVariables
 ========================================
 
+.. meta::
+   :description: The procedure GMP::Robust::EvaluateAdjustableVariables computes the values of adjustable variables from the current values of the uncertain parameters.
+   :keywords: GMP::Robust::EvaluateAdjustableVariables, GMP::Robust, EvaluateAdjustableVariables, aimms procedure, GMP::Robust Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Robust::EvaluateAdjustableVariables` evaluates the
 values of a set of adjustable variables using the current values of the
 uncertain parameters inside the model.

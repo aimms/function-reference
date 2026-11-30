@@ -1,6 +1,10 @@
 Model Edit Functions
 --------------------
 
+.. meta::
+   :description: The model edit functions of aimms that create, change and delete identifiers in your model from a procedure, with a link to each reference page.
+   :keywords: Model Edit Functions, overview, Model Handling, aimms, function reference
+
 AIMMS supports the following functions for model editing:
 
 .. toctree::

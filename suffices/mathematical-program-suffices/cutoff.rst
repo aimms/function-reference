@@ -3,6 +3,10 @@
 .cutoff
 =======
 
+.. meta::
+   :description: The suffix .cutoff can be specified when solving mixed integer programs. See its datatype, dimension and how to use it in your model.
+   :keywords: cutoff, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

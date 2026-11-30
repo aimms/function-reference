@@ -5,6 +5,10 @@
 ASCIIUnicodeCharacterEncodings
 ==============================
 
+.. meta::
+   :description: The predefined set ASCIIUnicodeCharacterEncodings is the union of ASCIICharacterEncodings and UnicodeCharacterEncodings.
+   :keywords: ASCIIUnicodeCharacterEncodings, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`ASCIIUnicodeCharacterEncodings` is the union of
 ``ASCIICharacterEncodings`` and ``UnicodeCharacterEncodings``.
 

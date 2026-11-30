@@ -5,6 +5,10 @@
 DataManagementExit
 ==================
 
+.. meta::
+   :description: The function DataManagementExit checks whether any data should be saved according to the active data management style. Part of the aimms Function Reference.
+   :keywords: DataManagementExit, aimms procedure, Case Management, Data Management, function reference
+
 The function :aimms:func:`DataManagementExit` checks whether any data should be
 saved according to the active data management style. If any of the data
 needs saving, a dialog box is displayed, in which the user can select to

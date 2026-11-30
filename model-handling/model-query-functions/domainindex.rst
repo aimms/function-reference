@@ -5,6 +5,10 @@
 DomainIndex
 ===========
 
+.. meta::
+   :description: The function DomainIndex returns the index at a given position in the domain of an identifier, as an element of AllIndices. See its arguments.
+   :keywords: DomainIndex, overview, Model Handling, aimms, function reference
+
 The function :aimms:func:`DomainIndex` returns the ``indexPosition``-th index of
 ``identifierName`` as an element in :aimms:set:`AllIdentifiers`.
 

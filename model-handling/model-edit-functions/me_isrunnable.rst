@@ -5,6 +5,10 @@
 me::IsRunnable
 ==============
 
+.. meta::
+   :description: The function me::IsRunnable returns whether a runtime identifier is in a runtime library whose procedures can all run and whose definitions can be evaluated.
+   :keywords: me::IsRunnable, me, IsRunnable, aimms function, Model Edit Functions, Model Handling, function reference
+
 The function :aimms:func:`me::IsRunnable` determines whether or not the runtime
 identifier resides in a runtime library for which all procedures are
 runnable and all definitions can be evaluated.

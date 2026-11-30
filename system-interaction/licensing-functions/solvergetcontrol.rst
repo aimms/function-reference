@@ -5,6 +5,10 @@
 SolverGetControl
 ================
 
+.. meta::
+   :description: The procedure SolverGetControl gives an aimms session control of the solver, when a local license allows two sessions but only one of them can solve.
+   :keywords: SolverGetControl, aimms procedure, Licensing Functions, System Interaction, function reference
+
 A single use local license allows you to run two concurrent AIMMS
 sessions. At any time, however, only one of these sessions can make use
 of a solver. Prior to executing a ``SOLVE`` statement, AIMMS will

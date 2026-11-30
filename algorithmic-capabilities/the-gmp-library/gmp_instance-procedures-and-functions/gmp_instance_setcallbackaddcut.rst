@@ -5,6 +5,10 @@
 GMP::Instance::SetCallbackAddCut
 ================================
 
+.. meta::
+   :description: The procedure GMP::Instance::SetCallbackAddCut installs a callback procedure adding cuts during the solution process of a MIP model.
+   :keywords: GMP::Instance::SetCallbackAddCut, GMP::Instance, SetCallbackAddCut, aimms procedure, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The procedure :aimms:func:`GMP::Instance::SetCallbackAddCut` installs a callback
 procedure adding cuts during the solution process of a MIP model.
 

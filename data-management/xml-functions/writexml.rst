@@ -5,6 +5,10 @@
 WriteXML
 ========
 
+.. meta::
+   :description: With the procedure WriteXML you write an XML data file according to a given user-defined XML format. See its syntax, arguments, return value and an example.
+   :keywords: WriteXML, aimms procedure, XML Functions, Data Management, function reference
+
 With the procedure :aimms:func:`WriteXML` you write an XML data file according to
 a given user-defined XML format.
 

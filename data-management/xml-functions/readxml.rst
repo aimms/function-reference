@@ -5,6 +5,10 @@
 ReadXML
 =======
 
+.. meta::
+   :description: The procedure ReadXML you can read an XML data file according to a given user-defined XML format. See its syntax, arguments, return value and an example.
+   :keywords: ReadXML, aimms procedure, XML Functions, Data Management, function reference
+
 The procedure :aimms:func:`ReadXML` you can read an XML data file according to a
 given user-defined XML format.
 

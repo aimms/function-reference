@@ -5,6 +5,10 @@
 AllSections
 ===========
 
+.. meta::
+   :description: The predefined set AllSections contains the names of all sections within an aimms model. See its definition and how to use it in your model.
+   :keywords: AllSections, predefined identifier, Model Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllSections` contains the names of all sections
 within an AIMMS model.
 

@@ -5,6 +5,10 @@
 CaseFileSectionExists
 =====================
 
+.. meta::
+   :description: The function CaseFileSectionExists returns whether a user section exists in a given case file. See its syntax, arguments, return value and an example.
+   :keywords: CaseFileSectionExists, aimms procedure, Case Management, Data Management, function reference
+
 The function :aimms:func:`CaseFileSectionExists` returns whether a user section
 exists in a given case file.
 

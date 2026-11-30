@@ -5,6 +5,10 @@
 DaylightSavingStartDate
 =======================
 
+.. meta::
+   :description: The function DaylightSavingStartDate computes the start date of daylight saving time for a particular year in a particular time zone.
+   :keywords: DaylightSavingStartDate, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`DaylightSavingStartDate` computes the start date of
 daylight saving time for a particular year in a particular time zone.
 

@@ -3,6 +3,10 @@
 .BodySize
 =========
 
+.. meta::
+   :description: The .BodySize contains the number of lines on the current page. See its datatype, dimension and how to use it in your model.
+   :keywords: BodySize, suffix, File Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 CaseSetChangedStatus
 ====================
 
+.. meta::
+   :description: The procedure CaseSetChangedStatus can set the status of the current case to either changed or unchanged. Part of the aimms Function Reference.
+   :keywords: CaseSetChangedStatus, aimms procedure, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 The procedure :aimms:func:`CaseSetChangedStatus` can set the status of the current
 case to either changed or unchanged.
 

@@ -5,6 +5,10 @@
 ProfilerRestart
 ===============
 
+.. meta::
+   :description: The procedure ProfilerRestart clears the execution time measurement data of all statements and definitions. Part of the aimms Function Reference.
+   :keywords: ProfilerRestart, aimms function, Profiler and Debugger, Development Support, function reference
+
 The procedure :aimms:func:`ProfilerRestart` clears the execution time measurement
 data of all statements and definitions.
 

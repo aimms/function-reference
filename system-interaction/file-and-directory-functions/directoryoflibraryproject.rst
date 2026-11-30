@@ -5,6 +5,10 @@
 DirectoryOfLibraryProject
 ==========================
 
+.. meta::
+   :description: Via the procedure DirectoryOfLibraryProject the name of the folder (directory) where a library is located can be obtained.
+   :keywords: DirectoryOfLibraryProject, aimms function, File and Directory Functions, System Interaction, function reference
+
 Via the procedure :aimms:func:`DirectoryOfLibraryProject` the name of the folder (directory) where a library is located can be obtained. This is the folder where the corresponding `Project.xml` file exists.
 
 .. code-block:: aimms

@@ -5,6 +5,10 @@
 GMP::SolverSession::GetProgramStatus
 ====================================
 
+.. meta::
+   :description: The function GMP::SolverSession::GetProgramStatus returns the program status of the last execution of a solver session. Part of the aimms Function Reference.
+   :keywords: GMP::SolverSession::GetProgramStatus, GMP::SolverSession, GetProgramStatus, aimms function, GMP::SolverSession Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::SolverSession::GetProgramStatus` returns the
 program status of the last execution of a solver session.
 

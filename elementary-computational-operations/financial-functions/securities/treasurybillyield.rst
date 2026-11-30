@@ -5,6 +5,10 @@
 TreasuryBillYield
 =================
 
+.. meta::
+   :description: The function TreasuryBillYield returns the yield of a Treasury bill at settlement date. See its syntax, arguments, return value and an example.
+   :keywords: TreasuryBillYield, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`TreasuryBillYield` returns the yield of a Treasury bill
 at settlement date. A Treasury bill is a discounted security with less
 than one year from settlement until maturity, the number of days in one

@@ -3,6 +3,10 @@
 .Nodes
 ======
 
+.. meta::
+   :description: The mathematical program suffix .Nodes contains the number of nodes visited during the Branch and Bound search. Part of the aimms Function Reference.
+   :keywords: Nodes, suffix, Mathematical Program Suffices, Suffices, function reference
+
 Definition
 ----------
 

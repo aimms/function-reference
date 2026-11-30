@@ -5,6 +5,10 @@
 Securities
 ==========
 
+.. meta::
+   :description: The aimms financial functions for securities such as bonds and treasury bills: prices, yields and coupon dates, with a link to each reference page.
+   :keywords: Securities, overview, Financial Functions, Elementary Computational Operations, aimms, function reference
+
 There are several types of securities, each with its own features and
 scheduled cash flows. Cash flows can be scheduled at the end of every
 coupon period or just at the end of the security’s life. If we see a

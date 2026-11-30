@@ -5,6 +5,10 @@
 AllExecutionStatuses
 ====================
 
+.. meta::
+   :description: The predefined set AllExecutionStatuses contains the names of all execution statuses associated with asynchronous solves.
+   :keywords: AllExecutionStatuses, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllExecutionStatuses` contains the names of all
 execution statuses associated with asynchronous solves.
 

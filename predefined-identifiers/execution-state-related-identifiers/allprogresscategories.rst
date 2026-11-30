@@ -5,6 +5,10 @@
 AllProgressCategories
 =====================
 
+.. meta::
+   :description: The predefined set AllProgressCategories contains the names of all created progress categories. See its definition and how to use it in your model.
+   :keywords: AllProgressCategories, predefined identifier, Execution State Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllProgressCategories` contains the names of all
 created progress categories.
 

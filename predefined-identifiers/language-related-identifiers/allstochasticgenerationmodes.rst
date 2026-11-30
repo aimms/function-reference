@@ -5,6 +5,10 @@
 AllStochasticGenerationModes
 ============================
 
+.. meta::
+   :description: The predefined set AllStochasticGenerationModes contains the modes in which GMP::Instance::GenerateStochasticProgram can generate a stochastic program.
+   :keywords: AllStochasticGenerationModes, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllStochasticGenerationModes` defines the modes in
 which :aimms:func:`GMP::Instance::GenerateStochasticProgram` may generate a stochastic programming problem.
 

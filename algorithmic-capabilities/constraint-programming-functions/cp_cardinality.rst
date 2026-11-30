@@ -5,6 +5,10 @@
 cp::Cardinality
 ===============
 
+.. meta::
+   :description: The function cp::Cardinality can be used to restrict the number of occurrences of a particular value in (a slice of) an indexed identifier or expression.
+   :keywords: cp::Cardinality, cp, Cardinality, aimms function, Constraint Programming Functions, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`cp::Cardinality` can be used to restrict the number of
 occurrences of a particular value in (a slice of) an indexed identifier
 or expression. This function is typically used in constraints that

@@ -5,6 +5,10 @@
 GMP::Instance::GetBestBound
 ===========================
 
+.. meta::
+   :description: The function GMP::Instance::GetBestBound returns the best known bound for a generated mathematical program. Part of the aimms Function Reference.
+   :keywords: GMP::Instance::GetBestBound, GMP::Instance, GetBestBound, aimms function, GMP::Instance Procedures and Functions, The GMP Library, Algorithmic Capabilities, function reference
+
 The function :aimms:func:`GMP::Instance::GetBestBound` returns the best known
 bound for a generated mathematical program.
 

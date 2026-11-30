@@ -5,6 +5,10 @@
 SecurityPeriodicPrice
 =====================
 
+.. meta::
+   :description: The function SecurityPeriodicPrice returns the price at settlement date of a security that pays interest at the end of each coupon period.
+   :keywords: SecurityPeriodicPrice, aimms function, Securities, Financial Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`SecurityPeriodicPrice` returns the price at settlement
 date of a security that pays interest at the end of each coupon period.
 

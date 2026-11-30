@@ -5,6 +5,10 @@
 CaseCommandSaveAs
 =================
 
+.. meta::
+   :description: The procedure CaseCommandSaveAs executes the same code that is behind the menu command Data-Save Case As in the IDE by default.
+   :keywords: CaseCommandSaveAs, aimms procedure, Case Management, Data Management, function reference
+
 The procedure :aimms:func:`CaseCommandSaveAs` executes the same code that is
 behind the menu command **Data-Save Case As** in the IDE by default
 (please note that you can override items in the **Data** menu using the

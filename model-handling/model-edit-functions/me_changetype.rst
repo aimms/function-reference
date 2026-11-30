@@ -5,6 +5,10 @@
 me::ChangeType
 ==============
 
+.. meta::
+   :description: The procedure me::ChangeType changes the type of a runtime identifier. See its syntax, arguments, return value and an example.
+   :keywords: me::ChangeType, me, ChangeType, aimms function, Model Edit Functions, Model Handling, function reference
+
 The procedure :aimms:func:`me::ChangeType` changes the type of a runtime
 identifier.
 

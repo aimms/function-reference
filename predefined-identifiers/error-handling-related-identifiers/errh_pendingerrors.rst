@@ -5,6 +5,10 @@
 errh::PendingErrors
 ===================
 
+.. meta::
+   :description: The predefined set errh::PendingErrors contains the error numbers of the errors that can be processed by the current error filter.
+   :keywords: errh::PendingErrors, errh, PendingErrors, predefined identifier, Error Handling Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`errh::PendingErrors` contains the error numbers of
 the errors that can be processed by the current error filter.
 

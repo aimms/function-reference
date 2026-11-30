@@ -3,6 +3,10 @@
 .ReducedCost
 ============
 
+.. meta::
+   :description: The variable suffix .ReducedCost holds the reduced cost of a variable after a solve, when its ReducedCost property or the store marginals option is set.
+   :keywords: ReducedCost, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

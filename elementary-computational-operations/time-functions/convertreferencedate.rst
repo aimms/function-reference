@@ -5,6 +5,10 @@
 ConvertReferenceDate
 ====================
 
+.. meta::
+   :description: The function ConvertReferenceDate converts a reference date from one timezone to the other. See its syntax, arguments, return value and an example.
+   :keywords: ConvertReferenceDate, aimms function, Time Functions, Elementary Computational Operations, function reference
+
 The function :aimms:func:`ConvertReferenceDate` converts a reference date from one
 timezone to the other.
 

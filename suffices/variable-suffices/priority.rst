@@ -3,6 +3,10 @@
 .Priority
 =========
 
+.. meta::
+   :description: The variable suffix .Priority controls branching priority in the branch and bound solution process. See its datatype, dimension and how to use it in your model.
+   :keywords: Priority, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 

@@ -5,6 +5,10 @@
 TimeSlotCharacteristics
 =======================
 
+.. meta::
+   :description: The predefined set TimeSlotCharacteristics contains the time slot characteristics that you can use with the function TimeSlotCharacteristic.
+   :keywords: TimeSlotCharacteristics, predefined identifier, Language Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`TimeSlotCharacteristics` contains the collection
 of timeslot characteristic which can be used in conjunction with the
 function :aimms:func:`TimeSlotCharacteristic`.

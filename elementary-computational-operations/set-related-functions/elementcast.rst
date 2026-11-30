@@ -5,6 +5,10 @@
 ElementCast
 ===========
 
+.. meta::
+   :description: With the function ElementCast you can cast an element of one set to an (existing) element with the same name in a set with a different root set.
+   :keywords: ElementCast, aimms function, Set Related Functions, Elementary Computational Operations, function reference
+
 With the function :aimms:func:`ElementCast` you can cast an element of one set to
 an (existing) element with the same name in a set with a different root
 set.

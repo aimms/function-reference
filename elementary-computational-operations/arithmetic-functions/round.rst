@@ -5,6 +5,10 @@
 Round
 =====
 
+.. meta::
+   :description: The function Round rounds a scalar numerical expression to the nearest integer or to a given number of decimals. See its syntax, arguments and return value.
+   :keywords: Round, aimms function, Arithmetic Functions, Elementary Computational Operations, function reference
+
 .. code-block:: aimms
 
     Round(

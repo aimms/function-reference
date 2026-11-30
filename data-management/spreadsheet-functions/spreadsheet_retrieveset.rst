@@ -12,6 +12,10 @@
 Spreadsheet::RetrieveSet
 ========================
 
+.. meta::
+   :description: The procedure Spreadsheet::RetrieveSet fills an aimms set based on the data in the given range of an Excel or OpenOffice Calc workbook.
+   :keywords: Spreadsheet::RetrieveSet, Spreadsheet, RetrieveSet, aimms procedure, Spreadsheet Functions, Data Management, function reference
+
 The procedure :aimms:func:`Spreadsheet::RetrieveSet` fills an AIMMS set based on
 the data in the given range of an Excel or OpenOffice Calc workbook.
 

@@ -5,6 +5,10 @@
 CaseGetDatasetReference
 =======================
 
+.. meta::
+   :description: With the function CaseGetDatasetReference you can, for every data category, obtain a reference to the dataset that is included in a specific case.
+   :keywords: CaseGetDatasetReference, aimms function, Cases, Data Management via a Single Data Manager File, Deprecated, function reference
+
 With the function :aimms:func:`CaseGetDatasetReference` you can, for every data
 category, obtain a reference to the dataset that is included in a
 specific case.

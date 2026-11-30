@@ -5,6 +5,10 @@
 AllOptions
 ==========
 
+.. meta::
+   :description: The predefined set AllOptions contains the names of all options available in aimms. See its definition and how to use it in your model.
+   :keywords: AllOptions, predefined identifier, System Settings Related Identifiers, Predefined Identifiers, function reference
+
 The predefined set :aimms:set:`AllOptions` contains the names of all options
 available in AIMMS.
 

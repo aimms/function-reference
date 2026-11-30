@@ -3,6 +3,10 @@
 .Nonvar
 =======
 
+.. meta::
+   :description: The suffix .Nonvar controls whether individual variables are frozen or not. See its datatype, dimension and how to use it in your model.
+   :keywords: Nonvar, suffix, Variable Suffices, Suffices, function reference
+
 Definition
 ----------
 
