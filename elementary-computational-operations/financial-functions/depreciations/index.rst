@@ -81,6 +81,7 @@ declining amounts functions:
 
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
    
    depreciationlinearlife

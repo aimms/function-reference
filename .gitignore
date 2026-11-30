@@ -7,3 +7,6 @@
 *.pyc
 *.vscode
 _build
+
+# uv environment
+.venv/

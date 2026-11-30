@@ -75,6 +75,7 @@ two dates:
 -  :aimms:func:`DateDifferenceYearFraction`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    datedifferencedays

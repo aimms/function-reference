@@ -72,6 +72,7 @@ individual elements.
 -  :ref:`.tw`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    ap

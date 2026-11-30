@@ -214,6 +214,7 @@ coupon periods:
 -  :aimms:func:`SecurityPeriodicDurationModified`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    securitydiscountedprice

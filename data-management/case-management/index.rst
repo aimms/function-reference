@@ -48,6 +48,7 @@ case.
 -  :aimms:func:`DataManagementExit`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    casefileload

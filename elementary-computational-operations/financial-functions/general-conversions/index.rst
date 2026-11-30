@@ -23,6 +23,7 @@ conversion functions:
 -  :aimms:func:`RateNominal`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    pricedecimal

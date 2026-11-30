@@ -96,6 +96,7 @@ flows:
 -  :aimms:func:`InvestmentVariableInternalRateReturnModified`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    investmentconstantfuturevalue

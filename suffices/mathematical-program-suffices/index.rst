@@ -132,6 +132,7 @@ in order not to invalidate converted AIMMS 2 and ``GAMS`` models.
 -  ``.limcol``
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    bratio

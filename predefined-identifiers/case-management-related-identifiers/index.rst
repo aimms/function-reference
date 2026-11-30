@@ -34,6 +34,7 @@ associated with a particular AIMMS project, that uses the style
 -  :aimms:set:`CaseFileURL`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    allcases

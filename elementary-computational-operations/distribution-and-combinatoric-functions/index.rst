@@ -46,6 +46,7 @@ The combinatoric functions are:
 -  :aimms:func:`Permutation`
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    binomial
