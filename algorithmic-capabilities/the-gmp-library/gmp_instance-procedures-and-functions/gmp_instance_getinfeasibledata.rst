@@ -139,4 +139,4 @@ Assume that ``MP`` is a symbolic mathematical program and ``pMessage`` a string 
 .. seealso::
 
     -  Section `Explainability <https://documentation.aimms.com/language-reference/optimization-modeling-components/implementing-advanced-algorithms-for-mathematical-programs/managing-generated-mathematical-program-instances.html#explainability>`_ in the `Language Reference <https://documentation.aimms.com/language-reference/index.html>`__.
-    -  Example `Infeasible Data <https://how-to.aimms.com/Articles/662/662-infeasible_data.html>`__.
+    -  Example `Infeasible Data <https://how-to.aimms.com/articles/662/662-infeasible_data.html>`__.

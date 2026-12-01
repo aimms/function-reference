@@ -61,5 +61,5 @@ writes the contents of the runtime library to the file ``test.ams``.
     - :aimms:func:`me::CreateLibrary`.
     - :aimms:func:`me::ImportLibrary`.
     - :aimms:func:`me::ImportNode`.
-	- :aimms:func:`me::ExportNode` plays an essential role in `Create a static AIMMS Library from a runtime library <https://how-to.aimms.com/Articles/581/581-static-lib-from-runtime-lib.html>`_.
+	- :aimms:func:`me::ExportNode` plays an essential role in `Create a static AIMMS Library from a runtime library <https://how-to.aimms.com/articles/581/581-static-lib-from-runtime-lib.html>`_.
     - Generic references for model edit functions can be found on the `index page <https://documentation.aimms.com/functionreference/model-handling/model-edit-functions/index.html>`_.

@@ -36,11 +36,11 @@ AIMMS supports the following functions for model editing:
    - :doc:`data-communication-components/data-initialization-verification-and-control/working-with-the-set-allidentifiers` of the `Language Reference <https://documentation.aimms.com/language-reference/index.html>`_.
    - `Runtime Libraries and the Model Edit Functions <https://documentation.aimms.com/language-reference/advanced-language-components/model-structure-and-modules/runtime-libraries-and-the-model-edit-functions.html#runtime-libraries-and-the-model-edit-functions>`_.
    - `Model query functions <https://documentation.aimms.com/functionreference/model-handling/model-query-functions/index.html>`_.
-   - `Runtime functions with arguments <https://how-to.aimms.com/Articles/517/517-runtime-functions-with-arguments.html#runtime-functions-with-arguments>`_.
-   - `Create a static AIMMS Library from a runtime library <https://how-to.aimms.com/Articles/581/581-static-lib-from-runtime-lib.html#create-a-static-aimms-library-from-a-runtime-library>`_.
-   - `Retrieve Value of Dynamic Identifier <https://how-to.aimms.com/Articles/146/146-value-dynamic-identifier.html>`_.
-   - `Repeat Data with Model Query and Model Edit <https://how-to.aimms.com/Articles/132/132-Repetive-Patterns-Model-Edit.html>`_.
-   - `Formulas as Data <https://how-to.aimms.com/Articles/131/131-Formulas-as-Data.html>`_.
+   - `Runtime functions with arguments <https://how-to.aimms.com/articles/517/517-runtime-functions-with-arguments.html#runtime-functions-with-arguments>`_.
+   - `Create a static AIMMS Library from a runtime library <https://how-to.aimms.com/articles/581/581-static-lib-from-runtime-lib.html#create-a-static-aimms-library-from-a-runtime-library>`_.
+   - `Retrieve Value of Dynamic Identifier <https://how-to.aimms.com/articles/146/146-value-dynamic-identifier.html>`_.
+   - `Repeat Data with Model Query and Model Edit <https://how-to.aimms.com/articles/132/132-Repetive-Patterns-Model-Edit.html>`_.
+   - `Formulas as Data <https://how-to.aimms.com/articles/131/131-Formulas-as-Data.html>`_.
 
 
 
