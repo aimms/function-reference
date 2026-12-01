@@ -65,6 +65,6 @@ when this example was created.
 
     -  The functions :aimms:func:`MomentToString`, :aimms:func:`CurrentToMoment`.
 
-    -  :any:`Articles/144/144-Stopwatch`
+    -  :any:`articles/144/144-Stopwatch`
        illustrates the use of some time functions. The purpose of
        :aimms:func:`CurrentToString` in that post is to mark the starting point.
