@@ -84,5 +84,5 @@ illustrating that a runtime library can be reorganized at runtime.
 
     - :aimms:func:`me::ChangeType`.  
     - :aimms:func:`me::Rename`.
-	- :aimms:func:`me::Move` plays a central role in `Runtime functions with arguments <https://how-to.aimms.com/Articles/517/517-runtime-functions-with-arguments.html>`_.
+	- :aimms:func:`me::Move` plays a central role in `Runtime functions with arguments <https://how-to.aimms.com/articles/517/517-runtime-functions-with-arguments.html>`_.
     - Generic references for model edit functions can be found on the `index page <https://documentation.aimms.com/functionreference/model-handling/model-edit-functions/index.html>`_.

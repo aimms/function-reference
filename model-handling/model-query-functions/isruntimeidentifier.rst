@@ -61,9 +61,9 @@ References
 
     -  `Runtime Libraries and the Model Edit Functions <https://documentation.aimms.com/language-reference/advanced-language-components/model-structure-and-modules/runtime-libraries-and-the-model-edit-functions.html#runtime-libraries-and-the-model-edit-functions>`_.
 
-    -  `Retrieve Value of Dynamic Identifier <https://how-to.aimms.com/Articles/146/146-value-dynamic-identifier.html>`_.
+    -  `Retrieve Value of Dynamic Identifier <https://how-to.aimms.com/articles/146/146-value-dynamic-identifier.html>`_.
     
-    -  `Repeat Data with Model Query and Model Edit <https://how-to.aimms.com/Articles/132/132-Repetive-Patterns-Model-Edit.html>`_.
+    -  `Repeat Data with Model Query and Model Edit <https://how-to.aimms.com/articles/132/132-Repetive-Patterns-Model-Edit.html>`_.
 
     -  The functions :aimms:func:`StringToElement`, :aimms:func:`DeclaredSubset` and :aimms:func:`IndexRange`.
 

@@ -64,7 +64,7 @@ Return Value
 .. -----------
 .. 
 .. Nowadays there are better alternatives. 
-.. One is provided in this `how to <https://how-to.aimms.com/Articles/684/684-LocationIQ.html>`_.
+.. One is provided in this `how to <https://how-to.aimms.com/articles/684/684-LocationIQ.html>`_.
 
 Example
 -------
@@ -97,7 +97,7 @@ Example
 
     -  Using `AIMMS Dex Rest API client interface <https://documentation.aimms.com/dataexchange/rest-client.html>`_ 
        you can build your own Geocoding provider, as illustrated in this 
-       `how to <https://how-to.aimms.com/Articles/684/684-LocationIQ.html>`_.
+       `how to <https://how-to.aimms.com/articles/684/684-LocationIQ.html>`_.
 
     -  With the introduction of AIMMS 3.9.5 and AIMMS 3.10 PR, this
        procedure has been disabled because Microsoft discontinued support to
