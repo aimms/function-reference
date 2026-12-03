@@ -16,6 +16,18 @@ amounts that decrease over time. An asset is characterized by its
 purchase (or initial) cost :math:`c` and its salvage value :math:`s`
 (the value at the end of the useful life of the asset).
 
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   depreciationlinearlife
+   depreciationlinearrate
+   depreciationnonlinearsumofyear
+   depreciationnonlinearfactor
+   depreciationnonlinearlife
+   depreciationnonlinearrate
+   depreciationsum
+
 Useful Life
 ^^^^^^^^^^^
 
@@ -84,15 +96,4 @@ declining amounts functions:
     :align: center
 
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   
-   depreciationlinearlife
-   depreciationlinearrate
-   depreciationnonlinearsumofyear
-   depreciationnonlinearfactor
-   depreciationnonlinearlife
-   depreciationnonlinearrate
-   depreciationsum
 
