@@ -28,6 +28,36 @@ bills and bonds. However, the present value, future value, periodic
 payments, number of periods and interest rate are different for each
 specify security type.
 
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   securitydiscountedprice
+   securitydiscountedredemption
+   securitydiscountedyield
+   securitydiscountedrate
+   treasurybillprice
+   treasurybillyield
+   treasurybillbondequivalent
+   securitymaturityprice
+   securitymaturitycouponrate
+   securitymaturityyield
+   securitymaturityaccruedinterest
+   securitycouponnumber
+   securitycouponpreviousdate
+   securitycouponnextdate
+   securitycoupondays
+   securitycoupondayspresettlement
+   securitycoupondayspostsettlement
+   securityperiodicprice
+   securityperiodicredemption
+   securityperiodiccouponrate
+   securityperiodicyieldall
+   securityperiodicyield
+   securityperiodicaccruedinterest
+   securityperiodicduration
+   securityperiodicdurationmodified
+
 Security Types
 ^^^^^^^^^^^^^^
 
@@ -217,34 +247,5 @@ coupon periods:
 -  :aimms:func:`SecurityPeriodicDuration`
 -  :aimms:func:`SecurityPeriodicDurationModified`
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-
-   securitydiscountedprice
-   securitydiscountedredemption
-   securitydiscountedyield
-   securitydiscountedrate
-   treasurybillprice
-   treasurybillyield
-   treasurybillbondequivalent
-   securitymaturityprice
-   securitymaturitycouponrate
-   securitymaturityyield
-   securitymaturityaccruedinterest
-   securitycouponnumber
-   securitycouponpreviousdate
-   securitycouponnextdate
-   securitycoupondays
-   securitycoupondayspresettlement
-   securitycoupondayspostsettlement
-   securityperiodicprice
-   securityperiodicredemption
-   securityperiodiccouponrate
-   securityperiodicyieldall
-   securityperiodicyield
-   securityperiodicaccruedinterest
-   securityperiodicduration
-   securityperiodicdurationmodified
    
 

@@ -15,6 +15,13 @@ fraction of a year. This chapter discusses the date format expected by
 AIMMS’s financial functions and the different methods to compute date
 differences used from which you can choose in many functions.
 
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   datedifferencedays
+   datedifferenceyearfraction
+
 Format of Date Arguments
 ------------------------
 
@@ -78,9 +85,3 @@ two dates:
 -  :aimms:func:`DateDifferenceDays`
 -  :aimms:func:`DateDifferenceYearFraction`
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-
-   datedifferencedays
-   datedifferenceyearfraction

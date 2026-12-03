@@ -9,6 +9,29 @@ Investments
    :description: The aimms financial functions for investments and loans with scheduled cash flows, such as present value and payments, with a link to each reference page.
    :keywords: Investments, overview, Financial Functions, Elementary Computational Operations, aimms, function reference
 
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   investmentconstantfuturevalue
+   investmentconstantperiodicpayment
+   investmentconstantpresentvalue
+   investmentconstantinterestpayment
+   investmentconstantprincipalpayment
+   investmentconstantcumulativeinterestpayment
+   investmentconstantcumulativeprincipalpayment
+   investmentconstantnumberperiods
+   investmentconstantrate
+   investmentconstantrateall
+   investmentvariablepresentvalue
+   investmentvariablepresentvalueinperiodic
+   investmentsinglefuturevalue
+   investmentvariableinternalratereturn
+   investmentvariableinternalratereturnall
+   investmentvariableinternalratereturninperiodic
+   investmentvariableinternalratereturninperiodicall
+   investmentvariableinternalratereturnmodified
+
 Investments and Loans
 ^^^^^^^^^^^^^^^^^^^^^
 
@@ -99,25 +122,3 @@ flows:
 -  :aimms:func:`InvestmentVariableInternalRateReturnInPeriodic`
 -  :aimms:func:`InvestmentVariableInternalRateReturnModified`
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-
-   investmentconstantfuturevalue
-   investmentconstantperiodicpayment
-   investmentconstantpresentvalue
-   investmentconstantinterestpayment
-   investmentconstantprincipalpayment
-   investmentconstantcumulativeinterestpayment
-   investmentconstantcumulativeprincipalpayment
-   investmentconstantnumberperiods
-   investmentconstantrate
-   investmentconstantrateall
-   investmentvariablepresentvalue
-   investmentvariablepresentvalueinperiodic
-   investmentsinglefuturevalue
-   investmentvariableinternalratereturn
-   investmentvariableinternalratereturnall
-   investmentvariableinternalratereturninperiodic
-   investmentvariableinternalratereturninperiodicall
-   investmentvariableinternalratereturnmodified
