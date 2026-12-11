@@ -1,0 +1,25 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "docker:pinDigests"],
+  "assignees": ["GabrielaServidone"],
+  "baseBranches": ["master"],
+  "registryAliases": {
+    "$DOCKER_ACCESS_URL": "artifactory.platform.aimms.com/gitlab-docker",
+    "${DOCKER_ACCESS_URL}": "artifactory.platform.aimms.com/gitlab-docker"
+  },
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["patch", "pin", "digest"],
+      "automerge": true
+    },
+    {
+      "description": "A new sphinx-aimms-theme also brings new guidelines: generate AGENTS.md and CLAUDE.md again, or the docs_lint job fails.",
+      "matchPackageNames": ["sphinx-aimms-theme"],
+      "postUpgradeTasks": {
+        "commands": ["uv run --quiet python -m sphinx_aimms_theme.guidelines"],
+        "fileFilters": ["AGENTS.md", "CLAUDE.md"],
+        "executionMode": "branch"
+      }
+    }
+  ]
+}
