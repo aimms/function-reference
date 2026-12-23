@@ -14,7 +14,7 @@ stages:
 .run_on_dockerhost: &run_on_dockerhost
   tags:
     - docker20
-  image: "${DOCKER_ACCESS_URL}/other/dockerdev/documentation:latest"
+  image: "${DOCKER_ACCESS_URL}/other/dockerdev/documentation:release-0.1.3-366"
   before_script:
     - git config --global --add safe.directory "$CI_PROJECT_DIR"
     - uv sync --quiet
@@ -187,6 +187,6 @@ update_documentation_site:
       when: never
     - if: $CI_COMMIT_BRANCH == "master"
   trigger:
-    project: aimms/documentation
+    project: aimms/doc/documentation
     branch: master
   allow_failure: true
